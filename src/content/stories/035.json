@@ -1,0 +1,599 @@
+{
+ "id": 35,
+ "environment": "plains",
+ "spawn": [
+  0,
+  16
+ ],
+ "worldRadius": 50,
+ "characters": [
+  "Joseph",
+  "Jacob (Israel)",
+  "Reuben",
+  "Judah",
+  "Joseph’s brothers"
+ ],
+ "summary": "Seventeen-year-old Joseph gets a coat of many colours from his father, and two dreams from God. His brothers get angrier with every word.",
+ "narration": [
+  "Jacob, now called Israel, settled in Canaan with his twelve sons.",
+  "Of all of them, he loved Joseph most, the son of his old age, Rachel’s firstborn.",
+  "That love was about to be wrapped up in a very bright coat. And God was about to give Joseph dreams bigger than he could understand."
+ ],
+ "keyVerse": {
+  "text": "Charity suffereth long, and is kind; charity envieth not.",
+  "ref": "1 Corinthians 13:4"
+ },
+ "lesson": "Favoritism and envy can poison a family. But God had a plan for Joseph’s dreams, a plan to save that same family one day.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    -10,
+    8
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -16,
+    2
+   ],
+   "rot": 0.5
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -6,
+    14
+   ],
+   "rot": -0.3
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -4,
+    6
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    16,
+    -14
+   ],
+   "showWhen": "coat&!dream1"
+  },
+  {
+   "type": "sheaf",
+   "pos": [
+    14,
+    -12
+   ],
+   "showWhen": "!dream1"
+  },
+  {
+   "type": "sheaf",
+   "pos": [
+    18,
+    -12
+   ],
+   "showWhen": "!dream1"
+  },
+  {
+   "type": "sheaf",
+   "pos": [
+    16,
+    -17
+   ],
+   "showWhen": "!dream1"
+  },
+  {
+   "type": "sheaf",
+   "kind": "gold",
+   "pos": [
+    16,
+    -14
+   ],
+   "showWhen": "dream1"
+  },
+  {
+   "type": "sheaf",
+   "kind": "bow",
+   "pos": [
+    13,
+    -12
+   ],
+   "rot": 1.2,
+   "showWhen": "dream1"
+  },
+  {
+   "type": "sheaf",
+   "kind": "bow",
+   "pos": [
+    19,
+    -12
+   ],
+   "rot": -1.2,
+   "showWhen": "dream1"
+  },
+  {
+   "type": "sheaf",
+   "kind": "bow",
+   "pos": [
+    16,
+    -18
+   ],
+   "rot": 0,
+   "showWhen": "dream1"
+  },
+  {
+   "type": "sheaf",
+   "kind": "bow",
+   "pos": [
+    12,
+    -16
+   ],
+   "rot": 1.9,
+   "showWhen": "dream1"
+  },
+  {
+   "type": "dreamStars",
+   "pos": [
+    0,
+    -20
+   ],
+   "showWhen": "dream2"
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -24,
+    -10
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -22,
+    -14
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    -28,
+    -12
+   ]
+  },
+  {
+   "type": "fence",
+   "pos": [
+    -26,
+    -12
+   ]
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -30,
+    18
+   ],
+   "scale": 1.5
+  }
+ ],
+ "npcs": [
+  {
+   "id": "jacob",
+   "name": "Jacob",
+   "pos": [
+    -8,
+    10
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   }
+  },
+  {
+   "id": "joseph",
+   "name": "Joseph",
+   "pos": [
+    -2,
+    10
+   ],
+   "look": {
+    "robe": "#e8c46b",
+    "sash": "#4a7a9a",
+    "hair": "#2b1d14",
+    "scale": 0.92
+   },
+   "showWhen": "!coat"
+  },
+  {
+   "id": "josephCoat",
+   "name": "Joseph",
+   "pos": [
+    -1,
+    8
+   ],
+   "look": {
+    "robe": "#d84a3a",
+    "sash": "#3a7ad8",
+    "hair": "#2b1d14",
+    "scale": 0.92,
+    "head": "wrap",
+    "headColor": "#f2d64a"
+   },
+   "showWhen": "coat"
+  },
+  {
+   "id": "reuben",
+   "name": "Reuben",
+   "pos": [
+    -22,
+    -6
+   ],
+   "look": {
+    "robe": "#7a5a3a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "judah",
+   "name": "Judah",
+   "pos": [
+    -18,
+    -10
+   ],
+   "look": {
+    "robe": "#8a3a5a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "simeon",
+   "name": "Simeon",
+   "pos": [
+    10,
+    -8
+   ],
+   "look": {
+    "robe": "#4a6a3a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "levi",
+   "name": "Levi",
+   "pos": [
+    20,
+    -8
+   ],
+   "look": {
+    "robe": "#5a5a7a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "A Coat of Many Colours",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Now Israel loved Joseph more than all his children, because he was the son of his old age: and he made him a coat of many colours. (Genesis 37:3)"
+      },
+      {
+       "who": "Jacob",
+       "text": "It’s finished! Every colour the weavers had. Go and fetch it from the loom tent for me, will you?"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Fetch the coat from the loom tent",
+     "item": "coat",
+     "count": 1,
+     "spawns": [
+      [
+       -15,
+       5
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Give the coat to Joseph",
+     "pos": [
+      -2,
+      10
+     ],
+     "radius": 3,
+     "setFlags": [
+      "coat"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Joseph slips it on. Red, gold, green and blue. You can see it from across the whole valley."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "josephCoat",
+     "text": "Talk to Joseph",
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "Look at it! Father made it just for me! None of my brothers have one like it."
+      },
+      {
+       "who": "Joseph",
+       "text": "Come on, let’s show them in the field."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "judah",
+     "text": "Talk to Judah with the flocks",
+     "lines": [
+      {
+       "who": "Judah",
+       "text": "Oh, look. The favorite, in his fancy coat. While we’re out here with the sheep."
+      },
+      {
+       "who": "Scripture",
+       "text": "And when his brethren saw that their father loved him more than all his brethren, they hated him, and could not speak peaceably unto him. (Genesis 37:4)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Sheaves and Stars",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Go to the harvest field",
+     "pos": [
+      16,
+      -14
+     ],
+     "radius": 4,
+     "setFlags": [
+      "dream1"
+     ],
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "Listen! I dreamed we were binding sheaves in a field like this one…"
+      },
+      {
+       "who": "Scripture",
+       "text": "For, behold, we were binding sheaves in the field, and, lo, my sheaf arose, and also stood upright; and, behold, your sheaves stood round about, and made obeisance to my sheaf. (Genesis 37:7)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "simeon",
+     "text": "Hear the brothers’ answer",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Shalt thou indeed reign over us? or shalt thou indeed have dominion over us? And they hated him yet the more for his dreams, and for his words. (Genesis 37:8)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "josephCoat",
+     "text": "Talk to Joseph again",
+     "setFlags": [
+      "dream2"
+     ],
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "I had another dream! Look up, imagine it in the sky…"
+      },
+      {
+       "who": "Scripture",
+       "text": "Behold, I have dreamed a dream more; and, behold, the sun and the moon and the eleven stars made obeisance to me. (Genesis 37:9)"
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Count the stars in Joseph’s dream",
+     "prompt": "Tap the stars that bowed in Joseph’s dream. How many brothers did they stand for?",
+     "theme": "stars",
+     "count": 11
+    },
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "What is this dream that thou hast dreamed? Shall I and thy mother and thy brethren indeed come to bow down ourselves to thee to the earth? (Genesis 37:10)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And his brethren envied him; but his father observed the saying. (Genesis 37:11)"
+      },
+      {
+       "who": "Jacob",
+       "text": "I scolded him. But I keep thinking about it. God gave me dreams once too, at Bethel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Envy",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "reuben",
+     "text": "Talk to Reuben, the eldest",
+     "lines": [
+      {
+       "who": "Reuben",
+       "text": "I’m the firstborn. It should be my coat, my honor. But I lost Father’s trust long ago."
+      },
+      {
+       "who": "Reuben",
+       "text": "The others are talking. They say things about Joseph I don’t like. Envy is a fire, and it’s spreading."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Envy in the family",
+     "prompt": "Jacob played favorites, Joseph bragged a little, and the brothers burned with envy. What does love do?",
+     "options": [
+      {
+       "text": "Love is kind and doesn’t envy; it treats each person fairly",
+       "correct": true,
+       "reply": "“Charity suffereth long, and is kind; charity envieth not” (1 Corinthians 13:4). Love would have healed this family; envy was about to tear it apart."
+      },
+      {
+       "text": "The brothers had every right to hate him",
+       "reply": "They were hurt, but hate made everything worse. Love was the better way."
+      },
+      {
+       "text": "Dreams don’t matter",
+       "reply": "These dreams were from God. They mattered more than anyone knew."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Charity suffereth long, and is kind; charity envieth not.",
+      "ref": "1 Corinthians 13:4"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Jacob give Joseph?",
+   "options": [
+    "A sword",
+    "A coat of many colours",
+    "A camel",
+    "A crown"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 37:3."
+  },
+  {
+   "q": "How old was Joseph in this story?",
+   "options": [
+    "7",
+    "12",
+    "17",
+    "30"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "Genesis 37:2."
+  },
+  {
+   "q": "In Joseph’s first dream, what bowed to his sheaf?",
+   "options": [
+    "Trees",
+    "His brothers’ sheaves",
+    "Cows",
+    "Stars"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 37:7."
+  },
+  {
+   "q": "In the second dream, what bowed to Joseph?",
+   "options": [
+    "The sun, moon and eleven stars",
+    "Seven cows",
+    "A lion",
+    "Angels"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 37:9."
+  },
+  {
+   "q": "How did the brothers feel about Joseph?",
+   "options": [
+    "Proud",
+    "They hated and envied him",
+    "They didn’t care",
+    "Happy"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 37:4, 11."
+  },
+  {
+   "q": "What did Jacob do after scolding Joseph about the dream?",
+   "options": [
+    "Forgot it",
+    "Observed (remembered) the saying",
+    "Took the coat back",
+    "Laughed"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 37:11."
+  }
+ ],
+ "reward": {
+  "xp": 200,
+  "card": "The Dreamer"
+ }
+}

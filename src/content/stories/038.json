@@ -1,0 +1,528 @@
+{
+ "id": 38,
+ "environment": "egypt",
+ "timeOfDay": "night",
+ "mood": "night",
+ "spawn": [
+  0,
+  10
+ ],
+ "worldRadius": 24,
+ "characters": [
+  "Joseph",
+  "Pharaoh’s chief butler",
+  "Pharaoh’s chief baker",
+  "The prison keeper"
+ ],
+ "summary": "In Pharaoh’s prison, two royal servants wake up troubled by dreams. Joseph gives God the credit, and asks for one small favor.",
+ "narration": [
+  "Joseph has been in prison for a long time now, but the keeper trusts him with everything.",
+  "One day two important prisoners arrive: Pharaoh’s chief butler, who served his wine, and his chief baker.",
+  "One morning Joseph finds them both looking very sad."
+ ],
+ "keyVerse": {
+  "text": "Do not interpretations belong to God?",
+  "ref": "Genesis 40:8"
+ },
+ "lesson": "Joseph cared about other people’s troubles even when his own were huge, and he gave God the credit. When people forget us, God still remembers.",
+ "props": [
+  {
+   "type": "wall",
+   "pos": [
+    0,
+    -14
+   ]
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -8,
+    -14
+   ]
+  },
+  {
+   "type": "wall",
+   "pos": [
+    8,
+    -14
+   ]
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -14,
+    -6
+   ],
+   "rot": 1.5708
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -14,
+    2
+   ],
+   "rot": 1.5708
+  },
+  {
+   "type": "wall",
+   "pos": [
+    14,
+    -6
+   ],
+   "rot": 1.5708
+  },
+  {
+   "type": "wall",
+   "pos": [
+    14,
+    2
+   ],
+   "rot": 1.5708
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    0,
+    -4
+   ]
+  },
+  {
+   "type": "bed",
+   "pos": [
+    -8,
+    -10
+   ]
+  },
+  {
+   "type": "bed",
+   "pos": [
+    8,
+    -10
+   ]
+  },
+  {
+   "type": "bed",
+   "pos": [
+    -10,
+    -2
+   ],
+   "rot": 1.5708
+  },
+  {
+   "type": "pot",
+   "pos": [
+    10,
+    2
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -4
+   ],
+   "showWhen": "dreams&!meaning"
+  },
+  {
+   "type": "gate",
+   "pos": [
+    0,
+    14
+   ],
+   "showWhen": "!released"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    12
+   ],
+   "showWhen": "days&!released"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "joseph",
+   "name": "Joseph",
+   "pos": [
+    -2,
+    4
+   ],
+   "look": {
+    "robe": "#d8ccb0",
+    "sash": "#8a6a4a",
+    "hair": "#2b1d14"
+   }
+  },
+  {
+   "id": "keeper",
+   "name": "The prison keeper",
+   "pos": [
+    6,
+    8
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#5a5a5a",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "wrap",
+    "headColor": "#5a5a5a"
+   }
+  },
+  {
+   "id": "butler",
+   "name": "The chief butler",
+   "pos": [
+    -6,
+    -8
+   ],
+   "look": {
+    "robe": "#c84a4a",
+    "sash": "#5a4a3a",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "beard": true
+   },
+   "showWhen": "!released"
+  },
+  {
+   "id": "baker",
+   "name": "The chief baker",
+   "pos": [
+    6,
+    -8
+   ],
+   "look": {
+    "robe": "#d8b880",
+    "sash": "#5a4a3a",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "beard": true
+   },
+   "showWhen": "!released"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Two Sad Faces",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "keeper",
+     "text": "Talk to the prison keeper",
+     "lines": [
+      {
+       "who": "The prison keeper",
+       "text": "Pharaoh was angry with his butler and his baker. They’re in your care, Joseph. And yours too, friend: bring them water and bread."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Bring water to the prisoners",
+     "item": "water",
+     "count": 2,
+     "spawns": [
+      [
+       10,
+       4
+      ],
+      [
+       11,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Bring bread",
+     "item": "bread",
+     "count": 2,
+     "spawns": [
+      [
+       -10,
+       6
+      ],
+      [
+       -11,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to Joseph",
+     "setFlags": [
+      "dreams"
+     ],
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "Wherefore look ye so sadly to day?"
+      },
+      {
+       "who": "The chief butler",
+       "text": "We have dreamed a dream, and there is no interpreter of it."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Joseph said unto them, Do not interpretations belong to God? tell me them, I pray you. (Genesis 40:8)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Vines and Baskets",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "butler",
+     "text": "Hear the butler’s dream",
+     "lines": [
+      {
+       "who": "The chief butler",
+       "text": "In my dream, behold, a vine was before me; and in the vine were three branches: it budded, and her blossoms shot forth; and the clusters brought forth ripe grapes."
+      },
+      {
+       "who": "The chief butler",
+       "text": "And Pharaoh’s cup was in my hand: and I took the grapes, and pressed them into Pharaoh’s cup, and I gave the cup into Pharaoh’s hand."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "baker",
+     "text": "Hear the baker’s dream",
+     "lines": [
+      {
+       "who": "The chief baker",
+       "text": "I also was in my dream, and, behold, I had three white baskets on my head."
+      },
+      {
+       "who": "The chief baker",
+       "text": "And in the uppermost basket there was of all manner of bakemeats for Pharaoh; and the birds did eat them out of the basket upon my head."
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "text": "What do the dreams mean?",
+     "prompt": "Joseph explains, with God’s help. Match each part of the dreams to its meaning.",
+     "pairs": [
+      [
+       "Three branches",
+       "Three days"
+      ],
+      [
+       "The butler serves Pharaoh’s cup",
+       "He will be restored to his place"
+      ],
+      [
+       "Three baskets",
+       "Also three days"
+      ],
+      [
+       "Birds eat the bread",
+       "The baker will not be restored"
+      ]
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Hear Joseph’s request",
+     "label": "Listen",
+     "pos": [
+      0,
+      -4
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "meaning"
+     ],
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "Within three days shall Pharaoh lift up thine head, and restore thee unto thy place."
+      },
+      {
+       "who": "Scripture",
+       "text": "But think on me when it shall be well with thee, and shew kindness, I pray thee, unto me, and make mention of me unto Pharaoh, and bring me out of this house. (Genesis 40:14)"
+      },
+      {
+       "who": "Joseph",
+       "text": "For indeed I was stolen away out of the land of the Hebrews: and here also have I done nothing that they should put me into the dungeon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Forgotten",
+   "steps": [
+    {
+     "type": "tapCount",
+     "text": "Three days pass",
+     "prompt": "Tap each day.",
+     "theme": "days",
+     "count": 3,
+     "setFlags": [
+      "days"
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Go to the prison gate",
+     "pos": [
+      0,
+      12
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "released"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he restored the chief butler unto his butlership again; and he gave the cup into Pharaoh’s hand. (Genesis 40:21)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Everything happened just as Joseph said. The baker did not come back."
+      },
+      {
+       "who": "Scripture",
+       "text": "Yet did not the chief butler remember Joseph, but forgat him. (Genesis 40:23)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to Joseph",
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "He forgot me. Of course he did. Back in the palace, with wine and music. Why would he think of a prisoner?"
+      },
+      {
+       "who": "Narrator",
+       "text": "Two whole years passed (Genesis 41:1)."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Waiting, forgotten",
+     "prompt": "The butler forgot Joseph for two years. What can Joseph hold on to?",
+     "options": [
+      {
+       "text": "People may forget, but God never forgets",
+       "correct": true,
+       "reply": "“Can a woman forget her sucking child…? yea, they may forget, yet will I not forget thee” (Isaiah 49:15). God’s timing was perfect."
+      },
+      {
+       "text": "Nothing. He should give up",
+       "reply": "Joseph’s story wasn’t over. God was preparing the perfect moment."
+      },
+      {
+       "text": "Get angry at the butler forever",
+       "reply": "Bitterness would only make a prison inside Joseph. He kept trusting God."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Do not interpretations belong to God?",
+      "ref": "Genesis 40:8"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who were the two prisoners with dreams?",
+   "options": [
+    "Two soldiers",
+    "Pharaoh’s butler and baker",
+    "Joseph’s brothers",
+    "Two priests"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 40:1-5."
+  },
+  {
+   "q": "Who did Joseph say interpretations belong to?",
+   "options": [
+    "Wise men",
+    "God",
+    "Pharaoh",
+    "Himself"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 40:8."
+  },
+  {
+   "q": "In the butler’s dream, how many branches were on the vine?",
+   "options": [
+    "Two",
+    "Three",
+    "Seven",
+    "Twelve"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 40:10."
+  },
+  {
+   "q": "What ate from the baker’s basket in his dream?",
+   "options": [
+    "Mice",
+    "Birds",
+    "Dogs",
+    "Nothing"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 40:17."
+  },
+  {
+   "q": "What did the butler do after he was restored?",
+   "options": [
+    "Freed Joseph at once",
+    "Forgot Joseph",
+    "Sent Joseph gifts",
+    "Told Pharaoh immediately"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 40:23."
+  },
+  {
+   "q": "How long did Joseph wait after that?",
+   "options": [
+    "Three days",
+    "Two full years",
+    "Seven years",
+    "Forty days"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 41:1."
+  }
+ ],
+ "reward": {
+  "xp": 110,
+  "card": "Interpretations Belong to God"
+ }
+}

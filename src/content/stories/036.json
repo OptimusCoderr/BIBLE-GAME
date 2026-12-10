@@ -1,0 +1,646 @@
+{
+ "id": 36,
+ "environment": "desert",
+ "spawn": [
+  0,
+  26
+ ],
+ "worldRadius": 54,
+ "characters": [
+  "Joseph",
+  "Reuben",
+  "Judah",
+  "The brothers",
+  "Ishmeelite traders"
+ ],
+ "summary": "Jacob sends Joseph to check on his brothers far from home. They see him coming in that coat. Walk with Joseph to Dothan, and on to the darkest day of his life.",
+ "narration": [
+  "Joseph’s brothers had taken the flocks far north to Shechem.",
+  "Jacob worried. He called Joseph: “Go, I pray thee, see whether it be well with thy brethren.”",
+  "Joseph put on his coat and set out alone. He didn’t know what was waiting for him."
+ ],
+ "keyVerse": {
+  "text": "And the patriarchs, moved with envy, sold Joseph into Egypt: but God was with him.",
+  "ref": "Acts 7:9"
+ },
+ "lesson": "Envy led the brothers to do something terrible. But even in the pit and on the road to slavery, God was with Joseph. No pit is too deep for Him.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    -8,
+    24
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -24,
+    4
+   ],
+   "showWhen": "sent&!shechem"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -14
+   ],
+   "showWhen": "shechem&!dothan"
+  },
+  {
+   "type": "pit",
+   "pos": [
+    6,
+    -20
+   ]
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -4,
+    -18
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -12,
+    -22
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -14,
+    -18
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    -10,
+    -26
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    26,
+    -10
+   ],
+   "showWhen": "caravan&!sold"
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    30,
+    -14
+   ],
+   "showWhen": "caravan&!sold"
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    34,
+    -6
+   ],
+   "showWhen": "caravan&!sold"
+  },
+  {
+   "type": "sack",
+   "pos": [
+    24,
+    -6
+   ],
+   "showWhen": "caravan&!sold"
+  },
+  {
+   "type": "coat",
+   "pos": [
+    2,
+    -16
+   ],
+   "showWhen": "stripped&!blood"
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -30,
+    2
+   ]
+  },
+  {
+   "type": "rock",
+   "pos": [
+    20,
+    18
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "jacob",
+   "name": "Jacob",
+   "pos": [
+    -4,
+    22
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   }
+  },
+  {
+   "id": "joseph",
+   "name": "Joseph",
+   "pos": [
+    2,
+    22
+   ],
+   "look": {
+    "robe": "#d84a3a",
+    "sash": "#3a7ad8",
+    "hair": "#2b1d14",
+    "scale": 0.92,
+    "head": "wrap",
+    "headColor": "#f2d64a"
+   },
+   "showWhen": "!dothan"
+  },
+  {
+   "id": "stranger",
+   "name": "A man in the field",
+   "pos": [
+    -22,
+    6
+   ],
+   "look": {
+    "robe": "#9a8a7a",
+    "sash": "#5a3c22",
+    "hair": "#4a3a2a",
+    "beard": true,
+    "staff": true
+   }
+  },
+  {
+   "id": "reuben",
+   "name": "Reuben",
+   "pos": [
+    -6,
+    -14
+   ],
+   "look": {
+    "robe": "#7a5a3a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "!sold"
+  },
+  {
+   "id": "judah",
+   "name": "Judah",
+   "pos": [
+    -2,
+    -20
+   ],
+   "look": {
+    "robe": "#8a3a5a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "simeon",
+   "name": "Simeon",
+   "pos": [
+    -8,
+    -20
+   ],
+   "look": {
+    "robe": "#4a6a3a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "josephPit",
+   "name": "Joseph",
+   "pos": [
+    6,
+    -19
+   ],
+   "pose": "lying",
+   "look": {
+    "robe": "#d8ccb0",
+    "sash": "#8a6a4a",
+    "hair": "#2b1d14"
+   },
+   "showWhen": "pit&!sold"
+  },
+  {
+   "id": "trader",
+   "name": "An Ishmeelite trader",
+   "pos": [
+    24,
+    -9
+   ],
+   "look": {
+    "robe": "#6a4a8a",
+    "sash": "#3a2a1a",
+    "hair": "#1e140e",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#e8dcc0",
+    "skin": "#a8703e"
+   },
+   "showWhen": "caravan&!sold"
+  },
+  {
+   "id": "reubenBack",
+   "name": "Reuben",
+   "pos": [
+    8,
+    -22
+   ],
+   "look": {
+    "robe": "#7a5a3a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "sold"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Is It Well with Thy Brethren?",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Go, I pray thee, see whether it be well with thy brethren, and well with the flocks; and bring me word again. (Genesis 37:14)"
+      },
+      {
+       "who": "Jacob",
+       "text": "They’ve been gone so long. Take them some bread, and come straight back."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Pack bread for the brothers",
+     "item": "bread",
+     "count": 3,
+     "spawns": [
+      [
+       -10,
+       20
+      ],
+      [
+       -6,
+       26
+      ],
+      [
+       -12,
+       26
+      ]
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Set out with Joseph",
+     "setFlags": [
+      "sent"
+     ],
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "Shechem is a long walk. I hope they’re happy to see me… they haven’t been, lately."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Search the fields of Shechem",
+     "pos": [
+      -24,
+      4
+     ],
+     "radius": 4,
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Empty fields. No flocks, no brothers."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "stranger",
+     "text": "Ask the man in the field",
+     "setFlags": [
+      "shechem"
+     ],
+     "lines": [
+      {
+       "who": "A man in the field",
+       "text": "What seekest thou?"
+      },
+      {
+       "who": "Joseph",
+       "text": "I seek my brethren: tell me, I pray thee, where they feed their flocks."
+      },
+      {
+       "who": "A man in the field",
+       "text": "They are departed hence; for I heard them say, Let us go to Dothan."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Go on to Dothan",
+     "pos": [
+      0,
+      -14
+     ],
+     "radius": 4,
+     "setFlags": [
+      "dothan"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And when they saw him afar off, even before he came near unto them, they conspired against him to slay him. And they said one to another, Behold, this dreamer cometh. (Genesis 37:18-19)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "The Pit",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "reuben",
+     "text": "Talk to Reuben",
+     "setFlags": [
+      "stripped",
+      "pit"
+     ],
+     "lines": [
+      {
+       "who": "Reuben",
+       "text": "Let us not kill him. Shed no blood, but cast him into this pit."
+      },
+      {
+       "who": "Narrator",
+       "text": "Reuben whispers to you: “I’ll come back tonight and pull him out, and take him home to Father.”"
+      },
+      {
+       "who": "Scripture",
+       "text": "And they took him, and cast him into a pit: and the pit was empty, there was no water in it. (Genesis 37:24)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "josephPit",
+     "text": "Go to Joseph in the pit",
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "Reuben? Judah? Please! It’s me! Let me out! I’m your brother!"
+      },
+      {
+       "who": "Narrator",
+       "text": "Years later the brothers would remember: “We saw the anguish of his soul, when he besought us, and we would not hear” (Genesis 42:21)."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "In the pit",
+     "prompt": "Joseph is alone in a dark pit, and his own brothers won’t help. Is God still with him?",
+     "options": [
+      {
+       "text": "Yes. God was with Joseph even in the pit",
+       "correct": true,
+       "reply": "“But God was with him” (Acts 7:9). No pit is so deep that God isn’t there."
+      },
+      {
+       "text": "No. God forgot Joseph",
+       "reply": "It felt that way, but God had not forgotten him for a moment."
+      },
+      {
+       "text": "Only if Joseph gets out",
+       "reply": "God was with him in the pit, not only after it."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "judah",
+     "text": "Talk to Judah",
+     "setFlags": [
+      "caravan"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And they sat down to eat bread: and they lifted up their eyes, and looked, and, behold, a company of Ishmeelites came from Gilead with their camels bearing spicery and balm and myrrh, going to carry it down to Egypt. (Genesis 37:25)"
+      },
+      {
+       "who": "Judah",
+       "text": "What profit is it if we slay our brother? Come, and let us sell him to the Ishmeelites, and let not our hand be upon him."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "trader",
+     "text": "Watch the traders",
+     "setFlags": [
+      "sold"
+     ],
+     "lines": [
+      {
+       "who": "An Ishmeelite trader",
+       "text": "Twenty pieces of silver, and he’s ours. Load him with the camels."
+      },
+      {
+       "who": "Scripture",
+       "text": "And they drew and lifted up Joseph out of the pit, and sold Joseph to the Ishmeelites for twenty pieces of silver: and they brought Joseph into Egypt. (Genesis 37:28)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "A Torn Coat",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "reubenBack",
+     "text": "Find Reuben at the pit",
+     "setFlags": [
+      "blood"
+     ],
+     "lines": [
+      {
+       "who": "Reuben",
+       "text": "The child is not; and I, whither shall I go?"
+      },
+      {
+       "who": "Narrator",
+       "text": "Reuben came back too late. The brothers took Joseph’s coat, dipped it in goat’s blood, and carried it home to their father."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Go back to Jacob",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he knew it, and said, It is my son’s coat; an evil beast hath devoured him; Joseph is without doubt rent in pieces. (Genesis 37:33)"
+      },
+      {
+       "who": "Jacob",
+       "text": "I will go down into the grave unto my son mourning."
+      },
+      {
+       "who": "Narrator",
+       "text": "Jacob’s heart broke. But far away, on the road to Egypt, Joseph was alive, and God was with him."
+      },
+      {
+       "who": "Scripture",
+       "text": "And the Midianites sold him into Egypt unto Potiphar, an officer of Pharaoh’s, and captain of the guard. (Genesis 37:36)"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "And the patriarchs, moved with envy, sold Joseph into Egypt: but God was with him.",
+      "ref": "Acts 7:9"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Jacob send Joseph to do?",
+   "options": [
+    "Buy grain",
+    "See if it was well with his brothers",
+    "Find a wife",
+    "Hunt"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 37:14."
+  },
+  {
+   "q": "What did the brothers call Joseph when they saw him coming?",
+   "options": [
+    "“This dreamer”",
+    "“Our brother”",
+    "“The shepherd”",
+    "“The prince”"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 37:19."
+  },
+  {
+   "q": "Who said they shouldn’t kill Joseph, but put him in a pit?",
+   "options": [
+    "Judah",
+    "Reuben",
+    "Simeon",
+    "Benjamin"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 37:21-22."
+  },
+  {
+   "q": "For how much was Joseph sold?",
+   "options": [
+    "30 pieces of silver",
+    "20 pieces of silver",
+    "A camel",
+    "A bag of gold"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 37:28."
+  },
+  {
+   "q": "What did the brothers show Jacob?",
+   "options": [
+    "Joseph’s coat dipped in blood",
+    "Joseph’s staff",
+    "A letter",
+    "Nothing"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 37:31-33."
+  },
+  {
+   "q": "To whom was Joseph sold in Egypt?",
+   "options": [
+    "Pharaoh",
+    "Potiphar, captain of the guard",
+    "A farmer",
+    "A priest"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 37:36."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "God Was With Him"
+ }
+}

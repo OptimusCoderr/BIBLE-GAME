@@ -1,0 +1,680 @@
+{
+ "id": 40,
+ "environment": "egypt",
+ "spawn": [
+  0,
+  20
+ ],
+ "worldRadius": 54,
+ "characters": [
+  "Joseph",
+  "Pharaoh",
+  "Asenath",
+  "Manasseh",
+  "Ephraim",
+  "The people of Egypt"
+ ],
+ "summary": "From the prison to the palace in a single day. Ride with Joseph, now ruler over Egypt, as he fills the storehouses through seven years of plenty and opens them when the famine comes.",
+ "narration": [
+  "This morning Joseph woke up in a dungeon. Tonight he is the second most powerful man in the world.",
+  "Pharaoh has given him a ring, a golden chain, fine linen and a chariot. People bow as he passes.",
+  "Joseph is thirty years old. Thirteen years ago his brothers sold him as a slave. God had not forgotten a single day."
+ ],
+ "keyVerse": {
+  "text": "For God hath caused me to be fruitful in the land of my affliction.",
+  "ref": "Genesis 41:52"
+ },
+ "lesson": "God can lift us from the lowest place in His perfect time. Joseph used his power to serve and save, and he named his sons to remember God’s faithfulness.",
+ "props": [
+  {
+   "type": "palace",
+   "pos": [
+    0,
+    -28
+   ]
+  },
+  {
+   "type": "throne",
+   "pos": [
+    0,
+    -20
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    -6,
+    -16
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    6,
+    -16
+   ]
+  },
+  {
+   "type": "granary",
+   "pos": [
+    -18,
+    -14
+   ],
+   "showWhen": "g1"
+  },
+  {
+   "type": "granary",
+   "pos": [
+    18,
+    -14
+   ],
+   "showWhen": "g2"
+  },
+  {
+   "type": "granary",
+   "pos": [
+    -24,
+    6
+   ],
+   "showWhen": "g3"
+  },
+  {
+   "type": "granary",
+   "pos": [
+    24,
+    6
+   ],
+   "showWhen": "g4"
+  },
+  {
+   "type": "brickStack",
+   "pos": [
+    -18,
+    -14
+   ],
+   "showWhen": "ruler&!g1"
+  },
+  {
+   "type": "brickStack",
+   "pos": [
+    18,
+    -14
+   ],
+   "showWhen": "g1&!g2"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -14,
+    -10
+   ],
+   "showWhen": "ruler&!g1"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    14,
+    -10
+   ],
+   "showWhen": "g1&!g2"
+  },
+  {
+   "type": "sheaf",
+   "kind": "gold",
+   "pos": [
+    -30,
+    24
+   ],
+   "showWhen": "!famine"
+  },
+  {
+   "type": "sheaf",
+   "kind": "gold",
+   "pos": [
+    -26,
+    28
+   ],
+   "showWhen": "!famine"
+  },
+  {
+   "type": "sheaf",
+   "kind": "gold",
+   "pos": [
+    -34,
+    28
+   ],
+   "showWhen": "!famine"
+  },
+  {
+   "type": "grain",
+   "pos": [
+    28,
+    24
+   ],
+   "showWhen": "!famine"
+  },
+  {
+   "type": "grain",
+   "pos": [
+    32,
+    26
+   ],
+   "showWhen": "!famine"
+  },
+  {
+   "type": "grain",
+   "kind": "thin",
+   "pos": [
+    28,
+    24
+   ],
+   "showWhen": "famine"
+  },
+  {
+   "type": "grain",
+   "kind": "thin",
+   "pos": [
+    32,
+    26
+   ],
+   "showWhen": "famine"
+  },
+  {
+   "type": "cart",
+   "pos": [
+    -8,
+    4
+   ]
+  },
+  {
+   "type": "obelisk",
+   "pos": [
+    -12,
+    -24
+   ]
+  },
+  {
+   "type": "obelisk",
+   "pos": [
+    12,
+    -24
+   ]
+  },
+  {
+   "type": "river",
+   "pos": [
+    46,
+    0
+   ],
+   "kind": "wide"
+  },
+  {
+   "type": "pyramid",
+   "pos": [
+    -70,
+    -50
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -36,
+    6
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    36,
+    -12
+   ]
+  },
+  {
+   "type": "sack",
+   "pos": [
+    20,
+    -8
+   ],
+   "showWhen": "famine"
+  },
+  {
+   "type": "sack",
+   "pos": [
+    22,
+    -9
+   ],
+   "showWhen": "famine"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "pharaoh",
+   "name": "Pharaoh",
+   "pos": [
+    0,
+    -18
+   ],
+   "look": {
+    "robe": "#f6f2e6",
+    "sash": "#3a6ab0",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "crown",
+    "headColor": "#e8c14f",
+    "scale": 1.05
+   }
+  },
+  {
+   "id": "joseph",
+   "name": "Joseph",
+   "pos": [
+    3,
+    -14
+   ],
+   "look": {
+    "robe": "#f6f2e6",
+    "sash": "#e8c14f",
+    "hair": "#2b1d14",
+    "head": "crown",
+    "headColor": "#e8c14f"
+   }
+  },
+  {
+   "id": "asenath",
+   "name": "Asenath",
+   "pos": [
+    -6,
+    10
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#3a8ab0",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "veil",
+    "headColor": "#e8c14f"
+   },
+   "showWhen": "g2"
+  },
+  {
+   "id": "manasseh",
+   "name": "Manasseh",
+   "pos": [
+    -4,
+    11
+   ],
+   "look": {
+    "robe": "#c84a3a",
+    "sash": "#e8c14f",
+    "hair": "#1e140e",
+    "skin": "#b8784e",
+    "scale": 0.7
+   },
+   "showWhen": "g2"
+  },
+  {
+   "id": "ephraim",
+   "name": "Ephraim",
+   "pos": [
+    -8,
+    12
+   ],
+   "look": {
+    "robe": "#4a8a6a",
+    "sash": "#e8c14f",
+    "hair": "#1e140e",
+    "skin": "#b8784e",
+    "scale": 0.7
+   },
+   "showWhen": "g4"
+  },
+  {
+   "id": "farmer",
+   "name": "An Egyptian farmer",
+   "pos": [
+    -28,
+    20
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#8a6a3a",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "wrap",
+    "headColor": "#8a6a3a"
+   }
+  },
+  {
+   "id": "traveler",
+   "name": "A hungry traveler",
+   "pos": [
+    18,
+    -4
+   ],
+   "look": {
+    "robe": "#7a5a8a",
+    "sash": "#3a2a1a",
+    "hair": "#1e140e",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#e8dcc0",
+    "skin": "#a8703e"
+   },
+   "showWhen": "famine"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Bow the Knee",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "pharaoh",
+     "text": "Stand before Pharaoh",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "See, I have set thee over all the land of Egypt. (Genesis 41:41)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And Pharaoh took off his ring from his hand, and put it upon Joseph’s hand, and arrayed him in vestures of fine linen, and put a gold chain about his neck; And he made him to ride in the second chariot which he had; and they cried before him, Bow the knee. (Genesis 41:42-43)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to Joseph",
+     "setFlags": [
+      "ruler"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Joseph was thirty years old when he stood before Pharaoh king of Egypt. (Genesis 41:46)"
+      },
+      {
+       "who": "Joseph",
+       "text": "This morning I was in chains. I keep looking at this ring to make sure it’s real."
+      },
+      {
+       "who": "Joseph",
+       "text": "But I didn’t get here for my own sake. Seven good years are coming. We have work to do."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Seven Years of Plenty",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "farmer",
+     "text": "Talk to the farmers",
+     "lines": [
+      {
+       "who": "An Egyptian farmer",
+       "text": "Such a harvest! I’ve never seen the like. And the governor says a fifth goes to the storehouses?"
+      },
+      {
+       "who": "An Egyptian farmer",
+       "text": "Strange… but they say his God told him what’s coming."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather the harvest",
+     "item": "grain",
+     "count": 6,
+     "scatter": {
+      "center": [
+       -28,
+       24
+      ],
+      "radius": 8,
+      "seed": 401
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Build and fill the first storehouses",
+     "pos": [
+      -14,
+      -10
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "g1"
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather the next year’s harvest",
+     "item": "grain",
+     "count": 6,
+     "scatter": {
+      "center": [
+       28,
+       24
+      ],
+      "radius": 8,
+      "seed": 402
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Fill more storehouses",
+     "pos": [
+      14,
+      -10
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "g2"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Joseph gathered corn as the sand of the sea, very much, until he left numbering; for it was without number. (Genesis 41:49)"
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Seven years of plenty",
+     "prompt": "Year after year, storehouse after storehouse. Tap each full sheaf.",
+     "theme": "grain",
+     "count": 14,
+     "setFlags": [
+      "g3",
+      "g4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Fruitful in Affliction",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to Joseph about his sons",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Joseph called the name of the firstborn Manasseh: For God, said he, hath made me forget all my toil, and all my father’s house. (Genesis 41:51)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And the name of the second called he Ephraim: For God hath caused me to be fruitful in the land of my affliction. (Genesis 41:52)"
+      },
+      {
+       "who": "Joseph",
+       "text": "Egypt was where I suffered most. And it’s where God made me fruitful."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "manasseh",
+     "text": "Say hello to little Manasseh",
+     "lines": [
+      {
+       "who": "Manasseh",
+       "text": "Father has a ring and a chariot! But he says God gave them to him, so they’re really God’s."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "pharaoh",
+     "text": "The years of famine begin",
+     "setFlags": [
+      "famine"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the seven years of dearth began to come, according as Joseph had said: and the dearth was in all lands; but in all the land of Egypt there was bread. (Genesis 41:54)"
+      },
+      {
+       "who": "Pharaoh",
+       "text": "The people cry to me for bread. I tell them: Go unto Joseph; what he saith to you, do."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "traveler",
+     "text": "Talk to the hungry traveler",
+     "lines": [
+      {
+       "who": "A hungry traveler",
+       "text": "I’ve come from far beyond the river. There’s no bread anywhere in the world, except here!"
+      },
+      {
+       "who": "Scripture",
+       "text": "And all countries came into Egypt to Joseph for to buy corn; because that the famine was so sore in all lands. (Genesis 41:57)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Far away in Canaan, an old man named Jacob is hungry too…"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Power to serve",
+     "prompt": "Joseph now has more power than anyone but Pharaoh. What does he use it for?",
+     "options": [
+      {
+       "text": "To save lives, as God planned",
+       "correct": true,
+       "reply": "God put Joseph there “to save much people alive” (Genesis 50:20). Power is for serving others."
+      },
+      {
+       "text": "To get revenge on everyone who hurt him",
+       "reply": "Joseph could have, but he used his power to feed the hungry, even strangers."
+      },
+      {
+       "text": "To make himself rich",
+       "reply": "Joseph gave God the glory and fed the world."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "For God hath caused me to be fruitful in the land of my affliction.",
+      "ref": "Genesis 41:52"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How old was Joseph when he stood before Pharaoh?",
+   "options": [
+    "17",
+    "25",
+    "30",
+    "40"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "Genesis 41:46."
+  },
+  {
+   "q": "What did Pharaoh put on Joseph’s hand?",
+   "options": [
+    "A bracelet",
+    "His ring",
+    "A sword",
+    "A scroll"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 41:42."
+  },
+  {
+   "q": "What did the people cry before Joseph’s chariot?",
+   "options": [
+    "“Long live the king”",
+    "“Bow the knee”",
+    "“Hosanna”",
+    "“Make way”"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 41:43."
+  },
+  {
+   "q": "How much grain did Joseph gather?",
+   "options": [
+    "Just enough",
+    "As the sand of the sea, without number",
+    "Seven sacks",
+    "One storehouse"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 41:49."
+  },
+  {
+   "q": "What were the names of Joseph’s two sons?",
+   "options": [
+    "Manasseh and Ephraim",
+    "Reuben and Simeon",
+    "Jacob and Esau",
+    "Perez and Zerah"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 41:51-52."
+  },
+  {
+   "q": "Why did Joseph name his son Ephraim?",
+   "options": [
+    "God made him fruitful in the land of affliction",
+    "It means king",
+    "After Pharaoh",
+    "It means grain"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "Genesis 41:52."
+  }
+ ],
+ "reward": {
+  "xp": 200,
+  "card": "From Prison to Palace"
+ }
+}

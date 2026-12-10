@@ -1,0 +1,576 @@
+{
+ "id": 45,
+ "environment": "egypt",
+ "timeOfDay": "dusk",
+ "spawn": [
+  0,
+  16
+ ],
+ "worldRadius": 46,
+ "characters": [
+  "Jacob (Israel)",
+  "Joseph",
+  "Ephraim",
+  "Manasseh",
+  "Judah",
+  "The twelve sons of Israel"
+ ],
+ "summary": "At the end of his long life, Israel gathers his twelve sons around his bed to bless them, crosses his hands over Joseph’s boys, and speaks a promise about a King from Judah. Genesis ends with a word of hope.",
+ "narration": [
+  "Jacob lived seventeen more years in Egypt, in the land of Goshen. His family grew and multiplied.",
+  "Now he is a hundred and forty-seven years old, and he knows his time has come.",
+  "He calls for Joseph, and for all his sons. “Gather yourselves together, that I may tell you that which shall befall you in the last days.”"
+ ],
+ "keyVerse": {
+  "text": "But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.",
+  "ref": "Genesis 50:20"
+ },
+ "lesson": "From Adam to Joseph, Genesis shows a God who keeps His promises through every generation. Even evil cannot stop His plan. He meant it for good, and He was preparing a King from Judah, Jesus.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    0,
+    -10
+   ],
+   "scale": 1.3
+  },
+  {
+   "type": "bed",
+   "pos": [
+    0,
+    -6
+   ]
+  },
+  {
+   "type": "lamp",
+   "pos": [
+    3,
+    -5
+   ]
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    6,
+    4
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -2
+   ],
+   "showWhen": "gathered&!crossed"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -16,
+    -4
+   ],
+   "rot": 0.4
+  },
+  {
+   "type": "tent",
+   "pos": [
+    16,
+    -2
+   ],
+   "rot": -0.4
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -12,
+    14
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    14,
+    16
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -24,
+    20
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -20,
+    24
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    24,
+    22
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -28,
+    -14
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    28,
+    -12
+   ]
+  },
+  {
+   "type": "pyramid",
+   "pos": [
+    60,
+    -70
+   ]
+  },
+  {
+   "type": "light",
+   "pos": [
+    0,
+    -6
+   ],
+   "showWhen": "gathered2"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "jacob",
+   "name": "Israel",
+   "pos": [
+    0,
+    -6
+   ],
+   "pose": "lying",
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   },
+   "showWhen": "!gathered2"
+  },
+  {
+   "id": "joseph",
+   "name": "Joseph",
+   "pos": [
+    -3,
+    -1
+   ],
+   "look": {
+    "robe": "#f6f2e6",
+    "sash": "#e8c14f",
+    "hair": "#2b1d14",
+    "head": "crown",
+    "headColor": "#e8c14f"
+   }
+  },
+  {
+   "id": "ephraim",
+   "name": "Ephraim",
+   "pos": [
+    2,
+    0
+   ],
+   "look": {
+    "robe": "#4a8a6a",
+    "sash": "#e8c14f",
+    "hair": "#1e140e",
+    "skin": "#b8784e",
+    "scale": 0.85
+   }
+  },
+  {
+   "id": "manasseh",
+   "name": "Manasseh",
+   "pos": [
+    -1,
+    0.5
+   ],
+   "look": {
+    "robe": "#c84a3a",
+    "sash": "#e8c14f",
+    "hair": "#1e140e",
+    "skin": "#b8784e",
+    "scale": 0.88
+   }
+  },
+  {
+   "id": "judah",
+   "name": "Judah",
+   "pos": [
+    6,
+    -2
+   ],
+   "look": {
+    "robe": "#8a3a5a",
+    "sash": "#5a3c22",
+    "hair": "#8a7a6a",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "reuben",
+   "name": "Reuben",
+   "pos": [
+    -7,
+    -2
+   ],
+   "look": {
+    "robe": "#7a5a3a",
+    "sash": "#5a3c22",
+    "hair": "#8a7a6a",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "benjamin",
+   "name": "Benjamin",
+   "pos": [
+    8,
+    2
+   ],
+   "look": {
+    "robe": "#9ac0d8",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14"
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Crossed Hands",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to Joseph",
+     "setFlags": [
+      "gathered"
+     ],
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "Father is very weak. He asked for my sons. Come, help me bring Ephraim and Manasseh to his bed."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Israel",
+     "lines": [
+      {
+       "who": "Israel",
+       "text": "I had not thought to see thy face: and, lo, God hath shewed me also thy seed."
+      },
+      {
+       "who": "Scripture",
+       "text": "God, before whom my fathers Abraham and Isaac did walk, the God which fed me all my life long unto this day, The Angel which redeemed me from all evil, bless the lads. (Genesis 48:15-16)"
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Watch Israel bless the boys",
+     "label": "Watch",
+     "pos": [
+      0,
+      -2
+     ],
+     "radius": 3,
+     "setFlags": [
+      "crossed"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Israel stretched out his right hand, and laid it upon Ephraim’s head, who was the younger, and his left hand upon Manasseh’s head, guiding his hands wittingly. (Genesis 48:14)"
+      },
+      {
+       "who": "Joseph",
+       "text": "Not so, my father: for this is the firstborn; put thy right hand upon his head."
+      },
+      {
+       "who": "Israel",
+       "text": "I know it, my son, I know it. But truly his younger brother shall be greater than he."
+      },
+      {
+       "who": "Narrator",
+       "text": "Once more, the younger before the elder: Abel, Isaac, Jacob, Joseph, Ephraim. God’s choices are about grace, not birth order."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Gather Yourselves Together",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "reuben",
+     "text": "Gather the brothers",
+     "lines": [
+      {
+       "who": "Reuben",
+       "text": "We’re all here. All twelve. Father wants to speak to each of us."
+      },
+      {
+       "who": "Scripture",
+       "text": "Gather yourselves together, that I may tell you that which shall befall you in the last days. (Genesis 49:1)"
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "text": "The blessings of Israel’s sons",
+     "prompt": "Match each son with the picture Israel used for him.",
+     "pairs": [
+      [
+       "Judah",
+       "A lion’s whelp, with the sceptre"
+      ],
+      [
+       "Joseph",
+       "A fruitful bough by a well"
+      ],
+      [
+       "Benjamin",
+       "Shall ravin as a wolf"
+      ],
+      [
+       "Zebulun",
+       "Shall dwell at the haven of the sea"
+      ],
+      [
+       "Issachar",
+       "A strong ass between two burdens"
+      ],
+      [
+       "Dan",
+       "Shall judge his people"
+      ]
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "judah",
+     "text": "Talk to Judah",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Judah is a lion’s whelp… The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him shall the gathering of the people be. (Genesis 49:9-10)"
+      },
+      {
+       "who": "Judah",
+       "text": "A sceptre? From me? I sold my own brother. Why would God choose my family for kings?"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "The King from Judah",
+     "prompt": "Israel promised a ruler from Judah, one to whom “the gathering of the people” would come. Who is the greatest King from Judah?",
+     "options": [
+      {
+       "text": "Jesus, the Lion of the tribe of Judah",
+       "correct": true,
+       "reply": "“Behold, the Lion of the tribe of Judah, the Root of David, hath prevailed” (Revelation 5:5). God chose a family of sinners to bring the Saviour."
+      },
+      {
+       "text": "Pharaoh",
+       "reply": "Pharaoh was king of Egypt, not from Judah. Think about who comes from Judah’s family."
+      },
+      {
+       "text": "Joseph",
+       "reply": "Joseph was from Rachel, not Judah. Look for the King of kings!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "God Meant It unto Good",
+   "steps": [
+    {
+     "type": "activate",
+     "text": "Stay beside Israel",
+     "label": "Stay",
+     "pos": [
+      0,
+      -3
+     ],
+     "radius": 3,
+     "setFlags": [
+      "gathered2"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "I have waited for thy salvation, O LORD. (Genesis 49:18)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And when Jacob had made an end of commanding his sons, he gathered up his feet into the bed, and yielded up the ghost, and was gathered unto his people. (Genesis 49:33)"
+      },
+      {
+       "who": "Narrator",
+       "text": "The heel-grabber who became Israel had come home at last."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to Joseph",
+     "lines": [
+      {
+       "who": "Reuben",
+       "text": "Now that Father is gone… will you pay us back for what we did to you?"
+      },
+      {
+       "who": "Scripture",
+       "text": "But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive. (Genesis 50:20)"
+      },
+      {
+       "who": "Scripture",
+       "text": "Now therefore fear ye not: I will nourish you, and your little ones. And he comforted them, and spake kindly unto them. (Genesis 50:21)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "benjamin",
+     "text": "Talk to Benjamin",
+     "lines": [
+      {
+       "who": "Benjamin",
+       "text": "Joseph says that one day God will bring us out of Egypt, back to the land He promised Abraham."
+      },
+      {
+       "who": "Scripture",
+       "text": "God will surely visit you, and bring you out of this land unto the land which he sware to Abraham, to Isaac, and to Jacob. (Genesis 50:24)"
+      },
+      {
+       "who": "Narrator",
+       "text": "And so Genesis ends: a family in Egypt, holding on to a promise. The story of how God brings them out is still to come…"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Ye thought evil against me; but God meant it unto good.",
+      "ref": "Genesis 50:20"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Whose sons did Jacob bless with crossed hands?",
+   "options": [
+    "Judah’s",
+    "Joseph’s sons, Ephraim and Manasseh",
+    "Reuben’s",
+    "Esau’s"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 48:14."
+  },
+  {
+   "q": "Which son did Jacob call “a lion’s whelp”?",
+   "options": [
+    "Judah",
+    "Dan",
+    "Benjamin",
+    "Reuben"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 49:9."
+  },
+  {
+   "q": "What did Jacob say about Joseph?",
+   "options": [
+    "A fruitful bough by a well",
+    "A wolf",
+    "A lion",
+    "A strong ass"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 49:22."
+  },
+  {
+   "q": "Complete Joseph’s words: “Ye thought evil against me; but God…”",
+   "options": [
+    "“…forgot it”",
+    "“…meant it unto good”",
+    "“…was angry”",
+    "“…was far away”"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 50:20."
+  },
+  {
+   "q": "The sceptre would not depart from Judah until who came?",
+   "options": [
+    "Moses",
+    "Shiloh",
+    "Pharaoh",
+    "Joseph"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 49:10, pointing to the Messiah."
+  },
+  {
+   "q": "How did Joseph treat his brothers after their father died?",
+   "options": [
+    "He punished them",
+    "He comforted them and spoke kindly",
+    "He sent them away",
+    "He made them slaves"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 50:21."
+  }
+ ],
+ "reward": {
+  "xp": 200,
+  "card": "God Meant It for Good"
+ }
+}

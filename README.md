@@ -19,13 +19,13 @@ Controls: **WASD / arrows** to move, **Shift** to run, **Space** to jump, **drag
 
 | Area | What's in |
 |---|---|
-| Engine | React + React Three Fiber; reusable environment kits (garden, plains, mountain, desert, wilderness camp, village, battlefield, sea, creation); instanced scenery; height-field terrain; circle collisions; third-person follow camera |
+| Engine | React + React Three Fiber; reusable environment kits (garden, plains, mountain, desert, wilderness camp, village, battlefield, sea, creation, Egypt, city, and the Ark's deck in the Flood); instanced scenery; height-field terrain; circle collisions; third-person follow camera |
 | Character | Customizable low-poly pilgrim (name, skin tone, hair, outfits unlocked by progress), with a 3D preview |
 | Controls | Keyboard + mouse; touch joystick + action button; auto quality on phones |
 | Content system | `src/content/catalog.json` has all **500 stories** (tier, era, book, environment). Playable stories are data files in `src/content/stories/<id>.json`, loaded lazily. `npm run validate` checks every file |
 | Quest engine | Step types: `talk`, `reach`, `collect` (incl. animals that follow you), `deliver`, `activate`, `choice`, `timing`, `memory`, `match`, `tapCount`. Flags drive what appears in the world |
-| Stories | **Epic Realms:** Creation (1), Noah builds the Ark (9), David and Goliath (162, an early preview). **Genesis scenes:** 2, 3, 4, 5, 11, 12, 14, 18, 20, 26 |
-| Hidden stories | 152 hidden stories show as glowing "???" cards; secret scrolls in scenes discover them (7, 8, 16, 17, 25, 28, 158, 188 can be found now) |
+| Stories | **All of Genesis is playable (stories 1–45).** Epic Realms include Creation (1), Noah builds the Ark (9), Joseph rules Egypt (40), and David and Goliath (162, an early preview). |
+| Hidden stories | 152 hidden stories show as glowing "???" cards; secret scrolls in scenes discover them (7, 8, 16, 17, 25, 28, 32, 158, 188 can be found now) |
 | Progression | XP and levels, quizzes that get harder as you level up, star ratings, Scroll Library with filters, search and sharing, achievements, outfit unlocks, Bible-order unlocking, verse and Story of the Day, daily streak |
 | World map | 10 eras with hub-town names, the main path in Bible order and hidden side paths |
 | Safety & wellbeing | No ads, purchases or loot boxes; name filter; gentle break reminders; parental daily time limit with PIN |
@@ -49,13 +49,24 @@ Scripture quotations are from the King James Version (public domain). Narration 
 
 The people of the Bible are characters you come back to again and again as their lives unfold (`src/content/figures.json`, `src/game/figures.ts`).
 
-- **Life paths:** 17 key figures (Adam, Eve, Noah, Abraham, Sarah, Rebekah, David, Joseph, Moses, Ruth, Samuel, Elijah, Esther, Daniel, Mary, Peter and Paul). Each has a chain of life chapters mapped to catalog stories, from youth to old age.
+- **Life paths:** 27 key figures. Genesis has full heart-to-heart talks with Adam, Eve, Enoch, Methuselah, Noah, Abraham, Sarah, Lot, Hagar, Isaac, Rebekah, Jacob, Esau, Rachel, Leah, Joseph and Judah. David, Moses, Ruth, Samuel, Elijah, Esther, Daniel, Mary, Peter and Paul have their life paths mapped, ready for later books. Each has a chain of life chapters mapped to catalog stories, from youth to old age.
 - **Heart-to-hearts:** in a playable chapter, a figure shows 💛 over their head. Walk up and choose **💛 Sit with them** (or tap them) for an unhurried conversation about where they are in life. You ask questions, then say something from your heart: encourage them, stay with them, or pray together.
 - **They remember you:** your words are saved. Years later in the story they recall them. Sarah remembers you told her “God sees you”; Noah remembers the peg you hammered. People you've met before cheer and greet you by name.
 - **Bonds and journal:** each talk adds a keepsake memory to your journal and grows your friendship (Stranger → Beloved friend). Chapters where you play *as* the figure (David and Goliath) also add a memory.
 - **The 💛 Lives screen:** a timeline of each person's whole life. It shows the memories you made together and what you said, lets you replay chapters, and lists the chapters still to come.
 
 Conversations are imagined and labelled as such. They stay within the Bible text, and any words in quotation marks are KJV. To add a talk to a new story, add a chapter with `npc`, `open`, `topics`, `respond` and `keepsake` to the figure in `figures.json`. `npm run validate` checks that it points at a real NPC.
+
+## Genesis, story by story
+
+| Arc | Stories |
+|---|---|
+| Beginnings (1–13) | Creation, Adam and Eve, Eden, naming the animals, the Fall, Cain and Abel, Enoch, Methuselah, the Ark, the Flood (rain and rising water around the Ark's deck), the dove, the rainbow, Babel |
+| Abraham (14–25) | The call, Lot's choice, the rescue of Lot, Melchizedek, the stars, Hagar, the visitors at Mamre, pleading for Sodom, Lot's escape, Isaac's birth, Moriah, Sarah's death |
+| Isaac and Jacob (26–34) | Rebekah at the well, the birthright, Isaac's wells, the stolen blessing, Bethel, Rachel and Leah, the speckled flocks, wrestling at the Jabbok, Esau's embrace |
+| Joseph (35–45) | The coat and the dreams, the pit, Potiphar's house, the prison, Pharaoh's dreams, ruler of Egypt, the brothers bow, Benjamin and the silver cup, "I am Joseph", Jacob comes to Egypt, Jacob blesses his sons |
+
+Many figures remember what you said in earlier chapters (for example, Joseph in prison recalls what you told him in the pit).
 
 ## Adding a story
 
@@ -68,7 +79,7 @@ No code changes are needed.
 ## Roadmap
 
 - **Phase 2:** online multiplayer (Colyseus/WebSocket rooms), hub towns, safe chat, friends, leaderboards, Supabase accounts and progress sync
-- **Phase 3:** the rest of Genesis to Deuteronomy, and playable hidden stories
+- **Phase 3:** Exodus to Deuteronomy (Genesis is done), and playable hidden stories
 - **Phase 4:** Joshua to Malachi
 - **Phase 5:** the Gospels, Acts, the Epistles and Revelation
 - **Phase 6:** guilds, live events, teacher mode, recorded music and narration, optimization and deployment

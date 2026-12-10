@@ -2402,15 +2402,192 @@
    },
    {
     "story": 27,
-    "stage": "Father of twins"
+    "npc": "isaac",
+    "stage": "Father of twins",
+    "age": "About 75",
+    "mood": "Content, with a favorite",
+    "recall": [
+     {
+      "if": "said:25:sit",
+      "text": "You sat with me when Mother died, {name}. Then God gave me Rebekah, and now these two boys."
+     },
+     {
+      "if": "met:24",
+      "text": "You climbed Moriah with me, {name}. Now I have sons of my own."
+     }
+    ],
+    "open": [
+     "{name}! Sit, sit. Esau will be home soon with venison, if the deer are kind to him."
+    ],
+    "topics": [
+     {
+      "q": "What was it like waiting for children?",
+      "a": [
+       "Twenty years. I prayed for Rebekah, and the LORD answered.",
+       "My father waited twenty-five years for me. Waiting seems to run in our family!"
+      ]
+     },
+     {
+      "q": "Do you have a favorite son?",
+      "a": [
+       "Esau. He brings me venison and tells me stories of the hunt. I love that boy.",
+       "…Rebekah says I shouldn’t say that out loud. Perhaps she’s right."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Isaac sniffs the air hopefully.",
+     "options": [
+      {
+       "id": "both",
+       "text": "Jacob needs you too.",
+       "reply": "Hmm. The quiet one. Perhaps I should listen to him more."
+      },
+      {
+       "id": "prayer",
+       "text": "God answered your prayer for them.",
+       "reply": "He did. Never forget that, {name}. Prayer moves the hand of God."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for your sons.",
+       "reply": "LORD, make both my boys men who know You. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🦌",
+     "title": "Twenty years of praying",
+     "text": "Isaac prayed twenty years for children, and God answered with twins. He admitted he had a favorite."
+    },
+    "ref": "Gen 25:19-28"
    },
    {
     "story": 28,
-    "stage": "Digging the wells"
+    "npc": "isaac",
+    "stage": "Digging the wells",
+    "age": "Middle-aged",
+    "mood": "Peaceable",
+    "recall": [
+     {
+      "if": "said:27:prayer",
+      "text": "You told me prayer moves the hand of God, {name}. I’ve been praying over every well."
+     },
+     {
+      "if": "said:24:trust",
+      "text": "You told me on Moriah I could trust God, {name}. I’m still trusting Him, one well at a time."
+     }
+    ],
+    "open": [
+     "{name}, grab a shovel! My father dug these wells. The Philistines filled them. We dig again."
+    ],
+    "topics": [
+     {
+      "q": "Why not fight for the wells?",
+      "a": [
+       "I could. My men are strong. But a well with blood beside it isn’t much of a blessing.",
+       "My father let Lot choose first and God gave him everything. I’d rather move on and let God make room."
+      ]
+     },
+     {
+      "q": "Are you angry at the Philistines?",
+      "a": [
+       "A little, when my back aches.",
+       "But they’re jealous because God blessed us. That’s not a reason to hate them. It’s a reason to keep trusting."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Isaac leans on his shovel and wipes his face.",
+     "options": [
+      {
+       "id": "peace",
+       "text": "Peace is worth more than a well.",
+       "reply": "It is. And God has plenty of water under this ground."
+      },
+      {
+       "id": "room",
+       "text": "God will make room for you.",
+       "reply": "Rehoboth. I like the sound of that already."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for the next well.",
+       "reply": "LORD, give us water and peace together. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "⛲",
+     "title": "Let God make room",
+     "text": "Isaac gave up well after well rather than fight. He said he’d rather move on and let God make room. God did."
+    },
+    "ref": "Gen 26:12-33"
    },
    {
     "story": 29,
-    "stage": "The blessing"
+    "npc": "isaac",
+    "stage": "The blessing",
+    "age": "Old and blind",
+    "mood": "Trembling, then heartbroken",
+    "recall": [
+     {
+      "if": "said:27:both",
+      "text": "You told me Jacob needed me too, {name}. I didn’t listen well enough. Now look at my family."
+     },
+     {
+      "if": "met:28",
+      "text": "{name}… I know your voice. You dug wells with me at Gerar."
+     }
+    ],
+    "open": [
+     "Who is there? Come close, let me feel your hand. These eyes are no use anymore."
+    ],
+    "topics": [
+     {
+      "q": "What happened?",
+      "a": [
+       "I meant to bless Esau. Jacob came in his clothes, smelling of the field, and I blessed him instead.",
+       "I trembled when I knew. But I can’t take it back. He shall be blessed. God meant it for him, I see that now."
+      ]
+     },
+     {
+      "q": "Will your family be all right?",
+      "a": [
+       "Esau weeps and rages. Rebekah sends Jacob away. I loved one son more, and she loved the other.",
+       "Favorites, {name}. Don’t ever play favorites. It breaks things that are hard to mend."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Isaac reaches out a trembling hand.",
+     "options": [
+      {
+       "id": "comfort",
+       "text": "God is still keeping His promise.",
+       "reply": "Yes… even through our foolishness. He’s faithful when we aren’t."
+      },
+      {
+       "id": "lesson",
+       "text": "I won’t play favorites.",
+       "reply": "Good. Love each one as if they were the only one. That’s how God loves."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for both sons.",
+       "reply": "LORD, bless Esau too. Bring my boys back together someday. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🤲",
+     "title": "Don’t play favorites",
+     "text": "Blind Isaac said favorites break things that are hard to mend. God was faithful even when their family wasn’t."
+    },
+    "ref": "Gen 27"
    }
   ]
  },
@@ -2484,11 +2661,2447 @@
    },
    {
     "story": 27,
-    "stage": "Twins who struggle"
+    "npc": "rebekah",
+    "stage": "Twins who struggle",
+    "age": "A mother",
+    "mood": "Hopeful, but taking sides",
+    "recall": [
+     {
+      "if": "said:26:brave",
+      "text": "You asked if I would go with the servant, {name}. I said “I will go.” Here I am, years later, with twin boys!"
+     },
+     {
+      "if": "met:26",
+      "text": "{name}! You were at the well the day my whole life changed."
+     }
+    ],
+    "open": [
+     "{name}, welcome! Mind the boys. They’re probably arguing about something."
+    ],
+    "topics": [
+     {
+      "q": "What are your sons like?",
+      "a": [
+       "Esau is wild and loud and smells of the field. Jacob is quiet, clever, and always near the tents.",
+       "Isaac loves Esau’s hunting. I… I love Jacob. I know a mother shouldn’t have a favorite."
+      ]
+     },
+     {
+      "q": "What did God tell you about them?",
+      "a": [
+       "Before they were born, He said two nations were struggling inside me, and the elder would serve the younger.",
+       "I hold on to that. Maybe too tightly. Sometimes I think I need to help God make it happen."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Rebekah watches Jacob stirring the stew.",
+     "options": [
+      {
+       "id": "trust",
+       "text": "God can keep His promise without help.",
+       "reply": "…You’re right. I know you’re right. It’s just hard to wait."
+      },
+      {
+       "id": "both",
+       "text": "Both boys need your love.",
+       "reply": "They do. I’ll try to love Esau the way he needs to be loved."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for your family.",
+       "reply": "LORD, bring peace between my sons. And keep my hands from meddling. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🍲",
+     "title": "Helping God along",
+     "text": "Rebekah held on to God’s promise about her twins so tightly that she was tempted to make it happen herself."
+    },
+    "ref": "Gen 25:19-34"
    },
    {
     "story": 29,
-    "stage": "A painful plan"
+    "npc": "rebekah",
+    "stage": "A painful plan",
+    "age": "Older now",
+    "mood": "Determined, then grieving",
+    "recall": [
+     {
+      "if": "said:27:trust",
+      "text": "You told me God could keep His promise without my help, {name}. I didn’t listen. Look what it cost."
+     },
+     {
+      "if": "said:27:both",
+      "text": "You told me both boys needed my love. Now one hates the other, and I must send my favorite away."
+     }
+    ],
+    "open": [
+     "{name}… I got exactly what I wanted. And it feels like ashes."
+    ],
+    "topics": [
+     {
+      "q": "Why did you do it?",
+      "a": [
+       "God said the elder would serve the younger. Isaac was going to bless Esau anyway. I panicked.",
+       "I told Jacob to lie to his blind father. I cooked the goats myself. “Upon me be thy curse,” I said."
+      ]
+     },
+     {
+      "q": "What happens now?",
+      "a": [
+       "Esau wants to kill his brother. I’m sending Jacob to my brother Laban in Haran, just for a few days.",
+       "A few days. That’s what I keep telling myself."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Rebekah folds Jacob’s cloak with shaking hands.",
+     "options": [
+      {
+       "id": "grace",
+       "text": "God can still work through this.",
+       "reply": "I hope so. He’s kept promises through worse people than me, I suppose."
+      },
+      {
+       "id": "sorry",
+       "text": "I’m sorry it went this way.",
+       "reply": "So am I. Truly. I would undo it if I could."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for Jacob’s journey.",
+       "reply": "LORD, I was wrong. Protect my son anyway. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🧥",
+     "title": "A few days",
+     "text": "Rebekah got the blessing for Jacob by deceit, and lost him. She thought it would be a few days. She never saw him again."
+    },
+    "ref": "Gen 27"
+   }
+  ]
+ },
+ {
+  "id": "jacob",
+  "name": "Jacob",
+  "icon": "🪜",
+  "title": "The heel-grabber who became Israel",
+  "testament": "OT",
+  "tagline": "A schemer who ran from his brother, was met by God on a stone pillow, wrestled till dawn and limped away blessed.",
+  "look": {
+   "robe": "#4a7a9a",
+   "sash": "#e8c46b",
+   "hair": "#2b1d14",
+   "beard": true,
+   "head": "wrap",
+   "headColor": "#d8e0e8"
+  },
+  "chapters": [
+   {
+    "story": 27,
+    "npc": "jacob",
+    "stage": "The quiet twin",
+    "age": "A young man",
+    "mood": "Clever and restless",
+    "open": [
+     "Oh, hello, {name}. Esau calls me “the cook.” He thinks it’s an insult."
+    ],
+    "topics": [
+     {
+      "q": "What do you want most?",
+      "a": [
+       "The birthright. The promise God gave Grandfather Abraham. It should go through me. Mother says God said so!",
+       "Esau doesn’t even care about it. He cares about his stomach and his bow."
+      ]
+     },
+     {
+      "q": "Is it fair to bargain for it?",
+      "a": [
+       "Fair? Esau will sell anything when he’s hungry. That’s his choice, not mine.",
+       "…Though I suppose God doesn’t need me setting traps for my own brother."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Jacob stirs the red stew thoughtfully.",
+     "options": [
+      {
+       "id": "trust",
+       "text": "Trust God to give it, not tricks.",
+       "reply": "Trust and wait? That’s never been my strong point."
+      },
+      {
+       "id": "brother",
+       "text": "Esau is still your brother.",
+       "reply": "I know. I just wish he cared about the things I care about."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for you and Esau.",
+       "reply": "God of my fathers… make me the man You want, not the man I want. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🍲",
+     "title": "Trust is not my strong point",
+     "text": "Young Jacob wanted God’s promise so much he grabbed for it. He admitted trusting and waiting were not his strong points."
+    },
+    "ref": "Gen 25:27-34"
+   },
+   {
+    "story": 29,
+    "npc": "jacobGo",
+    "stage": "Running away",
+    "age": "A young man",
+    "mood": "Guilty and afraid",
+    "recall": [
+     {
+      "if": "said:27:trust",
+      "text": "You told me to trust God, not tricks, {name}. I didn’t. I got the blessing and lost everything else."
+     },
+     {
+      "if": "said:27:brother",
+      "text": "You reminded me Esau is my brother, {name}. Now my brother wants me dead."
+     }
+    ],
+    "open": [
+     "{name}… I have to go. Tonight. Before Esau finds me."
+    ],
+    "topics": [
+     {
+      "q": "How do you feel?",
+      "a": [
+       "Like a thief. I stood in front of my blind father and said “I am Esau.” Who does that?",
+       "Mother says it’s what God wanted. But I don’t think God wanted it like this."
+      ]
+     },
+     {
+      "q": "Where will you go?",
+      "a": [
+       "Haran. My mother’s brother Laban lives there.",
+       "I’ve never been further than a day’s walk from home. And I’m going alone."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Jacob ties a small bundle onto his staff.",
+     "options": [
+      {
+       "id": "god",
+       "text": "God goes with you.",
+       "reply": "Does He? After what I did? …I hope you’re right."
+      },
+      {
+       "id": "sorry",
+       "text": "Maybe one day you can make it right with Esau.",
+       "reply": "One day. If he doesn’t kill me first."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray before you go.",
+       "reply": "God of Abraham and Isaac… I don’t deserve You. Go with me anyway. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🎒",
+     "title": "Alone on the road",
+     "text": "Jacob got the blessing by a lie and left home alone, ashamed. He hoped God would go with him anyway."
+    },
+    "ref": "Gen 27:41-28:5"
+   },
+   {
+    "story": 30,
+    "npc": "jacob",
+    "as": true,
+    "stage": "A stone for a pillow",
+    "age": "A young man",
+    "mood": "Lonely, then amazed",
+    "recall": [
+     {
+      "if": "said:29:god",
+      "text": "You told me God would go with me, {name}. I didn’t believe it. Tonight I think I might find out."
+     }
+    ],
+    "open": [
+     "It’s getting dark, {name}. No fire, no tent. Just me and these stones."
+    ],
+    "topics": [
+     {
+      "q": "Are you afraid?",
+      "a": [
+       "Of wild animals? Of Esau following me? Of being forgotten? Yes. All of it.",
+       "I always had a plan before. Tonight I don’t have one."
+      ]
+     },
+     {
+      "q": "Do you think God sees you out here?",
+      "a": [
+       "Grandfather Abraham said God met him in strange places. Hagar said God saw her in the desert.",
+       "But they were good people. I’m a liar running away."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Jacob lays his head on the stone and looks up at the stars.",
+     "options": [
+      {
+       "id": "grace",
+       "text": "God meets us even when we don’t deserve it.",
+       "reply": "If that’s true, it would be the most wonderful thing I’ve ever heard."
+      },
+      {
+       "id": "stars",
+       "text": "Look at the stars. God promised your grandfather those.",
+       "reply": "As many as the stars… I wonder if I’m one of them."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray before you sleep.",
+       "reply": "LORD, if You’re here… I could use You tonight. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🪜",
+     "title": "Surely the LORD is in this place",
+     "text": "Jacob thought he was alone with a stone for a pillow. God opened heaven over him and said, “I am with thee.”"
+    },
+    "ref": "Gen 28:10-22"
+   },
+   {
+    "story": 31,
+    "npc": "jacob",
+    "stage": "Love at the well",
+    "age": "A young man",
+    "mood": "Head over heels",
+    "recall": [
+     {
+      "if": "said:30:grace",
+      "text": "{name}, you told me God meets us even when we don’t deserve it. He did, at Bethel! And now… look who’s coming to the well!"
+     },
+     {
+      "if": "met:30",
+      "text": "You were at Bethel with me, {name}! God promised to be with me, and here I am in Haran."
+     }
+    ],
+    "open": [
+     "{name}! Have you seen Rachel? Of course you have. Isn’t she… isn’t she wonderful?"
+    ],
+    "topics": [
+     {
+      "q": "Seven years? Really?",
+      "a": [
+       "I would work seventy for her. Seven years will go by like a few days.",
+       "Laban drives a hard bargain. But some things are worth everything."
+      ]
+     },
+     {
+      "q": "What about Leah?",
+      "a": [
+       "Leah? She’s kind, I suppose. Her eyes are tender. But Rachel…",
+       "…That came out wrong. I shouldn’t compare them. I know what it’s like to be the one who isn’t chosen."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Jacob grins, watching Rachel with her sheep.",
+     "options": [
+      {
+       "id": "happy",
+       "text": "I’m happy for you!",
+       "reply": "Thank you! God brought me straight to her well. Just like Grandfather’s servant and my mother!"
+      },
+      {
+       "id": "leah",
+       "text": "Be kind to Leah too.",
+       "reply": "You’re right. Everyone deserves to be seen."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s thank God for leading you here.",
+       "reply": "LORD, You kept Your Bethel promise. Thank You. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "💕",
+     "title": "Like a few days",
+     "text": "Jacob said he’d work seventy years for Rachel. God led him straight to her well, just as He led Abraham’s servant to his mother."
+    },
+    "ref": "Gen 29:1-20"
+   },
+   {
+    "story": 32,
+    "npc": "jacob",
+    "stage": "Twenty years with Laban",
+    "age": "Middle-aged",
+    "mood": "Weary, but provided for",
+    "recall": [
+     {
+      "if": "said:31:leah",
+      "text": "You told me to be kind to Leah, {name}. I’ve… not been as kind as I should. God has been kind to her, though."
+     },
+     {
+      "if": "met:31",
+      "text": "{name}! Twenty years since you watched me roll the stone from that well."
+     }
+    ],
+    "open": [
+     "{name}, Laban changed my wages again. Ten times now. I’ve stopped counting."
+    ],
+    "topics": [
+     {
+      "q": "How do you put up with it?",
+      "a": [
+       "Days I was consumed by heat, nights by frost, and sleep fled from my eyes. That’s been my life here.",
+       "But every time Laban changed the deal, God changed the flocks. He saw everything."
+      ]
+     },
+     {
+      "q": "Do you remember Bethel?",
+      "a": [
+       "Every day. “I am with thee, and will keep thee.” He has.",
+       "Now He says go home. And going home means facing Esau."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Jacob counts his spotted goats with a tired smile.",
+     "options": [
+      {
+       "id": "seen",
+       "text": "God saw how you were treated.",
+       "reply": "He did. And He took Laban’s flocks and gave them to me. God is just."
+      },
+      {
+       "id": "home",
+       "text": "It’s time to go home.",
+       "reply": "Yes. I’m afraid, but He said He’d be with me."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray about Esau.",
+       "reply": "LORD, soften my brother’s heart. And mine. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🐐",
+     "title": "God changed the flocks",
+     "text": "Laban changed Jacob’s wages ten times, but every time, God changed the flocks. He saw everything."
+    },
+    "ref": "Gen 30:25-31:16"
+   },
+   {
+    "story": 33,
+    "npc": "jacob",
+    "stage": "The night before",
+    "age": "Middle-aged",
+    "mood": "Terrified, praying",
+    "recall": [
+     {
+      "if": "said:32:home",
+      "text": "You said it was time to go home, {name}. Now Esau is coming with four hundred men."
+     },
+     {
+      "if": "said:30:grace",
+      "text": "At Bethel you told me God meets us when we don’t deserve it, {name}. I need Him to meet me tonight."
+     }
+    ],
+    "open": [
+     "{name}, four hundred men. I’ve sent gifts, I’ve split my camp, I’ve prayed… and I’m still shaking."
+    ],
+    "topics": [
+     {
+      "q": "What did you pray?",
+      "a": [
+       "I told Him I’m not worthy of the least of His mercies. It’s true. I crossed this river with only a staff, and look at me now.",
+       "Then I begged Him: save me from my brother. I fear him."
+      ]
+     },
+     {
+      "q": "What are you going to do?",
+      "a": [
+       "Send everyone across the river. Then wait. Alone.",
+       "I’ve been running from my brother, and maybe from God, for twenty years. No more running."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Jacob stares into the dark water of the Jabbok.",
+     "options": [
+      {
+       "id": "hold",
+       "text": "Hold on to God tonight.",
+       "reply": "Hold on… yes. I’ve grabbed for everything else my whole life. Tonight I’ll hold on to Him."
+      },
+      {
+       "id": "worthy",
+       "text": "God’s mercies were never about being worthy.",
+       "reply": "Then I have hope. Because I am not."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray together one more time.",
+       "reply": "LORD, deliver me. And change me. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🌊",
+     "title": "No more running",
+     "text": "By the Jabbok, Jacob said he’d been running for twenty years. That night he stopped running and held on to God."
+    },
+    "ref": "Gen 32"
+   },
+   {
+    "story": 34,
+    "npc": "jacob",
+    "stage": "Israel, limping home",
+    "age": "Middle-aged",
+    "mood": "Humbled and amazed",
+    "recall": [
+     {
+      "if": "said:33:hold",
+      "text": "{name}, you told me to hold on to God. I did, all night. He gave me a new name: Israel!"
+     },
+     {
+      "if": "met:33",
+      "text": "You were at the Jabbok, {name}. You saw me wrestle. Every step I take now reminds me."
+     }
+    ],
+    "open": [
+     "Do you see my limp, {name}? I’m going to meet my brother like this. No tricks. No running."
+    ],
+    "topics": [
+     {
+      "q": "What will you say to Esau?",
+      "a": [
+       "I’ll call him “my lord.” I’ll bow seven times. I deserve whatever he decides.",
+       "The old Jacob would have had a plan. Israel just has God."
+      ]
+     },
+     {
+      "q": "How has God changed you?",
+      "a": [
+       "I used to grab: my brother’s heel, his birthright, his blessing.",
+       "Now I hold on to God and let Him give. It’s a better way to live, even with a limp."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Jacob straightens his cloak and looks toward the dust cloud.",
+     "options": [
+      {
+       "id": "brave",
+       "text": "You can do this.",
+       "reply": "Not by my strength. By His. Walk with me?"
+      },
+      {
+       "id": "forgive",
+       "text": "Maybe Esau will forgive you.",
+       "reply": "If he does, it will be God’s doing, not mine."
+      },
+      {
+       "id": "pray",
+       "text": "One last prayer?",
+       "reply": "LORD, I’m ready. Whatever happens. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🦵",
+     "title": "A better way to live",
+     "text": "Israel limped toward his brother with no tricks. He said he used to grab, and now he holds on to God and lets Him give."
+    },
+    "ref": "Gen 33"
+   },
+   {
+    "story": 35,
+    "npc": "jacob",
+    "stage": "A father’s favourite",
+    "age": "Old",
+    "mood": "Doting, and a little blind to it",
+    "recall": [
+     {
+      "if": "said:33:hold",
+      "text": "{name}! You told me to hold on to God at the Jabbok. I limp every day, and I’m glad of it."
+     }
+    ],
+    "open": [
+     "{name}, look at Joseph in his new coat! Rachel’s boy. He has her eyes."
+    ],
+    "topics": [
+     {
+      "q": "Why does Joseph get a special coat?",
+      "a": [
+       "He’s the son of my old age. And of Rachel… she was everything to me.",
+       "The others have their mothers. Joseph only has me."
+      ]
+     },
+     {
+      "q": "Do the brothers mind?",
+      "a": [
+       "Mind? They’re grown men. They’ll get over a coat.",
+       "…Though I did see Simeon’s face. Hmm."
+      ]
+     },
+     {
+      "q": "What do you make of Joseph’s dreams?",
+      "a": [
+       "I scolded him. Shall I and thy mother and thy brethren bow down to thee?",
+       "But I keep thinking about them. God spoke to me in dreams once too."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Jacob smooths the bright sleeve of the coat.",
+     "options": [
+      {
+       "id": "fair",
+       "text": "The other sons need your love too.",
+       "reply": "I know what it is to be the son who wasn’t favoured. I should know better. I really should."
+      },
+      {
+       "id": "dreams",
+       "text": "Maybe God is speaking through Joseph.",
+       "reply": "Maybe. I’ll keep the saying in my heart."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for your whole family.",
+       "reply": "LORD, You love all of them. Help me to as well. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🧥",
+     "title": "The son of his old age",
+     "text": "Jacob, once the unfavoured son, made a coat for his favourite. He admitted he should have known better."
+    },
+    "ref": "Gen 37:3-11"
+   },
+   {
+    "story": 36,
+    "npc": "jacob",
+    "stage": "A torn coat",
+    "age": "Old",
+    "mood": "Broken-hearted",
+    "recall": [
+     {
+      "if": "said:35:fair",
+      "text": "You told me the other boys needed my love too, {name}. I didn’t listen. And now…"
+     }
+    ],
+    "open": [
+     "{name}… they brought me his coat. Torn. Covered in blood."
+    ],
+    "topics": [
+     {
+      "q": "What happened?",
+      "a": [
+       "An evil beast hath devoured him. Joseph is without doubt rent in pieces.",
+       "I sent him to check on his brothers. I sent him."
+      ]
+     },
+     {
+      "q": "Can anyone comfort you?",
+      "a": [
+       "My sons and daughters try. I won’t let them.",
+       "For I will go down into the grave unto my son mourning."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Jacob holds the torn coat to his face.",
+     "options": [
+      {
+       "id": "sit",
+       "text": "Sit quietly with him.",
+       "reply": "…Thank you. Don’t say anything. Just stay."
+      },
+      {
+       "id": "god",
+       "text": "God hasn’t forgotten Joseph.",
+       "reply": "I want to believe that. I can’t, today."
+      },
+      {
+       "id": "pray",
+       "text": "Pray for him in his grief.",
+       "reply": "Father in heaven, hold Jacob when he cannot hold on. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🩸",
+     "title": "He refused to be comforted",
+     "text": "Jacob was deceived with a goat’s blood, just as he once deceived his father with goatskins. He mourned Joseph for twenty-two years."
+    },
+    "ref": "Gen 37:31-35"
+   },
+   {
+    "story": 44,
+    "npc": "jacobMeet",
+    "stage": "Joseph is yet alive",
+    "age": "130 years old",
+    "mood": "Overwhelmed with joy",
+    "recall": [
+     {
+      "if": "said:36:god",
+      "text": "{name}, you told me God hadn’t forgotten Joseph. I couldn’t believe it. You were right. You were right!"
+     },
+     {
+      "if": "met:36",
+      "text": "{name}, you sat with me the day they brought the torn coat. And now look!"
+     }
+    ],
+    "open": [
+     "{name}! My son! My son is alive!"
+    ],
+    "topics": [
+     {
+      "q": "How does it feel?",
+      "a": [
+       "Now let me die, since I have seen thy face, because thou art yet alive.",
+       "Twenty-two years of grief, gone in one embrace."
+      ]
+     },
+     {
+      "q": "Were you afraid to come to Egypt?",
+      "a": [
+       "Yes. But God spoke to me at Beersheba: I will go down with thee.",
+       "He has been my shepherd all my life long. Even in Egypt."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Jacob won’t let go of Joseph’s hand.",
+     "options": [
+      {
+       "id": "restore",
+       "text": "God gave back what was lost.",
+       "reply": "And more besides. He gave me grandsons I never thought I’d see."
+      },
+      {
+       "id": "shepherd",
+       "text": "God really has been your shepherd.",
+       "reply": "From the stone pillow to this day. Every step."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s thank God together.",
+       "reply": "God of Bethel, You kept every promise. Thank You. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🤗",
+     "title": "A good while",
+     "text": "Joseph fell on his father’s neck and wept a good while. Twenty-two years of grief ended in one embrace."
+    },
+    "ref": "Gen 46:29-30"
+   },
+   {
+    "story": 45,
+    "npc": "jacob",
+    "stage": "Gathered to his people",
+    "age": "147 years old",
+    "mood": "At peace",
+    "recall": [
+     {
+      "if": "said:44:shepherd",
+      "text": "You said God has been my shepherd, {name}. I told my grandsons the same: the God which fed me all my life long."
+     },
+     {
+      "if": "met:30",
+      "text": "{name}… you were with me at Bethel, when I had a stone for a pillow. And now I have a bed and twelve sons around it."
+     }
+    ],
+    "open": [
+     "Come close, {name}. My eyes are dim, like my father Isaac’s were."
+    ],
+    "topics": [
+     {
+      "q": "Are you afraid?",
+      "a": [
+       "No. I have waited for thy salvation, O LORD.",
+       "Bury me with Abraham and Isaac, in the cave at Machpelah. The promise is there, not here."
+      ]
+     },
+     {
+      "q": "Why did you cross your hands?",
+      "a": [
+       "I know it, my son, I know it. The younger shall be greater.",
+       "God chose me when I didn’t deserve it. I’ve learned His blessings are grace, not birth order."
+      ]
+     },
+     {
+      "q": "What do you want your sons to remember?",
+      "a": [
+       "That the God of Abraham and Isaac is their God.",
+       "And that Judah will carry the sceptre. Something great will come from Judah."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Israel rests his hand on yours.",
+     "options": [
+      {
+       "id": "well",
+       "text": "You finished well, Israel.",
+       "reply": "I started badly. God finished me well. That’s the difference."
+      },
+      {
+       "id": "promise",
+       "text": "God will keep the promise after you’re gone.",
+       "reply": "Yes. He always has. He always will."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray one last time.",
+       "reply": "LORD, into Your hands. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🌅",
+     "title": "God finished me well",
+     "text": "The heel-grabber became Israel. At the end he said: I started badly; God finished me well."
+    },
+    "ref": "Gen 48-49"
+   }
+  ]
+ },
+ {
+  "id": "esau",
+  "name": "Esau",
+  "icon": "🏹",
+  "title": "The hunter who forgave",
+  "testament": "OT",
+  "tagline": "A wild, impulsive hunter who traded his birthright for stew, raged at his brother, and twenty years later ran to embrace him.",
+  "look": {
+   "robe": "#8a4a2a",
+   "sash": "#3a2a1a",
+   "hair": "#b0502a",
+   "beard": true,
+   "skin": "#b8784e"
+  },
+  "chapters": [
+   {
+    "story": 27,
+    "npc": "esau",
+    "stage": "The hungry hunter",
+    "age": "A young man",
+    "mood": "Loud and impulsive",
+    "open": [
+     "Shh! Oh, it’s you, {name}. You scared off a deer. Doesn’t matter, I’ve caught nothing all day."
+    ],
+    "topics": [
+     {
+      "q": "What do you love most?",
+      "a": [
+       "The open field! The bow in my hand, the wind, the chase!",
+       "Tents are for Jacob. I’d go crazy sitting around all day like him."
+      ]
+     },
+     {
+      "q": "What is the birthright to you?",
+      "a": [
+       "Some old promise to Grandfather Abraham. Land we don’t even own yet.",
+       "I mean, I’ll get it someday. But it doesn’t fill your stomach, does it?"
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Esau’s stomach growls loudly.",
+     "options": [
+      {
+       "id": "precious",
+       "text": "That promise is precious.",
+       "reply": "Precious? You sound like my mother. …Maybe. I’ll think about it after dinner."
+      },
+      {
+       "id": "hungry",
+       "text": "Let’s get you something to eat.",
+       "reply": "Finally, someone sensible! What’s that smell from camp?"
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for you.",
+       "reply": "Er… sure. God, let me catch something. And… whatever else I need. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🏹",
+     "title": "After dinner",
+     "text": "Esau said God’s promise doesn’t fill your stomach. He promised to think about it after dinner. He sold it before."
+    },
+    "ref": "Gen 25:27-34"
+   },
+   {
+    "story": 29,
+    "npc": "esauBack",
+    "stage": "Bless me also",
+    "age": "A young man",
+    "mood": "Heartbroken and furious",
+    "recall": [
+     {
+      "if": "said:27:precious",
+      "text": "You told me the birthright was precious, {name}. I laughed. I’m not laughing now."
+     }
+    ],
+    "open": [
+     "He took it. He took it AGAIN. First my birthright, now my blessing."
+    ],
+    "topics": [
+     {
+      "q": "What will you do?",
+      "a": [
+       "When Father dies, I’ll kill him. I swear I will.",
+       "…I don’t know. I don’t know anything right now except that it hurts."
+      ]
+     },
+     {
+      "q": "Did you lose everything?",
+      "a": [
+       "Father had one small blessing left for me. One.",
+       "I cried like a baby in front of him. “Bless me, even me also, O my father.”"
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Esau’s fists are clenched and his eyes are wet.",
+     "options": [
+      {
+       "id": "anger",
+       "text": "Don’t let anger rule you.",
+       "reply": "Easy to say! …But I hear you. I don’t want to become a murderer like Cain."
+      },
+      {
+       "id": "hurt",
+       "text": "You were wronged. I’m sorry.",
+       "reply": "Thank you. At least someone sees it."
+      },
+      {
+       "id": "pray",
+       "text": "Can I pray for you?",
+       "reply": "…Yes. I don’t know how to pray when I’m this angry.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "💔",
+     "title": "Bless me also",
+     "text": "Esau wept, “Bless me, even me also, O my father.” His anger burned. But anger didn’t get the last word in his story."
+    },
+    "ref": "Gen 27:30-41"
+   },
+   {
+    "story": 34,
+    "npc": "esauMet",
+    "stage": "Running to his brother",
+    "age": "Middle-aged",
+    "mood": "Overflowing",
+    "recall": [
+     {
+      "if": "said:29:anger",
+      "text": "{name}! You told me not to let anger rule me. It took twenty years, but I listened!"
+     },
+     {
+      "if": "said:29:hurt",
+      "text": "You said you were sorry for what happened, {name}. That stayed with me. Look, my brother is home!"
+     }
+    ],
+    "open": [
+     "{name}! Did you see? I ran! I didn’t even plan it, my legs just went!"
+    ],
+    "topics": [
+     {
+      "q": "Why did you forgive him?",
+      "a": [
+       "Twenty years is a long time to carry anger. It gets heavy.",
+       "God gave me a good life, a big family, plenty of flocks. I have enough. I didn’t need revenge, I needed my brother."
+      ]
+     },
+     {
+      "q": "What about the gifts?",
+      "a": [
+       "I said keep them! He insisted. Said seeing my face was like seeing God’s face.",
+       "Me? Like the face of God? Nobody’s ever said anything like that about me."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Esau wipes his eyes and laughs.",
+     "options": [
+      {
+       "id": "godlike",
+       "text": "Your forgiveness showed God’s heart.",
+       "reply": "Then maybe I wasn’t so far from God as everyone thought."
+      },
+      {
+       "id": "brothers",
+       "text": "You’re brothers again.",
+       "reply": "Brothers again. I like the sound of that."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s thank God together.",
+       "reply": "Thank You, God, for bringing my brother home. Amen!",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🤗",
+     "title": "I have enough",
+     "text": "Esau said anger gets heavy after twenty years. He had enough. He didn’t need revenge, he needed his brother."
+    },
+    "ref": "Gen 33:1-16"
+   }
+  ]
+ },
+ {
+  "id": "rachel",
+  "name": "Rachel",
+  "icon": "🐑",
+  "title": "The shepherdess",
+  "testament": "OT",
+  "tagline": "The shepherd girl Jacob loved at first sight, who longed and waited for a child, and became mother of Joseph.",
+  "look": {
+   "robe": "#d87a8a",
+   "sash": "#f2d16b",
+   "hair": "#2b1d14",
+   "head": "veil",
+   "headColor": "#f6e2e8"
+  },
+  "chapters": [
+   {
+    "story": 31,
+    "npc": "rachelWell",
+    "stage": "At the well",
+    "age": "A young woman",
+    "mood": "Surprised and delighted",
+    "open": [
+     "{name}! Did you see that? He rolled the stone away all by himself!"
+    ],
+    "topics": [
+     {
+      "q": "Who is this stranger?",
+      "a": [
+       "My cousin! Rebekah’s son, from far away in Canaan. He wept when he saw me.",
+       "Nobody has ever wept for joy to see me. Usually people just want the sheep watered."
+      ]
+     },
+     {
+      "q": "Do you like being a shepherdess?",
+      "a": [
+       "I love it. I know every sheep by name.",
+       "My sister Leah stays in the house. People say I’m the pretty one. I wish they wouldn’t. It hurts her."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Rachel laughs and pats a lamb.",
+     "options": [
+      {
+       "id": "sister",
+       "text": "That’s kind, thinking of Leah.",
+       "reply": "She’s my sister. I just wish people saw her the way I do."
+      },
+      {
+       "id": "future",
+       "text": "Maybe God brought him here for you.",
+       "reply": "Oh! Don’t say that, I’ll blush."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s thank God for this meeting.",
+       "reply": "Thank You, God, for bringing family across the desert. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🐑",
+     "title": "Every sheep by name",
+     "text": "Rachel knew every sheep by name. She wished people saw her sister Leah the way she did."
+    },
+    "ref": "Gen 29:9-12"
+   },
+   {
+    "story": 32,
+    "npc": "rachel",
+    "stage": "Mother of Joseph",
+    "age": "A wife and mother",
+    "mood": "Grateful, and ready to go",
+    "recall": [
+     {
+      "if": "said:31:sister",
+      "text": "You said it was kind of me to think of Leah, {name}. I haven’t always been kind since. Jealousy is a terrible thing."
+     },
+     {
+      "if": "met:31",
+      "text": "{name}! You were at the well the day Jacob came. Look at us now: a son at last!"
+     }
+    ],
+    "open": [
+     "{name}, meet Joseph! I waited so many years for him. God remembered me."
+    ],
+    "topics": [
+     {
+      "q": "What was the waiting like?",
+      "a": [
+       "Bitter. Leah had son after son. I said to Jacob, “Give me children, or else I die.”",
+       "Then God remembered me, and hearkened to me. I named him Joseph: “The LORD shall add to me another son.”"
+      ]
+     },
+     {
+      "q": "Are you ready to leave Haran?",
+      "a": [
+       "Father treats us like strangers now. Yes, I’m ready.",
+       "But it’s a long road. Pray for me."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Rachel watches Joseph chasing a lamb.",
+     "options": [
+      {
+       "id": "remembered",
+       "text": "God remembered you.",
+       "reply": "He did. Just like He remembered Noah, and Sarah. He never forgets."
+      },
+      {
+       "id": "joseph",
+       "text": "Joseph is going to be special.",
+       "reply": "I think so too. He has dreams in his eyes."
+      },
+      {
+       "id": "pray",
+       "text": "I’ll pray for your journey.",
+       "reply": "Thank you. LORD, bring us safely to Canaan. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "👶",
+     "title": "God remembered me",
+     "text": "After years of waiting and jealousy, God remembered Rachel and gave her Joseph."
+    },
+    "ref": "Gen 30:22-24"
+   },
+   {
+    "story": 33,
+    "npc": "rachel",
+    "stage": "Crossing the Jabbok",
+    "age": "A mother",
+    "mood": "Brave for her son",
+    "recall": [
+     {
+      "if": "said:32:joseph",
+      "text": "You said Joseph would be special, {name}. I’m holding his hand very tightly tonight."
+     }
+    ],
+    "open": [
+     "{name}, Jacob is sending us across the river. In the dark. With Esau’s army coming."
+    ],
+    "topics": [
+     {
+      "q": "Are you scared?",
+      "a": [
+       "Terrified. Jacob put me and Joseph at the very back. He wants us safest.",
+       "I know what that means. He loves us most. I wish he didn’t make it so obvious to Leah."
+      ]
+     },
+     {
+      "q": "What do you hope for?",
+      "a": [
+       "That the brothers will make peace. That Joseph will grow up with no enemies.",
+       "Families should be safe places, shouldn’t they?"
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Rachel lifts Joseph onto her hip at the water’s edge.",
+     "options": [
+      {
+       "id": "safe",
+       "text": "God will keep you safe.",
+       "reply": "I believe it. Help me across these stones?"
+      },
+      {
+       "id": "leah",
+       "text": "Leah needs to feel loved too.",
+       "reply": "You’re right. I’ll go and walk beside her."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray as we cross.",
+       "reply": "LORD, carry us across. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🌙",
+     "title": "Families should be safe",
+     "text": "Crossing the Jabbok in the dark, Rachel hoped Joseph would grow up with no enemies. She said families should be safe places."
+    },
+    "ref": "Gen 32:22-23"
+   }
+  ]
+ },
+ {
+  "id": "leah",
+  "name": "Leah",
+  "icon": "🎶",
+  "title": "Mother of Judah",
+  "testament": "OT",
+  "tagline": "The sister nobody chose, whom God saw. From her son Judah came King David, and Jesus.",
+  "look": {
+   "robe": "#8a7ac0",
+   "sash": "#e8c46b",
+   "hair": "#3b2a1e",
+   "head": "veil",
+   "headColor": "#e6e0f2"
+  },
+  "chapters": [
+   {
+    "story": 31,
+    "npc": "leah",
+    "stage": "The unchosen sister",
+    "age": "A young woman",
+    "mood": "Hurt, then praising",
+    "open": [
+     "You came to see me? Most people come to see Rachel."
+    ],
+    "topics": [
+     {
+      "q": "How do you feel about Jacob?",
+      "a": [
+       "I love him. And he… tolerates me. He wanted Rachel. Everyone knows it.",
+       "Father put me in that wedding veil. I didn’t ask for any of this."
+      ]
+     },
+     {
+      "q": "What have you named your sons?",
+      "a": [
+       "Reuben: “Now my husband will love me.” Simeon: “The LORD heard I was hated.” Levi: “Now he will be joined to me.”",
+       "And this little one? Judah. “Now will I praise the LORD.” I’m done naming my children after my sadness."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Leah holds baby Judah close.",
+     "options": [
+      {
+       "id": "seen",
+       "text": "God sees you, Leah.",
+       "reply": "He does. He’s the only one who always has. That’s enough."
+      },
+      {
+       "id": "praise",
+       "text": "I love the name Judah.",
+       "reply": "Praise. Whatever Jacob does, I will praise the LORD."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s praise God together.",
+       "reply": "LORD, You saw me when no one else did. Now will I praise You! Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🎶",
+     "title": "Now will I praise the LORD",
+     "text": "Leah stopped naming her children after her sadness. She named her fourth son Judah: “Now will I praise the LORD.”"
+    },
+    "ref": "Gen 29:31-35"
+   },
+   {
+    "story": 34,
+    "npc": "leah",
+    "stage": "In the middle of the line",
+    "age": "A mother of many",
+    "mood": "Steady in God",
+    "recall": [
+     {
+      "if": "said:31:praise",
+      "text": "You loved the name Judah, {name}. Look at him now, walking beside me, nearly grown!"
+     },
+     {
+      "if": "said:31:seen",
+      "text": "You told me God sees me, {name}. I’ve held on to that for years."
+     }
+    ],
+    "open": [
+     "{name}. Jacob put Rachel at the back, safest. I’m in the middle. I know what it means. It’s all right."
+    ],
+    "topics": [
+     {
+      "q": "Doesn’t it hurt?",
+      "a": [
+       "Of course it does. But I learned a long time ago not to measure my worth by Jacob’s eyes.",
+       "God opened my womb when He saw I was unloved. He has been my safe place."
+      ]
+     },
+     {
+      "q": "What do you hope for your children?",
+      "a": [
+       "That they’ll love the LORD. That Judah will live up to his name.",
+       "Somehow I feel God has something big for Judah. Something to do with praise."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Leah smiles at her sons standing tall beside her.",
+     "options": [
+      {
+       "id": "worth",
+       "text": "Your worth comes from God.",
+       "reply": "It does. And that can never be put at the back of the line."
+      },
+      {
+       "id": "judah",
+       "text": "Judah will be great.",
+       "reply": "From your lips to God’s ears, {name}!"
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for your sons.",
+       "reply": "LORD, make my sons men of praise. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "👑",
+     "title": "Never at the back of the line",
+     "text": "Leah said her worth didn’t come from Jacob’s eyes. From her son Judah came King David, and Jesus."
+    },
+    "ref": "Gen 33:1-2; Matt 1:2-3"
+   }
+  ]
+ },
+ {
+  "id": "joseph",
+  "name": "Joseph",
+  "icon": "🧥",
+  "title": "The dreamer",
+  "testament": "OT",
+  "tagline": "Hated by his brothers and sold as a slave, he never stopped trusting the God who meant it for good.",
+  "look": {
+   "robe": "#d86a4a",
+   "sash": "#4a8ad8",
+   "hair": "#3b2a1e"
+  },
+  "chapters": [
+   {
+    "story": 34,
+    "npc": "joseph",
+    "stage": "A little boy coming home",
+    "age": "About six",
+    "mood": "Curious about everything",
+    "open": [
+     "Hello! I’m Joseph. Father says we’re going HOME. I’ve never been home before."
+    ],
+    "topics": [
+     {
+      "q": "Who was that big hairy man?",
+      "a": [
+       "That was Uncle Esau! Father was so scared of him, but Uncle Esau cried and hugged him.",
+       "Mother held me behind everyone else. She always keeps me safest."
+      ]
+     },
+     {
+      "q": "Why does your father limp?",
+      "a": [
+       "He says he wrestled with God all night. And God won, but Father won too? I don’t understand it.",
+       "He has a new name now: Israel."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Little Joseph tugs your sleeve.",
+     "options": [
+      {
+       "id": "listen",
+       "text": "Listen to your father’s stories about God.",
+       "reply": "I will! I love the one about the ladder to heaven."
+      },
+      {
+       "id": "brothers",
+       "text": "Be kind to your big brothers.",
+       "reply": "I try. They’re so big, though. And loud."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray a little prayer.",
+       "reply": "God of Father, be my God too. Amen!",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🧒",
+     "title": "The ladder story",
+     "text": "Little Joseph’s favourite story was his father’s ladder to heaven. He wanted God to be his God too."
+    },
+    "ref": "Gen 33:1-7"
+   },
+   {
+    "story": 35,
+    "npc": "josephCoat",
+    "stage": "Seventeen and dreaming",
+    "age": "17",
+    "mood": "Excited, a bit naive",
+    "recall": [
+     {
+      "if": "said:34:listen",
+      "text": "{name}! You told me to listen to Father’s stories about God. I did. And now God is giving ME dreams!"
+     }
+    ],
+    "open": [
+     "{name}, do you like my coat? Father made it just for me! And I had the most amazing dream…"
+    ],
+    "topics": [
+     {
+      "q": "Tell me the dreams.",
+      "a": [
+       "Our sheaves were in the field, and my sheaf stood up, and all of theirs bowed to mine! Then the sun, moon and eleven stars bowed to me!",
+       "I think it means something. Something from God."
+      ]
+     },
+     {
+      "q": "Why are your brothers angry?",
+      "a": [
+       "I… told Father about some bad things they did. And then the dreams. And the coat.",
+       "Maybe I should have kept some of it to myself."
+      ]
+     },
+     {
+      "q": "What do you think God wants?",
+      "a": [
+       "I don’t know yet. But Father always says God keeps His promises, even if it takes a long time."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Joseph spins to show off the coat’s colours.",
+     "options": [
+      {
+       "id": "humble",
+       "text": "Hold your dreams humbly.",
+       "reply": "Humbly… I’ll try. It’s hard when they’re so exciting!"
+      },
+      {
+       "id": "trust",
+       "text": "God will make His dreams come true His way.",
+       "reply": "His way. Not mine. I’ll remember that."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray about your dreams.",
+       "reply": "LORD, if these dreams are from You, make me ready for them. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🌾",
+     "title": "Sheaves and stars",
+     "text": "Seventeen-year-old Joseph dreamed his family would bow to him. He didn’t yet know how long and hard the road to that dream would be."
+    },
+    "ref": "Gen 37:1-11"
+   },
+   {
+    "story": 36,
+    "npc": "josephPit",
+    "stage": "In the pit",
+    "age": "17",
+    "mood": "Terrified",
+    "recall": [
+     {
+      "if": "said:35:trust",
+      "text": "{name}… you said God would make His dreams come true His way. Is THIS His way?"
+     },
+     {
+      "if": "said:35:humble",
+      "text": "You told me to hold my dreams humbly, {name}. I wish I had."
+     }
+    ],
+    "open": [
+     "{name}! Help! They took my coat. They threw me in here. Why won’t they listen?"
+    ],
+    "topics": [
+     {
+      "q": "What happened?",
+      "a": [
+       "I came to find them, like Father asked. They saw me coming and… Reuben said not to kill me. So they threw me in here instead.",
+       "I begged them. They just sat down and ate."
+      ]
+     },
+     {
+      "q": "Do you still trust God?",
+      "a": [
+       "I… I don’t know. I can’t see anything down here but sky.",
+       "Father said God met him when he was alone with a stone for a pillow. Maybe God can meet me in a pit."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Joseph looks up at you from the bottom of the dry pit.",
+     "options": [
+      {
+       "id": "with",
+       "text": "God is with you, even here.",
+       "reply": "Even here… hold on to that for me, please."
+      },
+      {
+       "id": "dream",
+       "text": "Remember your dreams. God isn’t finished.",
+       "reply": "The sheaves… the stars… they feel so far away right now."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray together, right now.",
+       "reply": "LORD, I’m scared. Don’t let go of me. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🕳️",
+     "title": "Sky from the bottom of a pit",
+     "text": "Joseph begged his brothers from the pit and they wouldn’t listen. He hoped God could meet him there, as He met his father at Bethel."
+    },
+    "ref": "Gen 37:18-28; 42:21"
+   },
+   {
+    "story": 37,
+    "npc": "josephJail",
+    "stage": "Faithful when no one is watching",
+    "age": "About 25",
+    "mood": "Wronged, but steady",
+    "recall": [
+     {
+      "if": "said:36:with",
+      "text": "{name}, you told me God was with me, even in the pit. He was. In Potiphar’s house. And He’s here too."
+     },
+     {
+      "if": "met:36",
+      "text": "{name}! Last time you saw me I was in a pit. Now I’m in a prison. But not alone."
+     }
+    ],
+    "open": [
+     "{name}. Yes, it’s me. In prison. For something I refused to do."
+    ],
+    "topics": [
+     {
+      "q": "Why didn’t you give in to Potiphar’s wife?",
+      "a": [
+       "How then can I do this great wickedness, and sin against God?",
+       "Potiphar trusted me with everything. And God sees everything. I couldn’t."
+      ]
+     },
+     {
+      "q": "Is it fair that you’re in here?",
+      "a": [
+       "No. I did the right thing and I got punished for it.",
+       "But the keeper of the prison already put me in charge of the prisoners. Strange, isn’t it? God keeps showing up."
+      ]
+     },
+     {
+      "q": "Do you miss home?",
+      "a": [
+       "Every day. I wonder if Father is still alive. If Benjamin has grown up.",
+       "I wonder if my brothers ever think of me."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Joseph sweeps the prison floor carefully.",
+     "options": [
+      {
+       "id": "right",
+       "text": "Doing right is never wasted.",
+       "reply": "I have to believe that. Otherwise these walls would crush me."
+      },
+      {
+       "id": "seen",
+       "text": "God saw what you did.",
+       "reply": "That’s enough for me. Even if no one else ever knows."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray in this dark place.",
+       "reply": "LORD, You were with me in Potiphar’s house. Be with me here. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "⛓️",
+     "title": "How can I sin against God?",
+     "text": "Joseph refused to sin, though no one would have known. He was thrown in prison for it, and God was with him there too."
+    },
+    "ref": "Gen 39"
+   },
+   {
+    "story": 38,
+    "npc": "joseph",
+    "stage": "Forgotten in prison",
+    "age": "About 28",
+    "mood": "Hopeful, then forgotten",
+    "recall": [
+     {
+      "if": "said:37:right",
+      "text": "You told me doing right is never wasted, {name}. I’m still holding on to that."
+     },
+     {
+      "if": "met:37",
+      "text": "{name}, you came back! Not many people visit the prison."
+     }
+    ],
+    "open": [
+     "{name}, the butler and the baker both had dreams last night. Do not interpretations belong to God?"
+    ],
+    "topics": [
+     {
+      "q": "What did you ask the butler?",
+      "a": [
+       "Think on me when it shall be well with thee, and shew kindness, I pray thee, unto me.",
+       "He promised. He looked right at me and promised."
+      ]
+     },
+     {
+      "q": "How long have you waited?",
+      "a": [
+       "Two full years since the butler left.",
+       "Every time the door opens, I think… maybe today. And then it isn’t."
+      ]
+     },
+     {
+      "q": "Are you angry at God?",
+      "a": [
+       "Some days I’m angry at the butler. Some days I’m just tired.",
+       "But God gave me the meanings of those dreams. He hasn’t stopped speaking to me."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Joseph stares at the prison door.",
+     "options": [
+      {
+       "id": "notforgot",
+       "text": "People forgot you. God hasn’t.",
+       "reply": "Then I’m not truly forgotten. Thank you, {name}."
+      },
+      {
+       "id": "timing",
+       "text": "God’s timing is perfect, even when it’s slow.",
+       "reply": "Slow… yes. Father waited twenty years for Esau. I can wait."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray while you wait.",
+       "reply": "LORD, I am waiting. Help me wait well. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🍇",
+     "title": "The butler forgot",
+     "text": "Joseph asked the butler to remember him. He forgot for two full years. But God never forgot Joseph."
+    },
+    "ref": "Gen 40:1-41:1"
+   },
+   {
+    "story": 39,
+    "npc": "joseph",
+    "stage": "Called before Pharaoh",
+    "age": "30",
+    "mood": "Calm and confident in God",
+    "recall": [
+     {
+      "if": "said:38:notforgot",
+      "text": "You told me God hadn’t forgotten me, {name}. Two years later, here I am, shaved and dressed to see Pharaoh!"
+     }
+    ],
+    "open": [
+     "{name}! They pulled me out of the dungeon this morning. Pharaoh had a dream, and nobody can explain it."
+    ],
+    "topics": [
+     {
+      "q": "Aren’t you nervous?",
+      "a": [
+       "Very. But it is not in me: God shall give Pharaoh an answer of peace.",
+       "I’m not the one who has to be clever. God is."
+      ]
+     },
+     {
+      "q": "What do the dreams mean?",
+      "a": [
+       "Seven years of plenty, then seven years of famine. God is warning Egypt.",
+       "And He’s given a plan: store grain in the good years."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Joseph straightens his new linen robe.",
+     "options": [
+      {
+       "id": "glory",
+       "text": "Give God the glory.",
+       "reply": "Always. Every answer belongs to Him."
+      },
+      {
+       "id": "ready",
+       "text": "God has been preparing you all along.",
+       "reply": "Potiphar’s house taught me to manage. Prison taught me to wait. I see it now."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray before you go in.",
+       "reply": "LORD, give me Your words for the king. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🐄",
+     "title": "It is not in me",
+     "text": "Before the most powerful man in the world, Joseph said: It is not in me. God shall give the answer."
+    },
+    "ref": "Gen 41:1-36"
+   },
+   {
+    "story": 40,
+    "npc": "joseph",
+    "stage": "Second only to Pharaoh",
+    "age": "30",
+    "mood": "Busy, grateful",
+    "recall": [
+     {
+      "if": "said:39:ready",
+      "text": "{name}, you said God was preparing me all along. Now I manage all of Egypt’s harvest. Every lesson counts!"
+     },
+     {
+      "if": "met:36",
+      "text": "{name}… you saw me in the pit. And now look. Only God could do this."
+     }
+    ],
+    "open": [
+     "{name}! Come see the storehouses. Grain as the sand of the sea!"
+    ],
+    "topics": [
+     {
+      "q": "What are your sons called?",
+      "a": [
+       "Manasseh: God hath made me forget all my toil. And Ephraim: God hath caused me to be fruitful in the land of my affliction.",
+       "The place I suffered most is where God made me fruitful."
+      ]
+     },
+     {
+      "q": "Do you think about your brothers?",
+      "a": [
+       "More than I admit. The famine will reach Canaan too.",
+       "I wonder if they’ll come."
+      ]
+     },
+     {
+      "q": "How do you handle so much power?",
+      "a": [
+       "I remember the pit. And the prison.",
+       "Power is for feeding hungry people. That’s why God gave it."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Joseph’s ring flashes as he points out the granaries.",
+     "options": [
+      {
+       "id": "fruitful",
+       "text": "God made you fruitful in your affliction.",
+       "reply": "He did. I wouldn’t trade those years now, even the hard ones."
+      },
+      {
+       "id": "brothers",
+       "text": "Maybe God will bring your family back.",
+       "reply": "I hardly dare hope it. But I do."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s thank God for His faithfulness.",
+       "reply": "LORD, from pit to palace, You were there. Thank You. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "💍",
+     "title": "Fruitful in affliction",
+     "text": "Joseph named his son Ephraim because God made him fruitful in the very land where he suffered most."
+    },
+    "ref": "Gen 41:37-57"
+   },
+   {
+    "story": 41,
+    "npc": "joseph",
+    "stage": "His brothers bow",
+    "age": "About 38",
+    "mood": "Shaken to the core",
+    "recall": [
+     {
+      "if": "said:40:brothers",
+      "text": "You said God might bring my family back, {name}. They’re HERE. Ten of them, on their faces."
+     },
+     {
+      "if": "met:36",
+      "text": "{name}, you were at the pit. You know what they did. And now they’re bowing to me."
+     }
+    ],
+    "open": [
+     "{name}, quietly. Those ten men from Canaan… they’re my brothers. They don’t know me."
+    ],
+    "topics": [
+     {
+      "q": "Why did you call them spies?",
+      "a": [
+       "I need to know who they are now. Are they the same men who sold me? Would they do it to Benjamin?",
+       "I need to know if their hearts have changed."
+      ]
+     },
+     {
+      "q": "Why did you turn away?",
+      "a": [
+       "Because I heard them. “We are verily guilty concerning our brother.” They don’t know I understand Hebrew.",
+       "Twenty years, and they still remember my cries. I had to go and weep."
+      ]
+     },
+     {
+      "q": "Do you remember the dreams?",
+      "a": [
+       "Every word. My sheaf stood up, theirs bowed down.",
+       "But it doesn’t feel like winning. It feels like grief."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Joseph wipes his eyes before going back into the hall.",
+     "options": [
+      {
+       "id": "heal",
+       "text": "God is bringing healing, slowly.",
+       "reply": "I hope so. For them and for me."
+      },
+      {
+       "id": "forgive",
+       "text": "Can you forgive them?",
+       "reply": "I want to. I think I already have, somewhere deep down. But I need to see who they are now."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for wisdom.",
+       "reply": "LORD, show me what to do with these brothers. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🙇",
+     "title": "It felt like grief",
+     "text": "When his brothers bowed down as his dreams foretold, Joseph didn’t feel like he’d won. He turned away and wept."
+    },
+    "ref": "Gen 42"
+   },
+   {
+    "story": 42,
+    "npc": "joseph",
+    "stage": "Benjamin",
+    "age": "About 39",
+    "mood": "Testing, aching",
+    "recall": [
+     {
+      "if": "said:41:forgive",
+      "text": "You asked if I could forgive them, {name}. I’m almost sure now. This is the last test."
+     }
+    ],
+    "open": [
+     "{name}, Benjamin is here. My mother’s son. I had to run out of the room to cry."
+    ],
+    "topics": [
+     {
+      "q": "Why the silver cup?",
+      "a": [
+       "To see what they’ll do. Twenty years ago they abandoned Rachel’s son. Will they abandon this one too?",
+       "If they walk away, I’ll keep Benjamin safe with me."
+      ]
+     },
+     {
+      "q": "What did you think of Judah’s words?",
+      "a": [
+       "Judah. The one who said, “Let us sell him.” Now he says, “Take me instead of the lad.”",
+       "I can’t hold it in much longer."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Joseph presses his hand against his chest.",
+     "options": [
+      {
+       "id": "changed",
+       "text": "They’ve changed, Joseph.",
+       "reply": "They have. God changed them. And maybe God changed me too."
+      },
+      {
+       "id": "tell",
+       "text": "It’s time to tell them.",
+       "reply": "Yes. Clear the room. I’m ready."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray before you speak.",
+       "reply": "LORD, give me the right words to say to my brothers. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🏆",
+     "title": "The silver cup",
+     "text": "Joseph tested whether his brothers would abandon Benjamin. Judah, who once sold Joseph, offered to take Benjamin’s place."
+    },
+    "ref": "Gen 43-44"
+   },
+   {
+    "story": 43,
+    "npc": "joseph",
+    "stage": "“I am Joseph”",
+    "age": "About 39",
+    "mood": "Weeping with joy",
+    "recall": [
+     {
+      "if": "said:42:tell",
+      "text": "You told me it was time, {name}. I said it. “I am Joseph.” They couldn’t even answer me!"
+     },
+     {
+      "if": "met:36",
+      "text": "{name}, you saw the pit. Now you’ve seen this. God brought the story all the way round."
+     }
+    ],
+    "open": [
+     "{name}… I told them. I’m their brother. And I’m not angry."
+    ],
+    "topics": [
+     {
+      "q": "How can you not be angry?",
+      "a": [
+       "Because it was not you that sent me hither, but God.",
+       "They meant it for evil. God used it to save their lives, and thousands of others."
+      ]
+     },
+     {
+      "q": "Did you hug Benjamin?",
+      "a": [
+       "I fell on his neck and wept. He was just a little boy when I left.",
+       "Then all of them. Even Simeon. Even Judah."
+      ]
+     },
+     {
+      "q": "What happens now?",
+      "a": [
+       "Go get Father! Bring everyone to Goshen. The famine has five more years.",
+       "And brothers: see that ye fall not out by the way!"
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Joseph laughs through his tears.",
+     "options": [
+      {
+       "id": "plan",
+       "text": "God had a plan through all of it.",
+       "reply": "All of it. The coat, the pit, the prison. Every piece."
+      },
+      {
+       "id": "free",
+       "text": "Forgiveness set you free too.",
+       "reply": "It did. I didn’t know how heavy I was until I put it down."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s thank God for this day.",
+       "reply": "LORD, You took what was broken and made it whole. Thank You. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🫂",
+     "title": "Not you, but God",
+     "text": "Joseph told his brothers: it was not you that sent me hither, but God. Forgiveness set him free too."
+    },
+    "ref": "Gen 45:1-15"
+   },
+   {
+    "story": 44,
+    "npc": "joseph",
+    "stage": "Seeing his father again",
+    "age": "About 39",
+    "mood": "A boy again",
+    "recall": [
+     {
+      "if": "said:43:plan",
+      "text": "You said God had a plan through all of it, {name}. And the last piece of it is standing right here: Father!"
+     }
+    ],
+    "open": [
+     "{name}, I’m holding my father. I keep thinking this is a dream. But I’m the dreamer: I know the difference."
+    ],
+    "topics": [
+     {
+      "q": "What did you say to him?",
+      "a": [
+       "Nothing at first. I just wept on his neck a good while.",
+       "He smells the same. Like sheep and campfire smoke. Like home."
+      ]
+     },
+     {
+      "q": "Why settle in Goshen?",
+      "a": [
+       "It’s good land for flocks, and the Egyptians keep their distance from shepherds.",
+       "Our family can grow here, safe, until God brings us home."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Joseph keeps an arm around his father’s shoulders.",
+     "options": [
+      {
+       "id": "home",
+       "text": "You’re home now, even in Egypt.",
+       "reply": "Home is where Father is. And where God is. Both are here."
+      },
+      {
+       "id": "time",
+       "text": "Enjoy every day you have with him.",
+       "reply": "Seventeen years, God willing. I won’t waste one."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for your family in Goshen.",
+       "reply": "LORD, keep us here until You bring us home. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🏕️",
+     "title": "Like home",
+     "text": "After twenty-two years, Joseph wept on his father’s neck. He said Jacob still smelled like sheep and campfire smoke. Like home."
+    },
+    "ref": "Gen 46:28-34"
+   },
+   {
+    "story": 45,
+    "npc": "joseph",
+    "stage": "God meant it unto good",
+    "age": "56",
+    "mood": "Grieving, gracious",
+    "recall": [
+     {
+      "if": "said:44:time",
+      "text": "You told me to enjoy every day with Father, {name}. I did. Seventeen years. And now he’s gone."
+     },
+     {
+      "if": "said:43:free",
+      "text": "You said forgiveness set me free, {name}. My brothers are afraid I’ll take revenge now Father is gone. They don’t understand."
+     }
+    ],
+    "open": [
+     "{name}. Father has been gathered to his people. My brothers are afraid of me."
+    ],
+    "topics": [
+     {
+      "q": "Will you pay them back?",
+      "a": [
+       "Fear not: for am I in the place of God?",
+       "Ye thought evil against me; but God meant it unto good, to save much people alive."
+      ]
+     },
+     {
+      "q": "What will you tell your children?",
+      "a": [
+       "That God will surely visit you, and bring you out of this land.",
+       "Egypt isn’t the end of our story. God promised Abraham a land, and He’ll keep it."
+      ]
+     },
+     {
+      "q": "Looking back, what do you see?",
+      "a": [
+       "A pit, a prison, a palace. And a God who never left me.",
+       "I wouldn’t have chosen the path. But I trust the One who chose it."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Joseph looks out over the tents of Goshen.",
+     "options": [
+      {
+       "id": "good",
+       "text": "God meant it for good.",
+       "reply": "He did. And He still does, with everything that happens to you too, {name}."
+      },
+      {
+       "id": "kind",
+       "text": "You spoke kindly to them.",
+       "reply": "Of course. They’re my brothers. Love is a choice, every day."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray one more time together.",
+       "reply": "LORD, You meant it all for good. Help {name} trust You too. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "📜",
+     "title": "God meant it unto good",
+     "text": "After everything, Joseph told his brothers: Ye thought evil against me, but God meant it unto good. He comforted them and spoke kindly."
+    },
+    "ref": "Gen 50:15-26"
+   }
+  ]
+ },
+ {
+  "id": "judah",
+  "name": "Judah",
+  "icon": "🦁",
+  "title": "The brother who changed",
+  "testament": "OT",
+  "tagline": "He sold his brother for twenty pieces of silver, and years later offered his own life for another. From his family came King David, and Jesus.",
+  "look": {
+   "robe": "#8a3a2a",
+   "sash": "#e8c14f",
+   "hair": "#3a2a1a",
+   "beard": true
+  },
+  "chapters": [
+   {
+    "story": 35,
+    "npc": "judah",
+    "stage": "A jealous brother",
+    "age": "A young man",
+    "mood": "Resentful",
+    "open": [
+     "Oh, look. It’s the dreamer’s friend."
+    ],
+    "topics": [
+     {
+      "q": "Why don’t you like Joseph?",
+      "a": [
+       "He tattles to Father. He prances around in that coat. And now he says we’ll all bow to him!",
+       "Father never made a coat for me."
+      ]
+     },
+     {
+      "q": "Does your father love you?",
+      "a": [
+       "He loves Rachel’s sons. My mother is Leah. You do the maths."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Judah kicks at a stone.",
+     "options": [
+      {
+       "id": "hurt",
+       "text": "It sounds like you’re hurt, not just angry.",
+       "reply": "…Maybe. Don’t tell anyone I said that."
+      },
+      {
+       "id": "envy",
+       "text": "Envy will eat you up inside.",
+       "reply": "Let it. At least it’s mine."
+      },
+      {
+       "id": "pray",
+       "text": "Can we pray about it?",
+       "reply": "Pray if you want. I’m not in the mood.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "😠",
+     "title": "Never a coat for me",
+     "text": "Judah’s anger at Joseph came from a deeper hurt: he felt unloved as Leah’s son."
+    },
+    "ref": "Gen 37:3-4"
+   },
+   {
+    "story": 36,
+    "npc": "judah",
+    "stage": "Twenty pieces of silver",
+    "age": "A young man",
+    "mood": "Guilty already",
+    "recall": [
+     {
+      "if": "said:35:envy",
+      "text": "You warned me envy would eat me up, {name}. Look what it did."
+     }
+    ],
+    "open": [
+     "Don’t look at me like that. At least I stopped them from killing him."
+    ],
+    "topics": [
+     {
+      "q": "Why sell him?",
+      "a": [
+       "What profit is it if we slay our brother? Let us sell him to the Ishmeelites.",
+       "Twenty pieces of silver. That’s what our brother was worth to us."
+      ]
+     },
+     {
+      "q": "What will you tell your father?",
+      "a": [
+       "The others want to dip the coat in goat’s blood.",
+       "Father deceived his father with a goat. Now we’ll deceive him with one. Funny how it comes around."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Judah won’t meet your eyes.",
+     "options": [
+      {
+       "id": "wrong",
+       "text": "You know this was wrong.",
+       "reply": "I know. I’ll carry it the rest of my life."
+      },
+      {
+       "id": "back",
+       "text": "It’s not too late to go after him.",
+       "reply": "The caravan is gone. It’s too late. It’s too late."
+      },
+      {
+       "id": "pray",
+       "text": "Pray for Joseph wherever he goes.",
+       "reply": "God… if You’re watching, keep him alive. Please.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🪙",
+     "title": "Twenty pieces of silver",
+     "text": "Judah talked his brothers out of murder, but into selling Joseph for twenty pieces of silver. He knew at once it was wrong."
+    },
+    "ref": "Gen 37:26-28"
+   },
+   {
+    "story": 41,
+    "npc": "judah",
+    "stage": "Guilt catches up",
+    "age": "Middle-aged",
+    "mood": "Haunted",
+    "recall": [
+     {
+      "if": "said:36:wrong",
+      "text": "You said I’d carry it, {name}. Twenty years I have. And now this Egyptian lord treats us like criminals."
+     }
+    ],
+    "open": [
+     "{name}… we stood there bowing, and all I could think of was Joseph’s face in that pit."
+    ],
+    "topics": [
+     {
+      "q": "Why do you think this is happening?",
+      "a": [
+       "We are verily guilty concerning our brother. We saw the anguish of his soul when he besought us, and we would not hear.",
+       "God doesn’t forget, does He?"
+      ]
+     },
+     {
+      "q": "What about Benjamin?",
+      "a": [
+       "Father will never let him go. And if we don’t bring him, Simeon stays here forever.",
+       "I won’t lose another brother. I won’t."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Judah looks back at Simeon, bound by the soldiers.",
+     "options": [
+      {
+       "id": "confess",
+       "text": "Confessing is the first step to mercy.",
+       "reply": "Whoso confesseth and forsaketh them shall have mercy… I hope that’s true for me."
+      },
+      {
+       "id": "protect",
+       "text": "Protect Benjamin this time.",
+       "reply": "With my life. I swear it."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s ask God for mercy.",
+       "reply": "God of my fathers, I sinned against my brother. Have mercy. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "😔",
+     "title": "God doesn’t forget",
+     "text": "Twenty years later, Judah and his brothers confessed: we are verily guilty concerning our brother."
+    },
+    "ref": "Gen 42:21-24"
+   },
+   {
+    "story": 42,
+    "npc": "judah",
+    "stage": "Take me instead",
+    "age": "Middle-aged",
+    "mood": "Willing to lose everything",
+    "recall": [
+     {
+      "if": "said:41:protect",
+      "text": "You told me to protect Benjamin, {name}. I promised Father. I’ll keep the promise even if it costs me everything."
+     }
+    ],
+    "open": [
+     "{name}, the cup was in Benjamin’s sack. I don’t know how. But I know what I have to do."
+    ],
+    "topics": [
+     {
+      "q": "What will you say to the lord?",
+      "a": [
+       "Let thy servant abide instead of the lad a bondman to my lord; and let the lad go up with his brethren.",
+       "I sold one brother into slavery. I’ll be a slave myself before I lose another."
+      ]
+     },
+     {
+      "q": "Why do you care so much now?",
+      "a": [
+       "Because I saw what losing Joseph did to Father. I can’t do that to him again.",
+       "And because God has been working on my heart for a long time."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Judah steps forward to face the governor.",
+     "options": [
+      {
+       "id": "jesus",
+       "text": "That’s what Jesus would one day do for us.",
+       "reply": "Someone taking another’s place… I don’t know who Jesus is, {name}, but I hope I’m like him."
+      },
+      {
+       "id": "brave",
+       "text": "That’s the bravest thing I’ve ever seen.",
+       "reply": "It isn’t brave. It’s just right. Twenty years too late."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray before you speak.",
+       "reply": "LORD, take my life if You must. Save the lad. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🛡️",
+     "title": "Instead of the lad",
+     "text": "The brother who once sold Joseph offered himself as a slave so Benjamin could go free. A picture of Jesus, the Lion of Judah, who took our place."
+    },
+    "ref": "Gen 44:18-34"
+   },
+   {
+    "story": 45,
+    "npc": "judah",
+    "stage": "The sceptre",
+    "age": "Older",
+    "mood": "Humbled",
+    "recall": [
+     {
+      "if": "said:42:jesus",
+      "text": "You said someone like me would one day take another’s place, {name}. Father just said the sceptre will come from me. I’m beginning to see."
+     }
+    ],
+    "open": [
+     "{name}… Father called me a lion. Me. After everything."
+    ],
+    "topics": [
+     {
+      "q": "What did Israel say?",
+      "a": [
+       "The sceptre shall not depart from Judah… until Shiloh come; and unto him shall the gathering of the people be.",
+       "Kings from my family. A King, maybe, that everyone will gather to."
+      ]
+     },
+     {
+      "q": "Why you, do you think?",
+      "a": [
+       "I don’t know. I sold my brother. I made terrible mistakes.",
+       "Maybe that’s the point. God chooses sinners and changes them."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Judah looks at his own hands.",
+     "options": [
+      {
+       "id": "grace",
+       "text": "That’s grace, Judah.",
+       "reply": "Grace. Yes. Joseph showed it to me first."
+      },
+      {
+       "id": "king",
+       "text": "A King is coming from your family.",
+       "reply": "Then I pray He is better than me. Much better."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for the King to come.",
+       "reply": "LORD, send the One from my family who will gather the people. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "👑",
+     "title": "The Lion of Judah",
+     "text": "God promised the sceptre to Judah, the brother who sold Joseph and later gave himself for Benjamin. From his family came David, and Jesus."
+    },
+    "ref": "Gen 49:8-12; Rev 5:5"
    }
   ]
  },
@@ -2565,49 +5178,6 @@
    {
     "story": 246,
     "stage": "Preparing for the Temple"
-   }
-  ]
- },
- {
-  "id": "joseph",
-  "name": "Joseph",
-  "icon": "🧥",
-  "title": "The dreamer",
-  "testament": "OT",
-  "tagline": "Hated by his brothers and sold as a slave, he never stopped trusting the God who meant it for good.",
-  "look": {
-   "robe": "#d86a4a",
-   "sash": "#4a8ad8",
-   "hair": "#3b2a1e"
-  },
-  "chapters": [
-   {
-    "story": 35,
-    "stage": "Seventeen and dreaming"
-   },
-   {
-    "story": 36,
-    "stage": "Sold by his brothers"
-   },
-   {
-    "story": 37,
-    "stage": "Faithful when no one is watching"
-   },
-   {
-    "story": 38,
-    "stage": "Forgotten in prison"
-   },
-   {
-    "story": 40,
-    "stage": "Second only to Pharaoh"
-   },
-   {
-    "story": 43,
-    "stage": "“I am Joseph”"
-   },
-   {
-    "story": 44,
-    "stage": "Seeing his father again"
    }
   ]
  },

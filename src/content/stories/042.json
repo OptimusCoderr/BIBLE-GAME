@@ -1,0 +1,604 @@
+{
+ "id": 42,
+ "environment": "egypt",
+ "spawn": [
+  0,
+  20
+ ],
+ "worldRadius": 54,
+ "characters": [
+  "Joseph",
+  "Benjamin",
+  "Judah",
+  "Joseph’s steward",
+  "The brothers"
+ ],
+ "summary": "The brothers return with Benjamin. A feast, a planted silver cup, and a chase on the road, until Judah, who once sold a brother, offers himself to save one.",
+ "narration": [
+  "The grain ran out. Jacob had no choice: Benjamin had to go to Egypt.",
+  "Judah promised his father, “I will be surety for him; of my hand shalt thou require him.”",
+  "Now they stand in the governor’s house again, with double money, gifts of balm and honey, and Rachel’s youngest son."
+ ],
+ "keyVerse": {
+  "text": "Greater love hath no man than this, that a man lay down his life for his friends.",
+  "ref": "John 15:13"
+ },
+ "lesson": "Judah had changed. The brother who once said “Let’s sell him” now said “Take me instead.” Real repentance shows up in changed actions, and points us to Jesus, who took our place.",
+ "props": [
+  {
+   "type": "palace",
+   "pos": [
+    0,
+    -24
+   ]
+  },
+  {
+   "type": "table",
+   "kind": "feast",
+   "pos": [
+    -6,
+    -4
+   ],
+   "showWhen": "feast"
+  },
+  {
+   "type": "table",
+   "kind": "feast",
+   "pos": [
+    6,
+    -4
+   ],
+   "showWhen": "feast"
+  },
+  {
+   "type": "table",
+   "pos": [
+    -6,
+    -4
+   ],
+   "showWhen": "!feast"
+  },
+  {
+   "type": "table",
+   "pos": [
+    6,
+    -4
+   ],
+   "showWhen": "!feast"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -4
+   ],
+   "showWhen": "welcome&!feast"
+  },
+  {
+   "type": "column",
+   "pos": [
+    -10,
+    -12
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    10,
+    -12
+   ]
+  },
+  {
+   "type": "statue",
+   "pos": [
+    -14,
+    -4
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    -4,
+    36
+   ],
+   "showWhen": "road"
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    4,
+    37
+   ],
+   "showWhen": "road"
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    0,
+    39
+   ],
+   "showWhen": "road"
+  },
+  {
+   "type": "sack",
+   "pos": [
+    -2,
+    34
+   ],
+   "showWhen": "road"
+  },
+  {
+   "type": "sack",
+   "pos": [
+    2,
+    34
+   ],
+   "showWhen": "road"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    34
+   ],
+   "showWhen": "chase&!found"
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -20,
+    24
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    20,
+    26
+   ]
+  },
+  {
+   "type": "obelisk",
+   "pos": [
+    -16,
+    10
+   ]
+  },
+  {
+   "type": "pyramid",
+   "pos": [
+    70,
+    -60
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "steward",
+   "name": "Joseph’s steward",
+   "pos": [
+    -8,
+    6
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#3a6ab0",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "wrap",
+    "headColor": "#3a6ab0"
+   }
+  },
+  {
+   "id": "joseph",
+   "name": "The governor (Joseph)",
+   "pos": [
+    0,
+    -8
+   ],
+   "look": {
+    "robe": "#f6f2e6",
+    "sash": "#e8c14f",
+    "hair": "#2b1d14",
+    "head": "crown",
+    "headColor": "#e8c14f"
+   },
+   "showWhen": "!road|plea"
+  },
+  {
+   "id": "benjamin",
+   "name": "Benjamin",
+   "pos": [
+    3,
+    8
+   ],
+   "look": {
+    "robe": "#9ac0d8",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14"
+   },
+   "showWhen": "!road|plea"
+  },
+  {
+   "id": "judah",
+   "name": "Judah",
+   "pos": [
+    -2,
+    8
+   ],
+   "look": {
+    "robe": "#8a3a5a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "!road|plea"
+  },
+  {
+   "id": "simeon",
+   "name": "Simeon",
+   "pos": [
+    6,
+    7
+   ],
+   "look": {
+    "robe": "#4a6a3a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "welcome&!road"
+  },
+  {
+   "id": "judahRoad",
+   "name": "Judah",
+   "pos": [
+    -3,
+    32
+   ],
+   "look": {
+    "robe": "#8a3a5a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "road&!plea"
+  },
+  {
+   "id": "benjaminRoad",
+   "name": "Benjamin",
+   "pos": [
+    3,
+    32
+   ],
+   "look": {
+    "robe": "#9ac0d8",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14"
+   },
+   "showWhen": "road&!plea"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "A Feast with the Governor",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "steward",
+     "text": "Talk to the steward",
+     "setFlags": [
+      "welcome"
+     ],
+     "lines": [
+      {
+       "who": "Joseph’s steward",
+       "text": "Peace be to you, fear not: your God, and the God of your father, hath given you treasure in your sacks."
+      },
+      {
+       "who": "Narrator",
+       "text": "He brings Simeon out to them, safe and well, and washes their feet. The governor will dine with them at noon."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "benjamin",
+     "text": "Talk to Benjamin",
+     "lines": [
+      {
+       "who": "Benjamin",
+       "text": "Everyone keeps staring at me. The governor looked at me and then left the room so fast!"
+      },
+      {
+       "who": "Scripture",
+       "text": "And Joseph made haste; for his bowels did yearn upon his brother: and he sought where to weep; and he entered into his chamber, and wept there. (Genesis 43:30)"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Bring food from the governor’s kitchen",
+     "item": "bread",
+     "count": 5,
+     "scatter": {
+      "center": [
+       -16,
+       -8
+      ],
+      "radius": 4,
+      "seed": 421
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Set the feast",
+     "pos": [
+      0,
+      -4
+     ],
+     "radius": 4,
+     "setFlags": [
+      "feast"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "The brothers are seated from the eldest to the youngest, exactly in birth order. They stare at one another. How could he know?"
+      },
+      {
+       "who": "Scripture",
+       "text": "Benjamin’s mess was five times so much as any of theirs. And they drank, and were merry with him. (Genesis 43:34)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "The Silver Cup",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to the governor",
+     "setFlags": [
+      "road"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Before dawn the governor gives his steward secret orders."
+      },
+      {
+       "who": "Scripture",
+       "text": "And put my cup, the silver cup, in the sack’s mouth of the youngest, and his corn money. (Genesis 44:2)"
+      },
+      {
+       "who": "Narrator",
+       "text": "The brothers set out for home at first light. Soon after, the steward is sent galloping after them."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "judahRoad",
+     "text": "Catch up with the brothers on the road",
+     "setFlags": [
+      "chase"
+     ],
+     "lines": [
+      {
+       "who": "Joseph’s steward",
+       "text": "Wherefore have ye rewarded evil for good? Is not this it in which my lord drinketh?"
+      },
+      {
+       "who": "Judah",
+       "text": "God forbid! With whomsoever of thy servants it be found, both let him die, and we also will be my lord’s bondmen."
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Search the sacks, eldest to youngest",
+     "prompt": "The steward opens every sack, from Reuben down to Benjamin. Tap each sack.",
+     "theme": "sacks",
+     "count": 11,
+     "pos": [
+      0,
+      34
+     ],
+     "radius": 4,
+     "setFlags": [
+      "found"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he searched, and began at the eldest, and left at the youngest: and the cup was found in Benjamin’s sack. (Genesis 44:12)"
+      },
+      {
+       "who": "Scripture",
+       "text": "Then they rent their clothes, and laded every man his ass, and returned to the city. (Genesis 44:13)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "benjaminRoad",
+     "text": "Talk to Benjamin",
+     "lines": [
+      {
+       "who": "Benjamin",
+       "text": "I didn’t take it! I swear I didn’t take it!"
+      },
+      {
+       "who": "Narrator",
+       "text": "Twenty years ago, the brothers came home without Rachel’s son. Would they do it again?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Take Me Instead",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Return with them to the governor’s house",
+     "pos": [
+      0,
+      4
+     ],
+     "radius": 4,
+     "setFlags": [
+      "plea"
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "judah",
+     "text": "Listen to Judah",
+     "lines": [
+      {
+       "who": "Judah",
+       "text": "What shall we say unto my lord? God hath found out the iniquity of thy servants."
+      },
+      {
+       "who": "Judah",
+       "text": "Our father’s life is bound up in the lad’s life. If he sees the lad is not with us, he will die of sorrow."
+      },
+      {
+       "who": "Scripture",
+       "text": "Now therefore, I pray thee, let thy servant abide instead of the lad a bondman to my lord; and let the lad go up with his brethren. (Genesis 44:33)"
+      },
+      {
+       "who": "Scripture",
+       "text": "For how shall I go up to my father, and the lad be not with me? (Genesis 44:34)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "A changed man",
+     "prompt": "Years ago Judah said, “Let us sell him.” Now he says, “Take me instead.” What does this show?",
+     "options": [
+      {
+       "text": "God changed Judah’s heart; he would give himself for his brother",
+       "correct": true,
+       "reply": "Real repentance shows in changed actions. And Judah’s offer points to Jesus, from Judah’s family, who gave Himself in our place (John 15:13)."
+      },
+      {
+       "text": "Judah just wanted to look brave",
+       "reply": "Judah meant it. He would have become a slave for the rest of his life."
+      },
+      {
+       "text": "Nothing had changed",
+       "reply": "Everything had changed. That was exactly what Joseph needed to see."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Greater love hath no man than this, that a man lay down his life for his friends.",
+      "ref": "John 15:13"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which brother did Jacob finally let go to Egypt?",
+   "options": [
+    "Benjamin",
+    "Joseph",
+    "Levi",
+    "Dan"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 43:13-15."
+  },
+  {
+   "q": "How much more food did Benjamin get at the feast?",
+   "options": [
+    "Twice as much",
+    "Five times as much",
+    "Ten times as much",
+    "The same"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 43:34."
+  },
+  {
+   "q": "What was hidden in Benjamin’s sack?",
+   "options": [
+    "A gold ring",
+    "Joseph’s silver cup",
+    "A sword",
+    "A scroll"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 44:2, 12."
+  },
+  {
+   "q": "In what order were the sacks searched?",
+   "options": [
+    "Youngest to eldest",
+    "From the eldest to the youngest",
+    "At random",
+    "Only Benjamin’s"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 44:12."
+  },
+  {
+   "q": "What did Judah offer?",
+   "options": [
+    "To pay double",
+    "To stay as a slave instead of Benjamin",
+    "To fight",
+    "To run away"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 44:33."
+  },
+  {
+   "q": "How did the brothers seated at the feast amaze each other?",
+   "options": [
+    "They were seated in birth order",
+    "They were given crowns",
+    "The food was gold",
+    "Pharaoh came"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "Genesis 43:33."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "Instead of the Lad"
+ }
+}

@@ -1,0 +1,711 @@
+{
+ "id": 39,
+ "environment": "egypt",
+ "spawn": [
+  0,
+  18
+ ],
+ "worldRadius": 52,
+ "characters": [
+  "Pharaoh",
+  "The chief butler",
+  "Joseph",
+  "The magicians of Egypt"
+ ],
+ "summary": "Pharaoh dreams of cows and corn, and no one in Egypt can explain it. Then the butler finally remembers a Hebrew prisoner.",
+ "narration": [
+  "Two full years after the butler forgot him, Joseph was still in prison.",
+  "Then one night Pharaoh, king of Egypt, had two dreams that shook him awake.",
+  "All the wise men and magicians of Egypt were called to the palace. Not one of them could explain them."
+ ],
+ "keyVerse": {
+  "text": "It is not in me: God shall give Pharaoh an answer of peace.",
+  "ref": "Genesis 41:16"
+ },
+ "lesson": "Joseph didn’t take credit; he pointed Pharaoh to God. God gave Joseph wisdom to save a whole nation, and His timing was perfect.",
+ "props": [
+  {
+   "type": "palace",
+   "pos": [
+    0,
+    -14
+   ]
+  },
+  {
+   "type": "throne",
+   "pos": [
+    0,
+    -6
+   ]
+  },
+  {
+   "type": "stairs",
+   "pos": [
+    0,
+    -3
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    -8,
+    0
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    8,
+    0
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    -8,
+    8
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    8,
+    8
+   ]
+  },
+  {
+   "type": "statue",
+   "pos": [
+    -14,
+    -4
+   ]
+  },
+  {
+   "type": "statue",
+   "pos": [
+    14,
+    -4
+   ]
+  },
+  {
+   "type": "obelisk",
+   "pos": [
+    -20,
+    10
+   ]
+  },
+  {
+   "type": "obelisk",
+   "pos": [
+    20,
+    10
+   ]
+  },
+  {
+   "type": "river",
+   "pos": [
+    0,
+    40
+   ],
+   "rot": 1.5708,
+   "kind": "wide"
+  },
+  {
+   "type": "reeds",
+   "pos": [
+    -10,
+    32
+   ]
+  },
+  {
+   "type": "reeds",
+   "pos": [
+    10,
+    33
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    30
+   ],
+   "showWhen": "dream&!cows"
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    -12,
+    28
+   ],
+   "showWhen": "cows&!lean"
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    -8,
+    26
+   ],
+   "showWhen": "cows&!lean"
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    -4,
+    27
+   ],
+   "showWhen": "cows&!lean"
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    4,
+    26
+   ],
+   "showWhen": "cows&!lean"
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    8,
+    27
+   ],
+   "showWhen": "cows&!lean"
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    12,
+    28
+   ],
+   "showWhen": "cows&!lean"
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    0,
+    25
+   ],
+   "showWhen": "cows&!lean"
+  },
+  {
+   "type": "animal",
+   "kind": "leanCow",
+   "pos": [
+    -10,
+    30
+   ],
+   "showWhen": "lean"
+  },
+  {
+   "type": "animal",
+   "kind": "leanCow",
+   "pos": [
+    -5,
+    29
+   ],
+   "showWhen": "lean"
+  },
+  {
+   "type": "animal",
+   "kind": "leanCow",
+   "pos": [
+    0,
+    28
+   ],
+   "showWhen": "lean"
+  },
+  {
+   "type": "animal",
+   "kind": "leanCow",
+   "pos": [
+    5,
+    29
+   ],
+   "showWhen": "lean"
+  },
+  {
+   "type": "animal",
+   "kind": "leanCow",
+   "pos": [
+    10,
+    30
+   ],
+   "showWhen": "lean"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    24,
+    18
+   ],
+   "showWhen": "lean&!ears"
+  },
+  {
+   "type": "grain",
+   "pos": [
+    22,
+    16
+   ],
+   "showWhen": "ears"
+  },
+  {
+   "type": "grain",
+   "pos": [
+    24,
+    15
+   ],
+   "showWhen": "ears"
+  },
+  {
+   "type": "grain",
+   "pos": [
+    26,
+    16
+   ],
+   "showWhen": "ears"
+  },
+  {
+   "type": "grain",
+   "kind": "thin",
+   "pos": [
+    22,
+    20
+   ],
+   "showWhen": "ears"
+  },
+  {
+   "type": "grain",
+   "kind": "thin",
+   "pos": [
+    24,
+    21
+   ],
+   "showWhen": "ears"
+  },
+  {
+   "type": "grain",
+   "kind": "thin",
+   "pos": [
+    26,
+    20
+   ],
+   "showWhen": "ears"
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -26,
+    22
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    28,
+    26
+   ]
+  },
+  {
+   "type": "pyramid",
+   "pos": [
+    70,
+    -60
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "pharaoh",
+   "name": "Pharaoh",
+   "pos": [
+    0,
+    -4.5
+   ],
+   "look": {
+    "robe": "#f6f2e6",
+    "sash": "#3a6ab0",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "crown",
+    "headColor": "#e8c14f",
+    "scale": 1.05
+   }
+  },
+  {
+   "id": "magician",
+   "name": "A magician of Egypt",
+   "pos": [
+    -6,
+    2
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#6a3a8a",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "wrap",
+    "headColor": "#6a3a8a"
+   }
+  },
+  {
+   "id": "butler",
+   "name": "The chief butler",
+   "pos": [
+    6,
+    3
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#c84a4a",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "wrap",
+    "headColor": "#c84a4a"
+   }
+  },
+  {
+   "id": "joseph",
+   "name": "Joseph",
+   "pos": [
+    2,
+    3
+   ],
+   "look": {
+    "robe": "#f6f2e6",
+    "sash": "#e8c14f",
+    "hair": "#2b1d14",
+    "head": "wrap",
+    "headColor": "#2a4a8a"
+   },
+   "showWhen": "called"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "The King’s Dreams",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "pharaoh",
+     "text": "Approach Pharaoh’s throne",
+     "setFlags": [
+      "dream"
+     ],
+     "lines": [
+      {
+       "who": "Pharaoh",
+       "text": "I cannot sleep. Two dreams, both alike, and both terrible. Go down to the river and see what I saw."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Go down to the bank of the Nile",
+     "pos": [
+      0,
+      30
+     ],
+     "radius": 4,
+     "setFlags": [
+      "cows"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And, behold, there came up out of the river seven well favoured kine and fatfleshed; and they fed in a meadow. (Genesis 41:2)"
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Watch what comes next",
+     "label": "Watch",
+     "pos": [
+      0,
+      30
+     ],
+     "radius": 4,
+     "setFlags": [
+      "lean"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And, behold, seven other kine came up after them out of the river, ill favoured and leanfleshed… And the ill favoured and leanfleshed kine did eat up the seven well favoured and fat kine. (Genesis 41:3-4)"
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Visit the field of grain",
+     "pos": [
+      24,
+      18
+     ],
+     "radius": 4,
+     "setFlags": [
+      "ears"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And, behold, seven ears of corn came up upon one stalk, rank and good. And, behold, seven thin ears and blasted with the east wind sprung up after them. And the seven thin ears devoured the seven rank and full ears. (Genesis 41:5-7)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "magician",
+     "text": "Ask the magicians",
+     "lines": [
+      {
+       "who": "A magician of Egypt",
+       "text": "Cows that eat cows? Corn that eats corn? We have searched every scroll. We… we cannot say, O king."
+      },
+      {
+       "who": "Scripture",
+       "text": "But there was none that could interpret them unto Pharaoh. (Genesis 41:8)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "The Butler Remembers",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "butler",
+     "text": "Talk to the chief butler",
+     "setFlags": [
+      "called"
+     ],
+     "lines": [
+      {
+       "who": "The chief butler",
+       "text": "I do remember my faults this day… There was a young Hebrew in the prison. He told us our dreams, and it happened exactly so!"
+      },
+      {
+       "who": "Scripture",
+       "text": "Then Pharaoh sent and called Joseph, and they brought him hastily out of the dungeon: and he shaved himself, and changed his raiment, and came in unto Pharaoh. (Genesis 41:14)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to Joseph",
+     "lines": [
+      {
+       "who": "Pharaoh",
+       "text": "I have heard say of thee, that thou canst understand a dream to interpret it."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Joseph answered Pharaoh, saying, It is not in me: God shall give Pharaoh an answer of peace. (Genesis 41:16)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Who gets the credit?",
+     "prompt": "Joseph is standing before the most powerful man in the world. This is his big chance. What does he say about himself?",
+     "options": [
+      {
+       "text": "“It is not in me”: he points Pharaoh to God",
+       "correct": true,
+       "reply": "Joseph didn’t grab glory. “God shall give Pharaoh an answer of peace” (Genesis 41:16)."
+      },
+      {
+       "text": "“I am the wisest man in Egypt”",
+       "reply": "Joseph gave all the credit to God."
+      },
+      {
+       "text": "“First, let me out of prison for good”",
+       "reply": "Joseph didn’t bargain. He served Pharaoh by pointing him to God."
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "text": "God’s meaning",
+     "prompt": "Joseph explains the dreams. Match each picture to its meaning.",
+     "pairs": [
+      [
+       "Seven fat cows",
+       "Seven years of plenty"
+      ],
+      [
+       "Seven full ears",
+       "Seven years of plenty"
+      ],
+      [
+       "Seven lean cows",
+       "Seven years of famine"
+      ],
+      [
+       "Seven thin ears",
+       "Seven years of famine"
+      ],
+      [
+       "Two dreams, one meaning",
+       "God will do it soon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "A Plan to Save Egypt",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Hear Joseph’s plan",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Now therefore let Pharaoh look out a man discreet and wise, and set him over the land of Egypt. (Genesis 41:33)"
+      },
+      {
+       "who": "Joseph",
+       "text": "In the good years, gather up a fifth part of the harvest and store it in the cities. Then, when the famine comes, there will be food."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Wise planning",
+     "prompt": "Seven good years are coming, then seven years of famine. What is the wise thing to do with the good years?",
+     "options": [
+      {
+       "text": "Save part of the plenty to prepare for the hard years",
+       "correct": true,
+       "reply": "“Go to the ant… consider her ways, and be wise: which… provideth her meat in the summer” (Proverbs 6:6-8). God gave Joseph wisdom to plan ahead."
+      },
+      {
+       "text": "Enjoy everything now; worry later",
+       "reply": "Then everyone would starve in the famine. Wisdom prepares."
+      },
+      {
+       "text": "Do nothing; dreams don’t matter",
+       "reply": "These dreams were God’s warning, and His way to save lives."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "pharaoh",
+     "text": "Hear Pharaoh’s decision",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Can we find such a one as this is, a man in whom the Spirit of God is? (Genesis 41:38)"
+      },
+      {
+       "who": "Pharaoh",
+       "text": "Forasmuch as God hath shewed thee all this, there is none so discreet and wise as thou art. Thou shalt be over my house."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "It is not in me: God shall give Pharaoh an answer of peace.",
+      "ref": "Genesis 41:16"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What came up out of the river in Pharaoh’s first dream?",
+   "options": [
+    "Fish",
+    "Seven fat cows, then seven lean cows",
+    "Frogs",
+    "Crocodiles"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 41:2-4."
+  },
+  {
+   "q": "What did the seven thin ears of corn do?",
+   "options": [
+    "Grew tall",
+    "Devoured the seven full ears",
+    "Turned to gold",
+    "Blew away"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 41:7."
+  },
+  {
+   "q": "Who remembered Joseph and told Pharaoh about him?",
+   "options": [
+    "The baker",
+    "The chief butler",
+    "Potiphar",
+    "A magician"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 41:9-13."
+  },
+  {
+   "q": "What did Joseph say before interpreting the dreams?",
+   "options": [
+    "“It is not in me: God shall give Pharaoh an answer”",
+    "“Pay me first”",
+    "“I am very wise”",
+    "“Let me think about it”"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 41:16."
+  },
+  {
+   "q": "What did the dreams mean?",
+   "options": [
+    "Seven years of plenty, then seven years of famine",
+    "A war was coming",
+    "Pharaoh would die",
+    "The Nile would flood"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 41:29-30."
+  },
+  {
+   "q": "What part of the harvest did Joseph say to store?",
+   "options": [
+    "A tenth",
+    "A fifth",
+    "Half",
+    "All of it"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 41:34."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "An Answer of Peace"
+ }
+}

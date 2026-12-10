@@ -1,0 +1,531 @@
+{
+ "id": 41,
+ "environment": "egypt",
+ "spawn": [
+  0,
+  22
+ ],
+ "worldRadius": 50,
+ "characters": [
+  "Joseph",
+  "Reuben",
+  "Judah",
+  "Simeon",
+  "Joseph’s brothers"
+ ],
+ "summary": "Ten hungry men from Canaan bow before the governor of Egypt. They have no idea who he is. He knows exactly who they are.",
+ "narration": [
+  "The famine reached Canaan. Jacob heard there was grain in Egypt, and sent ten of his sons to buy some.",
+  "He kept Benjamin home. Benjamin was Rachel’s other son, and Jacob could not bear to lose him too.",
+  "After a long journey, the brothers arrive at the governor’s hall. They bow their faces to the ground."
+ ],
+ "keyVerse": {
+  "text": "He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.",
+  "ref": "Proverbs 28:13"
+ },
+ "lesson": "God’s dreams for Joseph came true, just as He said. And God used the hard test to bring the brothers’ hidden guilt into the light, the first step toward healing.",
+ "props": [
+  {
+   "type": "palace",
+   "pos": [
+    0,
+    -24
+   ]
+  },
+  {
+   "type": "throne",
+   "pos": [
+    0,
+    -12
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    -6,
+    -8
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    6,
+    -8
+   ]
+  },
+  {
+   "type": "granary",
+   "pos": [
+    -20,
+    -10
+   ]
+  },
+  {
+   "type": "granary",
+   "pos": [
+    20,
+    -10
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -6
+   ],
+   "showWhen": "!bowed"
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    -10,
+    18
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    -6,
+    20
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    -14,
+    20
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -10,
+    16
+   ],
+   "showWhen": "loading&!loaded"
+  },
+  {
+   "type": "wall",
+   "pos": [
+    26,
+    14
+   ],
+   "rot": 1.5708
+  },
+  {
+   "type": "pyramid",
+   "pos": [
+    60,
+    -70
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -30,
+    4
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    30,
+    -2
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "joseph",
+   "name": "The governor (Joseph)",
+   "pos": [
+    0,
+    -10.5
+   ],
+   "look": {
+    "robe": "#f6f2e6",
+    "sash": "#e8c14f",
+    "hair": "#2b1d14",
+    "head": "crown",
+    "headColor": "#e8c14f"
+   }
+  },
+  {
+   "id": "reuben",
+   "name": "Reuben",
+   "pos": [
+    -4,
+    -4
+   ],
+   "look": {
+    "robe": "#7a5a3a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "judah",
+   "name": "Judah",
+   "pos": [
+    4,
+    -4
+   ],
+   "look": {
+    "robe": "#8a3a5a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "simeon",
+   "name": "Simeon",
+   "pos": [
+    0,
+    -3
+   ],
+   "look": {
+    "robe": "#4a6a3a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "!bound"
+  },
+  {
+   "id": "simeonBound",
+   "name": "Simeon",
+   "pos": [
+    24,
+    12
+   ],
+   "look": {
+    "robe": "#4a6a3a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "bound"
+  },
+  {
+   "id": "steward",
+   "name": "Joseph’s steward",
+   "pos": [
+    -14,
+    -6
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#3a6ab0",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "wrap",
+    "headColor": "#3a6ab0"
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Ten Brothers Bow",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "steward",
+     "text": "Talk to the governor’s steward",
+     "lines": [
+      {
+       "who": "Joseph’s steward",
+       "text": "More foreigners! Ten of them, from Canaan. The governor sees everyone who buys grain himself."
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "The brothers bow",
+     "prompt": "Ten brothers bow their faces to the earth before the governor. Tap each one.",
+     "theme": "dust",
+     "count": 10,
+     "pos": [
+      0,
+      -6
+     ],
+     "radius": 4,
+     "setFlags": [
+      "bowed"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Joseph’s brethren came, and bowed down themselves before him with their faces to the earth. (Genesis 42:6)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And Joseph knew his brethren, but they knew not him. And Joseph remembered the dreams which he dreamed of them. (Genesis 42:8-9)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Listen to the governor",
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "Whence come ye? Ye are spies; to see the nakedness of the land ye are come!"
+      },
+      {
+       "who": "Judah",
+       "text": "Thy servants are twelve brethren, the sons of one man in the land of Canaan; and, behold, the youngest is this day with our father, and one is not."
+      },
+      {
+       "who": "Joseph",
+       "text": "Hereby ye shall be proved: ye shall not go forth hence, except your youngest brother come hither."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "We Are Verily Guilty",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "reuben",
+     "text": "Listen to Reuben",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And they said one to another, We are verily guilty concerning our brother, in that we saw the anguish of his soul, when he besought us, and we would not hear; therefore is this distress come upon us. (Genesis 42:21)"
+      },
+      {
+       "who": "Reuben",
+       "text": "Spake I not unto you, saying, Do not sin against the child; and ye would not hear?"
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Watch the governor",
+     "label": "Watch",
+     "pos": [
+      0,
+      -8
+     ],
+     "radius": 4,
+     "setFlags": [
+      "bound"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And they knew not that Joseph understood them; for he spake unto them by an interpreter. And he turned himself about from them, and wept. (Genesis 42:23-24)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Then he came back, took Simeon, and bound him in front of them. Simeon would stay until they brought Benjamin."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Why the test?",
+     "prompt": "Joseph could have revealed himself right away. Why do you think he tested his brothers?",
+     "options": [
+      {
+       "text": "To see whether their hearts had changed",
+       "correct": true,
+       "reply": "Twenty years earlier they sold a brother. Would they abandon another one? Joseph needed to know if they had changed, and God was bringing their guilt into the light."
+      },
+      {
+       "text": "To get revenge",
+       "reply": "Joseph wept over them. This was not revenge. It was a test that led to healing."
+      },
+      {
+       "text": "He didn’t recognize them",
+       "reply": "He knew them at once (Genesis 42:7)."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "simeonBound",
+     "text": "Talk to Simeon",
+     "lines": [
+      {
+       "who": "Simeon",
+       "text": "Of course it’s me he keeps. I was the angriest that day at Dothan. Maybe this is what I deserve."
+      },
+      {
+       "who": "Simeon",
+       "text": "Tell them to come back for me. Please."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Silver in the Sacks",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "steward",
+     "text": "Talk to the steward",
+     "setFlags": [
+      "loading"
+     ],
+     "lines": [
+      {
+       "who": "Joseph’s steward",
+       "text": "The governor’s orders: fill their sacks with corn, give them food for the way, and…"
+      },
+      {
+       "who": "Joseph’s steward",
+       "text": "…put every man’s money back in the top of his sack. Strange orders. But he is the governor."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Fill the brothers’ sacks",
+     "item": "sack",
+     "count": 5,
+     "scatter": {
+      "center": [
+       -20,
+       -4
+      ],
+      "radius": 5,
+      "seed": 411
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Load the donkeys",
+     "pos": [
+      -10,
+      16
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "loaded"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "At the inn on the way home, one brother opens his sack. His silver is right there on top."
+      },
+      {
+       "who": "Scripture",
+       "text": "And their heart failed them, and they were afraid, saying one to another, What is this that God hath done unto us? (Genesis 42:28)"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.",
+      "ref": "Proverbs 28:13"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did Joseph’s brothers come to Egypt?",
+   "options": [
+    "To find Joseph",
+    "To buy grain in the famine",
+    "To fight",
+    "To trade camels"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 42:1-3."
+  },
+  {
+   "q": "Which brother stayed home with Jacob?",
+   "options": [
+    "Reuben",
+    "Judah",
+    "Benjamin",
+    "Levi"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "Genesis 42:4."
+  },
+  {
+   "q": "What did the brothers do when they saw the governor?",
+   "options": [
+    "Ran away",
+    "Bowed down with their faces to the earth",
+    "Laughed",
+    "Argued"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 42:6, just as Joseph had dreamed."
+  },
+  {
+   "q": "What did Joseph accuse them of being?",
+   "options": [
+    "Thieves",
+    "Spies",
+    "Liars",
+    "Kings"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 42:9."
+  },
+  {
+   "q": "Which brother was kept in Egypt?",
+   "options": [
+    "Reuben",
+    "Simeon",
+    "Judah",
+    "Dan"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 42:24."
+  },
+  {
+   "q": "What did the brothers find in their sacks?",
+   "options": [
+    "Snakes",
+    "Their money",
+    "A letter",
+    "Nothing"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 42:27-28, 35."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "Verily Guilty"
+ }
+}

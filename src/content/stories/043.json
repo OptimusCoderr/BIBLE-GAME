@@ -1,0 +1,564 @@
+{
+ "id": 43,
+ "environment": "egypt",
+ "spawn": [
+  0,
+  14
+ ],
+ "worldRadius": 50,
+ "characters": [
+  "Joseph",
+  "Benjamin",
+  "Judah",
+  "Reuben",
+  "The brothers"
+ ],
+ "summary": "Joseph can’t hold it in any longer. “I am Joseph.” Watch eleven brothers go from terror to tears, and hear the words that changed everything: “It was not you that sent me hither, but God.”",
+ "narration": [
+  "Judah has just offered to be a slave in Benjamin’s place.",
+  "Joseph has seen what he needed to see. His brothers have changed.",
+  "He can’t hold it in any longer."
+ ],
+ "keyVerse": {
+  "text": "So now it was not you that sent me hither, but God.",
+  "ref": "Genesis 45:8"
+ },
+ "lesson": "Joseph forgave completely, because he saw God’s hand over all of it. God can take even the evil others do to us and weave it into His good plan.",
+ "props": [
+  {
+   "type": "palace",
+   "pos": [
+    0,
+    -20
+   ]
+  },
+  {
+   "type": "throne",
+   "pos": [
+    0,
+    -8
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    -6,
+    -6
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    6,
+    -6
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -12,
+    0
+   ],
+   "showWhen": "!out1"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    12,
+    0
+   ],
+   "showWhen": "out1&!out2"
+  },
+  {
+   "type": "cart",
+   "pos": [
+    -12,
+    22
+   ],
+   "showWhen": "wagons"
+  },
+  {
+   "type": "cart",
+   "pos": [
+    12,
+    22
+   ],
+   "showWhen": "wagons"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    20
+   ],
+   "showWhen": "wagons&!loaded"
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    -6,
+    26
+   ],
+   "showWhen": "wagons"
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    6,
+    26
+   ],
+   "showWhen": "wagons"
+  },
+  {
+   "type": "sack",
+   "pos": [
+    18,
+    10
+   ]
+  },
+  {
+   "type": "statue",
+   "pos": [
+    -16,
+    -6
+   ]
+  },
+  {
+   "type": "statue",
+   "pos": [
+    16,
+    -6
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "joseph",
+   "name": "Joseph",
+   "pos": [
+    0,
+    -5
+   ],
+   "look": {
+    "robe": "#f6f2e6",
+    "sash": "#e8c14f",
+    "hair": "#2b1d14",
+    "head": "crown",
+    "headColor": "#e8c14f"
+   }
+  },
+  {
+   "id": "guard1",
+   "name": "An Egyptian servant",
+   "pos": [
+    -12,
+    2
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#3a6ab0",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "wrap",
+    "headColor": "#3a6ab0"
+   },
+   "showWhen": "!out1"
+  },
+  {
+   "id": "guard2",
+   "name": "An Egyptian servant",
+   "pos": [
+    12,
+    2
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#8a3a3a",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "wrap",
+    "headColor": "#8a3a3a"
+   },
+   "showWhen": "!out2"
+  },
+  {
+   "id": "benjamin",
+   "name": "Benjamin",
+   "pos": [
+    2,
+    0
+   ],
+   "look": {
+    "robe": "#9ac0d8",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14"
+   }
+  },
+  {
+   "id": "judah",
+   "name": "Judah",
+   "pos": [
+    -3,
+    1
+   ],
+   "look": {
+    "robe": "#8a3a5a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "reuben",
+   "name": "Reuben",
+   "pos": [
+    -6,
+    2
+   ],
+   "look": {
+    "robe": "#7a5a3a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "simeon",
+   "name": "Simeon",
+   "pos": [
+    5,
+    2
+   ],
+   "look": {
+    "robe": "#4a6a3a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "levi",
+   "name": "Levi",
+   "pos": [
+    -1,
+    3
+   ],
+   "look": {
+    "robe": "#5a5a7a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Cause Every Man to Go Out",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to Joseph",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Then Joseph could not refrain himself before all them that stood by him; and he cried, Cause every man to go out from me. (Genesis 45:1)"
+      },
+      {
+       "who": "Joseph",
+       "text": "Everyone. Out. Now. Please."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Send out the servants on the left",
+     "label": "Send out",
+     "pos": [
+      -12,
+      0
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "out1"
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Send out the servants on the right",
+     "label": "Send out",
+     "pos": [
+      12,
+      0
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "out2"
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Listen",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he wept aloud: and the Egyptians and the house of Pharaoh heard. (Genesis 45:2)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And Joseph said unto his brethren, I am Joseph; doth my father yet live? And his brethren could not answer him; for they were troubled at his presence. (Genesis 45:3)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "I Am Joseph",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "judah",
+     "text": "Talk to Judah",
+     "lines": [
+      {
+       "who": "Judah",
+       "text": "Joseph? JOSEPH? The governor of Egypt is… the brother we sold?"
+      },
+      {
+       "who": "Judah",
+       "text": "He’ll kill us. He has every right. Every single right."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Hear what Joseph says",
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "Come near to me, I pray you. I am Joseph your brother, whom ye sold into Egypt."
+      },
+      {
+       "who": "Scripture",
+       "text": "Now therefore be not grieved, nor angry with yourselves, that ye sold me hither: for God did send me before you to preserve life. (Genesis 45:5)"
+      },
+      {
+       "who": "Scripture",
+       "text": "So now it was not you that sent me hither, but God: and he hath made me a father to Pharaoh, and lord of all his house, and a ruler throughout all the land of Egypt. (Genesis 45:8)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "How could he forgive?",
+     "prompt": "They threw him in a pit and sold him as a slave. How could Joseph forgive them like this?",
+     "options": [
+      {
+       "text": "He saw God’s good plan working through everything that happened",
+       "correct": true,
+       "reply": "“It was not you that sent me hither, but God.” Joseph didn’t pretend it wasn’t evil. He trusted that God was bigger than the evil. “All things work together for good to them that love God” (Romans 8:28)."
+      },
+      {
+       "text": "He forgot what they did",
+       "reply": "He remembered everything. He chose to forgive anyway."
+      },
+      {
+       "text": "They paid him back",
+       "reply": "They couldn’t pay back thirteen years. Forgiveness is a gift, not a payment."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "benjamin",
+     "text": "Watch Joseph and Benjamin",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he fell upon his brother Benjamin’s neck, and wept; and Benjamin wept upon his neck. (Genesis 45:14)"
+      },
+      {
+       "who": "Benjamin",
+       "text": "My brother. My real brother. Mother’s son. I thought you were dead my whole life!"
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Joseph embraces each brother",
+     "prompt": "Moreover he kissed all his brethren, and wept upon them. Tap each brother.",
+     "theme": "sons",
+     "count": 11,
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And after that his brethren talked with him. (Genesis 45:15)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Go Get Father",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to Joseph",
+     "setFlags": [
+      "wagons"
+     ],
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "Haste ye, and go up to my father, and say unto him, Thus saith thy son Joseph, God hath made me lord of all Egypt: come down unto me, tarry not."
+      },
+      {
+       "who": "Joseph",
+       "text": "Pharaoh is sending wagons for the little ones and the women. Help load them!"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Load provisions for the journey",
+     "item": "sack",
+     "count": 4,
+     "spawns": [
+      [
+       16,
+       8
+      ],
+      [
+       18,
+       12
+      ],
+      [
+       20,
+       8
+      ],
+      [
+       -18,
+       10
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Load the wagons",
+     "pos": [
+      0,
+      20
+     ],
+     "radius": 4,
+     "setFlags": [
+      "loaded"
+     ],
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "And brothers, see that ye fall not out by the way."
+      },
+      {
+       "who": "Narrator",
+       "text": "Joseph knew his brothers well. The road home was long, and old guilt is quick to start a quarrel!"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose.",
+      "ref": "Romans 8:28"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Joseph say first when he revealed himself?",
+   "options": [
+    "“You will pay!”",
+    "“I am Joseph; doth my father yet live?”",
+    "“Go away”",
+    "“Bow down”"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 45:3."
+  },
+  {
+   "q": "How did the brothers feel at first?",
+   "options": [
+    "Happy",
+    "Troubled (terrified)",
+    "Angry",
+    "Bored"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 45:3."
+  },
+  {
+   "q": "Who did Joseph say had really sent him to Egypt?",
+   "options": [
+    "His brothers",
+    "God",
+    "Pharaoh",
+    "The traders"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 45:8."
+  },
+  {
+   "q": "Why did Joseph say God sent him to Egypt?",
+   "options": [
+    "To become rich",
+    "To preserve life",
+    "To punish his brothers",
+    "To build pyramids"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 45:5."
+  },
+  {
+   "q": "What did Joseph tell his brothers as they left?",
+   "options": [
+    "“Hurry back”",
+    "“See that ye fall not out by the way”",
+    "“Bring gold”",
+    "“Don’t tell Father”"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 45:24."
+  }
+ ],
+ "reward": {
+  "xp": 130,
+  "card": "Not You, but God"
+ }
+}

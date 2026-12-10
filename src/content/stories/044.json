@@ -1,0 +1,563 @@
+{
+ "id": 44,
+ "environment": "egypt",
+ "spawn": [
+  0,
+  30
+ ],
+ "worldRadius": 54,
+ "characters": [
+  "Jacob (Israel)",
+  "Joseph",
+  "Judah",
+  "Pharaoh",
+  "Seventy of Jacob’s family"
+ ],
+ "summary": "An old man hears the impossible: “Joseph is yet alive.” Travel with all of Israel’s family down to Egypt, and be there when father and son meet after twenty-two years.",
+ "narration": [
+  "When the brothers told Jacob, his heart fainted. He did not believe them.",
+  "Then he saw the wagons Joseph had sent. “It is enough,” he said. “Joseph my son is yet alive: I will go and see him before I die.”",
+  "At Beersheba, God spoke to Jacob one more time in the night."
+ ],
+ "keyVerse": {
+  "text": "Fear not to go down into Egypt; for I will there make of thee a great nation: I will go down with thee into Egypt.",
+  "ref": "Genesis 46:3-4"
+ },
+ "lesson": "God went with Jacob into an unknown land, just as He had at Bethel. Grief that lasted twenty-two years ended in one embrace. God restores what we thought was lost.",
+ "props": [
+  {
+   "type": "cart",
+   "pos": [
+    -6,
+    28
+   ]
+  },
+  {
+   "type": "cart",
+   "pos": [
+    6,
+    28
+   ]
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -12,
+    32
+   ]
+  },
+  {
+   "type": "stoneAltar",
+   "kind": "lit",
+   "pos": [
+    12,
+    34
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    12,
+    32
+   ],
+   "showWhen": "!vision"
+  },
+  {
+   "type": "fence",
+   "pos": [
+    -24,
+    -6
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -24,
+    -6
+   ],
+   "showWhen": "vision&!goshen"
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -26,
+    -8
+   ],
+   "showWhen": "goshen"
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -22,
+    -4
+   ],
+   "showWhen": "goshen"
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    -25,
+    -3
+   ],
+   "showWhen": "goshen"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -18
+   ],
+   "showWhen": "goshen&!met"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -14,
+    -14
+   ],
+   "showWhen": "met"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -20,
+    -20
+   ],
+   "showWhen": "met"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -8,
+    -24
+   ],
+   "showWhen": "met"
+  },
+  {
+   "type": "palace",
+   "pos": [
+    30,
+    -36
+   ],
+   "rot": -0.6
+  },
+  {
+   "type": "throne",
+   "pos": [
+    26,
+    -28
+   ],
+   "rot": -0.6
+  },
+  {
+   "type": "river",
+   "pos": [
+    44,
+    10
+   ],
+   "kind": "wide"
+  },
+  {
+   "type": "reeds",
+   "pos": [
+    36,
+    14
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -34,
+    14
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    20,
+    6
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "jacob",
+   "name": "Jacob (Israel)",
+   "pos": [
+    -2,
+    31
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   },
+   "showWhen": "!goshen"
+  },
+  {
+   "id": "judah",
+   "name": "Judah",
+   "pos": [
+    4,
+    26
+   ],
+   "look": {
+    "robe": "#8a3a5a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "benjamin",
+   "name": "Benjamin",
+   "pos": [
+    -8,
+    26
+   ],
+   "look": {
+    "robe": "#9ac0d8",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14"
+   }
+  },
+  {
+   "id": "jacobMeet",
+   "name": "Jacob (Israel)",
+   "pos": [
+    -1.5,
+    -16
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   },
+   "showWhen": "goshen"
+  },
+  {
+   "id": "joseph",
+   "name": "Joseph",
+   "pos": [
+    1.5,
+    -20
+   ],
+   "rot": 3.1,
+   "look": {
+    "robe": "#f6f2e6",
+    "sash": "#e8c14f",
+    "hair": "#2b1d14",
+    "head": "crown",
+    "headColor": "#e8c14f"
+   },
+   "showWhen": "goshen"
+  },
+  {
+   "id": "pharaoh",
+   "name": "Pharaoh",
+   "pos": [
+    24,
+    -26
+   ],
+   "rot": -0.6,
+   "look": {
+    "robe": "#f6f2e6",
+    "sash": "#3a6ab0",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "crown",
+    "headColor": "#e8c14f",
+    "scale": 1.05
+   },
+   "showWhen": "met"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Joseph Is Yet Alive",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob",
+     "lines": [
+      {
+       "who": "Jacob",
+       "text": "They tell me Joseph is alive. Governor of Egypt! I didn’t believe it… until I saw these wagons."
+      },
+      {
+       "who": "Scripture",
+       "text": "It is enough; Joseph my son is yet alive: I will go and see him before I die. (Genesis 45:28)"
+      },
+      {
+       "who": "Jacob",
+       "text": "But Egypt… my grandfather went down to Egypt once and it went badly. Let me pray at Beersheba first."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Go to the altar at Beersheba",
+     "pos": [
+      12,
+      32
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "vision"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And God spake unto Israel in the visions of the night, and said, Jacob, Jacob. And he said, Here am I. (Genesis 46:2)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And he said, I am God, the God of thy father: fear not to go down into Egypt; for I will there make of thee a great nation: I will go down with thee into Egypt; and I will also surely bring thee up again. (Genesis 46:3-4)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "judah",
+     "text": "Talk to Judah",
+     "lines": [
+      {
+       "who": "Judah",
+       "text": "Father is sending me ahead to show the way to Goshen. All of us are going: seventy souls of the house of Jacob!"
+      },
+      {
+       "who": "Judah",
+       "text": "Help me bring the flocks. Goshen is good grazing land."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather the family’s flocks",
+     "item": "animal:sheep",
+     "count": 3,
+     "follow": true,
+     "spawns": [
+      [
+       -30,
+       30
+      ],
+      [
+       24,
+       22
+      ],
+      [
+       -34,
+       6
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Lead them into the land of Goshen",
+     "pos": [
+      -24,
+      -6
+     ],
+     "radius": 4,
+     "setFlags": [
+      "goshen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "A Good While",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Go to where Joseph’s chariot is waiting",
+     "pos": [
+      0,
+      -18
+     ],
+     "radius": 4,
+     "setFlags": [
+      "met"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Joseph made ready his chariot, and went up to meet Israel his father, to Goshen, and presented himself unto him; and he fell on his neck, and wept on his neck a good while. (Genesis 46:29)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacobMeet",
+     "text": "Talk to Jacob",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Israel said unto Joseph, Now let me die, since I have seen thy face, because thou art yet alive. (Genesis 46:30)"
+      },
+      {
+       "who": "Jacob",
+       "text": "Twenty-two years I mourned you. I said I would go down to the grave grieving. And God gave you back to me."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to Joseph",
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "Father, every night in that prison I wondered if you still lived. I used to think of your voice at Bethel, telling me about the ladder."
+      },
+      {
+       "who": "Joseph",
+       "text": "God was with me, Father. Every step. Just as He was with you."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "What God restores",
+     "prompt": "Jacob thought Joseph was gone forever. What does this reunion show about God?",
+     "options": [
+      {
+       "text": "God can restore what we thought was lost forever",
+       "correct": true,
+       "reply": "“I will restore to you the years that the locust hath eaten” (Joel 2:25). God gave Jacob his son, and a whole new beginning."
+      },
+      {
+       "text": "Waiting never ends",
+       "reply": "The waiting was long, but it ended, at the exact right moment."
+      },
+      {
+       "text": "God forgot Jacob for a while",
+       "reply": "God was working the whole time, in Egypt, in the prison, in the palace."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Jacob Blesses Pharaoh",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "pharaoh",
+     "text": "Meet Pharaoh",
+     "lines": [
+      {
+       "who": "Pharaoh",
+       "text": "How old art thou?"
+      },
+      {
+       "who": "Scripture",
+       "text": "The days of the years of my pilgrimage are an hundred and thirty years: few and evil have the days of the years of my life been. (Genesis 47:9)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And Jacob blessed Pharaoh, and went out from before Pharaoh. (Genesis 47:10)"
+      },
+      {
+       "who": "Narrator",
+       "text": "The old shepherd blessed the king of Egypt. God’s promise to Abraham was coming true: “In thee shall all families of the earth be blessed.”"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Fear not to go down into Egypt; for I will there make of thee a great nation: I will go down with thee into Egypt.",
+      "ref": "Genesis 46:3-4"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What convinced Jacob that Joseph was alive?",
+   "options": [
+    "A letter",
+    "The wagons Joseph sent",
+    "A dream",
+    "An angel"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 45:27."
+  },
+  {
+   "q": "What did God tell Jacob at Beersheba?",
+   "options": [
+    "“Stay in Canaan”",
+    "“Fear not to go down into Egypt; I will go down with thee”",
+    "“Build an ark”",
+    "“Fight Pharaoh”"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 46:3-4."
+  },
+  {
+   "q": "How many of Jacob’s family went into Egypt?",
+   "options": [
+    "12",
+    "40",
+    "70",
+    "1000"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "Genesis 46:27."
+  },
+  {
+   "q": "What part of Egypt did Jacob’s family live in?",
+   "options": [
+    "Goshen",
+    "Memphis",
+    "The palace",
+    "The desert"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 46:34; 47:27."
+  },
+  {
+   "q": "What did Jacob do for Pharaoh?",
+   "options": [
+    "Bowed to him",
+    "Blessed him",
+    "Sold him sheep",
+    "Nothing"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 47:7, 10."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "Joseph Is Yet Alive"
+ }
+}

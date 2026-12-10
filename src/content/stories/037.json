@@ -1,0 +1,531 @@
+{
+ "id": 37,
+ "environment": "egypt",
+ "spawn": [
+  0,
+  18
+ ],
+ "worldRadius": 52,
+ "characters": [
+  "Joseph",
+  "Potiphar",
+  "Potiphar’s wife",
+  "The prison keeper"
+ ],
+ "summary": "A slave in a rich Egyptian house, Joseph works so faithfully that Potiphar puts him in charge of everything. Then comes a test of character, and a cost for doing right.",
+ "narration": [
+  "Joseph was a slave now, far from home, in a land of temples, pyramids and the great river Nile.",
+  "Potiphar, captain of Pharaoh’s guard, bought him in the market.",
+  "Joseph could have grown bitter. Instead he worked hard and trusted God. And something remarkable began to happen."
+ ],
+ "keyVerse": {
+  "text": "How then can I do this great wickedness, and sin against God?",
+  "ref": "Genesis 39:9"
+ },
+ "lesson": "Joseph was faithful when no one from home could see him. He refused to sin even when it cost him his freedom. And even in prison, the LORD was with him.",
+ "props": [
+  {
+   "type": "palace",
+   "pos": [
+    0,
+    -16
+   ],
+   "scale": 0.8
+  },
+  {
+   "type": "column",
+   "pos": [
+    -10,
+    -8
+   ]
+  },
+  {
+   "type": "column",
+   "pos": [
+    10,
+    -8
+   ]
+  },
+  {
+   "type": "river",
+   "pos": [
+    40,
+    0
+   ],
+   "kind": "wide"
+  },
+  {
+   "type": "reeds",
+   "pos": [
+    32,
+    6
+   ]
+  },
+  {
+   "type": "reeds",
+   "pos": [
+    33,
+    -8
+   ]
+  },
+  {
+   "type": "pyramid",
+   "pos": [
+    -60,
+    -70
+   ],
+   "scale": 1.2
+  },
+  {
+   "type": "obelisk",
+   "pos": [
+    -12,
+    4
+   ]
+  },
+  {
+   "type": "granary",
+   "pos": [
+    18,
+    10
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    16,
+    6
+   ],
+   "showWhen": "work&!stored"
+  },
+  {
+   "type": "sheaf",
+   "pos": [
+    22,
+    18
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -20,
+    12
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -24,
+    -2
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    24,
+    -16
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    26,
+    22
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    -18,
+    20
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    24
+   ],
+   "showWhen": "fled&!jailed"
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -30,
+    30
+   ],
+   "rot": 1.5708,
+   "showWhen": "jailed"
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -26,
+    34
+   ],
+   "showWhen": "jailed"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "potiphar",
+   "name": "Potiphar",
+   "pos": [
+    -3,
+    -6
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#c84a3a",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "helmet",
+    "headColor": "#c9a14e"
+   }
+  },
+  {
+   "id": "joseph",
+   "name": "Joseph",
+   "pos": [
+    3,
+    -4
+   ],
+   "look": {
+    "robe": "#d8ccb0",
+    "sash": "#8a6a4a",
+    "hair": "#2b1d14"
+   },
+   "showWhen": "!fled"
+  },
+  {
+   "id": "steward",
+   "name": "A servant",
+   "pos": [
+    14,
+    12
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#4a8a6a",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "wrap",
+    "headColor": "#4a8a6a"
+   }
+  },
+  {
+   "id": "wife",
+   "name": "Potiphar’s wife",
+   "pos": [
+    6,
+    -9
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#c84a8a",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "veil",
+    "headColor": "#2a4a8a"
+   },
+   "showWhen": "!fled"
+  },
+  {
+   "id": "keeper",
+   "name": "The prison keeper",
+   "pos": [
+    -24,
+    30
+   ],
+   "look": {
+    "robe": "#f2ecdc",
+    "sash": "#5a5a5a",
+    "hair": "#1e140e",
+    "skin": "#a8703e",
+    "head": "wrap",
+    "headColor": "#5a5a5a"
+   },
+   "showWhen": "jailed"
+  },
+  {
+   "id": "josephJail",
+   "name": "Joseph",
+   "pos": [
+    -27,
+    28
+   ],
+   "look": {
+    "robe": "#d8ccb0",
+    "sash": "#8a6a4a",
+    "hair": "#2b1d14"
+   },
+   "showWhen": "jailed"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "The LORD Was with Joseph",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to Joseph",
+     "setFlags": [
+      "work"
+     ],
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "You found me! This is my master’s house now. I don’t know how long I’ll be here, but I’ll serve well."
+      },
+      {
+       "who": "Joseph",
+       "text": "God didn’t stay behind in Canaan. He’s here too. Will you help me with the harvest?"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Carry sacks of grain from the field",
+     "item": "sack",
+     "count": 5,
+     "scatter": {
+      "center": [
+       24,
+       20
+      ],
+      "radius": 6,
+      "seed": 371
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Store the grain in Potiphar’s granary",
+     "pos": [
+      16,
+      6
+     ],
+     "radius": 3,
+     "setFlags": [
+      "stored"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD was with Joseph, and he was a prosperous man; and he was in the house of his master the Egyptian. (Genesis 39:2)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "potiphar",
+     "text": "Talk to Potiphar",
+     "lines": [
+      {
+       "who": "Potiphar",
+       "text": "Everything this Hebrew touches does well. My fields, my flocks, my house. It’s his God, I think."
+      },
+      {
+       "who": "Scripture",
+       "text": "And he made him overseer over his house, and all that he had he put into his hand. (Genesis 39:4)"
+      },
+      {
+       "who": "Scripture",
+       "text": "The LORD blessed the Egyptian’s house for Joseph’s sake. (Genesis 39:5)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "steward",
+     "text": "Talk to the servant",
+     "lines": [
+      {
+       "who": "A servant",
+       "text": "The new overseer is fair. He never shouts and never cheats. I’ve never worked for anyone like him."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "A Great Wickedness",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "wife",
+     "text": "Talk to Potiphar’s wife",
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Potiphar’s wife wanted Joseph to do something wrong with her, behind her husband’s back. She asked him day after day."
+      },
+      {
+       "who": "Potiphar’s wife",
+       "text": "No one would ever know, Joseph. My husband trusts you with everything."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Joseph’s answer",
+     "prompt": "No one from home would ever find out. What does Joseph say?",
+     "options": [
+      {
+       "text": "“How then can I do this great wickedness, and sin against God?”",
+       "correct": true,
+       "reply": "Joseph knew God sees everything, and that his master trusted him. Faithfulness matters most when no one else is watching (Genesis 39:9)."
+      },
+      {
+       "text": "“Maybe just this once”",
+       "reply": "Joseph refused “day by day” (Genesis 39:10). He never gave in."
+      },
+      {
+       "text": "“As long as nobody finds out”",
+       "reply": "God would know, and Joseph cared about God most of all."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Run out of the house with Joseph!",
+     "pos": [
+      0,
+      24
+     ],
+     "radius": 4,
+     "setFlags": [
+      "fled"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And she caught him by his garment… and he left his garment in her hand, and fled, and got him out. (Genesis 39:12)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Joseph ran, and left his cloak behind. She used it to lie about him. Potiphar believed her, and Joseph was thrown into the king’s prison."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Even in Prison",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "josephJail",
+     "text": "Find Joseph in prison",
+     "setFlags": [
+      "jailed"
+     ],
+     "lines": [
+      {
+       "who": "Joseph",
+       "text": "I did what was right, and I ended up here. A slave, and now a prisoner."
+      },
+      {
+       "who": "Joseph",
+       "text": "But I’d rather be here with a clean heart than in Potiphar’s house with a guilty one."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "keeper",
+     "text": "Talk to the prison keeper",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "But the LORD was with Joseph, and shewed him mercy, and gave him favour in the sight of the keeper of the prison. (Genesis 39:21)"
+      },
+      {
+       "who": "The prison keeper",
+       "text": "That Hebrew prisoner? I’ve put him in charge of all the others. Whatever he does goes well."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "How then can I do this great wickedness, and sin against God?",
+      "ref": "Genesis 39:9"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who bought Joseph in Egypt?",
+   "options": [
+    "Pharaoh",
+    "Potiphar",
+    "A priest",
+    "A farmer"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 39:1."
+  },
+  {
+   "q": "Why did Potiphar’s house do so well?",
+   "options": [
+    "Luck",
+    "The LORD blessed it for Joseph’s sake",
+    "Good weather",
+    "Potiphar was rich"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 39:5."
+  },
+  {
+   "q": "What did Joseph say when tempted to do wrong?",
+   "options": [
+    "“No one will know”",
+    "“How then can I do this great wickedness, and sin against God?”",
+    "“Maybe later”",
+    "Nothing"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 39:9."
+  },
+  {
+   "q": "What did Joseph leave behind when he ran?",
+   "options": [
+    "His sandals",
+    "His garment",
+    "His coat of many colours",
+    "His staff"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 39:12."
+  },
+  {
+   "q": "What happened to Joseph in prison?",
+   "options": [
+    "He was forgotten by God",
+    "The LORD was with him and gave him favour",
+    "He escaped",
+    "He became ill"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 39:21."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "Faithful When Unseen"
+ }
+}
