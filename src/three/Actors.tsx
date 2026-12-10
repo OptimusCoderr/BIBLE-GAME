@@ -157,6 +157,14 @@ export function ItemModel({ type }: { type: string }) {
     case 'flower': return (<><mesh><cylinderGeometry args={[0.02, 0.02, 0.4, 4]} />{L('#4f8a3a')}</mesh><mesh position-y={0.25}><icosahedronGeometry args={[0.16, 0]} />{L('#ff8fb1')}</mesh></>);
     case 'pack': return <mesh><boxGeometry args={[0.5, 0.35, 0.4]} />{L('#a07a4a')}</mesh>;
     case 'pitch': return <mesh><cylinderGeometry args={[0.22, 0.22, 0.4, 8]} />{L('#2a2420')}</mesh>;
+    case 'brick': return <mesh><boxGeometry args={[0.5, 0.24, 0.3]} />{L('#c47e48')}</mesh>;
+    case 'sack': return <mesh scale={[1, 1.2, 1]}><icosahedronGeometry args={[0.3, 1]} />{L('#c9b080')}</mesh>;
+    case 'cup': return (<><mesh><cylinderGeometry args={[0.18, 0.1, 0.3, 10]} /><meshLambertMaterial color="#e8eef4" emissive="#3a4450" /></mesh><mesh position-y={-0.2}><cylinderGeometry args={[0.12, 0.14, 0.08, 10]} /><meshLambertMaterial color="#e8eef4" /></mesh></>);
+    case 'coat': return <>{['#d84a3a', '#f2d64a', '#4aa06a', '#3a7ad8'].map((c, i) => <mesh key={c} position-y={0.2 - i * 0.12}><cylinderGeometry args={[0.22, 0.24, 0.12, 8]} />{L(c)}</mesh>)}</>;
+    case 'wood': return <>{[-0.12, 0, 0.12].map((x) => <mesh key={x} position={[x, 0, 0]} rotation-x={Math.PI / 2}><cylinderGeometry args={[0.06, 0.06, 0.9, 5]} />{L('#8a5f3a')}</mesh>)}</>;
+    case 'bowl': return (<><mesh><sphereGeometry args={[0.25, 8, 5, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2]} />{L('#8a5f3a')}</mesh><mesh rotation-x={-Math.PI / 2}><circleGeometry args={[0.23, 8]} />{L('#b8442a')}</mesh></>);
+    case 'grain': return <>{[-0.1, 0, 0.1].map((x) => <mesh key={x} position={[x, 0, 0]}><cylinderGeometry args={[0.03, 0.03, 0.7, 3]} />{L('#e8c14f')}</mesh>)}</>;
+    case 'oil': return <mesh><cylinderGeometry args={[0.12, 0.2, 0.4, 8]} />{L('#d8c08a')}</mesh>;
     case 'seed': return <mesh><icosahedronGeometry args={[0.15, 0]} />{L('#c9a86a')}</mesh>;
     default: return <mesh><icosahedronGeometry args={[0.25, 1]} /><meshBasicMaterial color="#fff6c0" /></mesh>;
   }

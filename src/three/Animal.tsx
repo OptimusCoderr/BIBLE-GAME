@@ -23,6 +23,8 @@ const QUADS: Record<string, Quad> = {
   donkey: { body: [0.65, 0.7, 1.3], color: '#8f8a84', leg: 0.75, head: 0.34, neck: 0.5, neckAngle: 0.6, longEars: true },
   rabbit: { body: [0.4, 0.4, 0.55], color: '#d9cbb8', leg: 0.12, head: 0.22, longEars: true },
   bear: { body: [1.0, 0.95, 1.6], color: '#6b4a32', leg: 0.6, head: 0.45 },
+  ram: { body: [0.72, 0.62, 1.05], color: '#ece6d6', leg: 0.42, legColor: '#4a3e36', head: 0.3, headColor: '#5a4a40', wool: true, horns: '#c9b48a' },
+  leanCow: { body: [0.55, 0.8, 1.7], color: '#a89a8a', leg: 0.85, head: 0.36, horns: '#e8e0c8' },
   zebra: { body: [0.75, 0.8, 1.6], color: '#f4f4f0', leg: 0.95, head: 0.34, neck: 0.7, neckAngle: 0.6, spots: '#222', mane: '#222' },
 };
 

@@ -1,0 +1,468 @@
+{
+ "id": 8,
+ "environment": "village",
+ "timeOfDay": "dawn",
+ "spawn": [
+  0,
+  16
+ ],
+ "worldRadius": 46,
+ "characters": [
+  "Methuselah",
+  "Lamech",
+  "Noah (a baby)"
+ ],
+ "summary": "Visit Methuselah, who lived longer than anyone in the Bible, hear the story of the generations from Adam, and greet a newborn named Noah.",
+ "narration": [
+  "Methuselah was the son of Enoch, the man who walked with God.",
+  "He lived nine hundred sixty-nine years, longer than anyone else in the Bible. He could remember people who had known Adam!",
+  "Today his family has wonderful news: Methuselah has a new grandson."
+ ],
+ "keyVerse": {
+  "text": "So teach us to number our days, that we may apply our hearts unto wisdom.",
+  "ref": "Psalm 90:12"
+ },
+ "lesson": "However long or short a life is, what matters is walking with God. God was faithful from generation to generation, and every name in the list mattered to Him.",
+ "props": [
+  {
+   "type": "house",
+   "pos": [
+    -10,
+    0
+   ],
+   "rot": 0.3
+  },
+  {
+   "type": "house",
+   "pos": [
+    12,
+    -6
+   ],
+   "rot": -0.4
+  },
+  {
+   "type": "tent",
+   "pos": [
+    16,
+    8
+   ]
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -4,
+    -4
+   ],
+   "showWhen": "fire"
+  },
+  {
+   "type": "logPile",
+   "pos": [
+    -2,
+    -6
+   ],
+   "showWhen": "!fire"
+  },
+  {
+   "type": "bed",
+   "pos": [
+    -6,
+    6
+   ],
+   "scale": 0.45
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -6,
+    6
+   ],
+   "showWhen": "named&!blessed"
+  },
+  {
+   "type": "well",
+   "pos": [
+    6,
+    8
+   ]
+  },
+  {
+   "type": "fence",
+   "pos": [
+    20,
+    -16
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    21,
+    -15
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    -20,
+    -12
+   ]
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -24,
+    18
+   ],
+   "scale": 1.5
+  }
+ ],
+ "npcs": [
+  {
+   "id": "methuselah",
+   "name": "Methuselah",
+   "pos": [
+    -6,
+    -2
+   ],
+   "rot": 0.6,
+   "look": {
+    "robe": "#8a7ab0",
+    "sash": "#e8c46b",
+    "hair": "#f2efe8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe8dc",
+    "staff": true,
+    "scale": 0.95
+   }
+  },
+  {
+   "id": "lamech",
+   "name": "Lamech",
+   "pos": [
+    -3,
+    8
+   ],
+   "look": {
+    "robe": "#6a8a6a",
+    "sash": "#c9a14e",
+    "hair": "#5a4a3a",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d9c8a8"
+   }
+  },
+  {
+   "id": "lamechWife",
+   "name": "Lamech’s wife",
+   "pos": [
+    -8,
+    8
+   ],
+   "look": {
+    "robe": "#b07a9a",
+    "sash": "#efe3c8",
+    "hair": "#3b2a1e",
+    "head": "veil",
+    "headColor": "#e8d8e8"
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "The Oldest Man",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "methuselah",
+     "text": "Talk to Methuselah",
+     "lines": [
+      {
+       "who": "Methuselah",
+       "text": "Come in, come in! Mind the step; these old bones have climbed it for nine hundred years."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Methuselah lived an hundred eighty and seven years, and begat Lamech. (Genesis 5:25)"
+      },
+      {
+       "who": "Methuselah",
+       "text": "My hands are slow this morning. Would you fetch firewood? We have a little one to keep warm."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather firewood",
+     "item": "wood",
+     "count": 5,
+     "scatter": {
+      "center": [
+       -22,
+       6
+      ],
+      "radius": 8,
+      "seed": 81
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Build up Methuselah’s fire",
+     "pos": [
+      -3,
+      -5
+     ],
+     "radius": 3,
+     "setFlags": [
+      "fire"
+     ],
+     "lines": [
+      {
+       "who": "Methuselah",
+       "text": "Ahh. Nothing like a good fire and good company. Sit, and I’ll tell you about our fathers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Ten Generations",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "methuselah",
+     "text": "Listen to Methuselah’s stories",
+     "lines": [
+      {
+       "who": "Methuselah",
+       "text": "Adam was the first. God made him from the dust. My grandfather’s grandfather knew him!"
+      },
+      {
+       "who": "Methuselah",
+       "text": "After Abel died, God gave Eve another son, Seth. In his days people began to call on the name of the LORD."
+      },
+      {
+       "who": "Methuselah",
+       "text": "And my father, Enoch… he walked with God, and God took him. I was there. I’ll never forget it."
+      },
+      {
+       "who": "Methuselah",
+       "text": "Now, let’s see if you were listening!"
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "text": "Match each name to their story",
+     "prompt": "Match each person to what we know about them.",
+     "pairs": [
+      [
+       "Adam",
+       "The first man, made from dust"
+      ],
+      [
+       "Seth",
+       "Given to Eve after Abel"
+      ],
+      [
+       "Enoch",
+       "Walked with God; God took him"
+      ],
+      [
+       "Methuselah",
+       "Lived 969 years"
+      ],
+      [
+       "Lamech",
+       "Named his son “comfort”"
+      ],
+      [
+       "Noah",
+       "Found grace with the LORD"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "A long life",
+     "prompt": "Methuselah asks, “I have lived 969 years. What do you think matters most about a life?”",
+     "options": [
+      {
+       "text": "Walking with God, whether life is long or short",
+       "correct": true,
+       "reply": "“So teach us to number our days, that we may apply our hearts unto wisdom” (Psalm 90:12). Methuselah smiles: “My father taught me that.”"
+      },
+      {
+       "text": "Living as long as possible",
+       "reply": "Methuselah chuckles. “Long is fine. But a long life without God is just a long walk alone.”"
+      },
+      {
+       "text": "Being remembered for being the oldest",
+       "reply": "“Ha! I’d rather be remembered like my father, as one who walked with God.”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "A Son Called Comfort",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "lamech",
+     "text": "Talk to Lamech",
+     "setFlags": [
+      "named"
+     ],
+     "lines": [
+      {
+       "who": "Lamech",
+       "text": "Have you seen him? My son! Born this very week."
+      },
+      {
+       "who": "Scripture",
+       "text": "And he called his name Noah, saying, This same shall comfort us concerning our work and toil of our hands, because of the ground which the LORD hath cursed. (Genesis 5:29)"
+      },
+      {
+       "who": "Lamech",
+       "text": "Noah means “rest” or “comfort.” Somehow I know God has plans for this boy."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Greet baby Noah",
+     "label": "Greet",
+     "pos": [
+      -6,
+      6
+     ],
+     "radius": 2.5,
+     "setFlags": [
+      "blessed"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "The baby wraps his tiny hand around your finger."
+      },
+      {
+       "who": "Lamech’s wife",
+       "text": "He likes you! May the LORD keep him all his days."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "methuselah",
+     "text": "Tell Methuselah",
+     "lines": [
+      {
+       "who": "Methuselah",
+       "text": "My grandson, Noah. I have seen so much in my long life: people turning their backs on God, and the world growing darker."
+      },
+      {
+       "who": "Methuselah",
+       "text": "But God is never without a faithful family. Watch this boy. God will do something with him the world will never forget."
+      },
+      {
+       "who": "Scripture",
+       "text": "And all the days of Methuselah were nine hundred sixty and nine years: and he died. (Genesis 5:27)"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "So teach us to number our days, that we may apply our hearts unto wisdom.",
+      "ref": "Psalm 90:12"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How long did Methuselah live?",
+   "options": [
+    "120 years",
+    "365 years",
+    "969 years",
+    "1000 years"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "Genesis 5:27. The longest life in the Bible."
+  },
+  {
+   "q": "Who was Methuselah’s father?",
+   "options": [
+    "Adam",
+    "Enoch",
+    "Noah",
+    "Cain"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 5:21."
+  },
+  {
+   "q": "Who was Methuselah’s grandson?",
+   "options": [
+    "Noah",
+    "Abraham",
+    "Seth",
+    "Moses"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Methuselah → Lamech → Noah (Genesis 5:25-29)."
+  },
+  {
+   "q": "Why did Lamech name his son Noah?",
+   "options": [
+    "Because he would be a sailor",
+    "Because he would bring comfort",
+    "Because he was born in the rain",
+    "Because he was strong"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "“This same shall comfort us” (Genesis 5:29)."
+  },
+  {
+   "q": "In the days of Seth’s son, what did people begin to do?",
+   "options": [
+    "Build towers",
+    "Call upon the name of the LORD",
+    "Sail ships",
+    "Plant vineyards"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 4:26."
+  },
+  {
+   "q": "What does Psalm 90:12 ask God to teach us?",
+   "options": [
+    "To count our money",
+    "To number our days and get wisdom",
+    "To build great cities",
+    "To live forever"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "“So teach us to number our days, that we may apply our hearts unto wisdom.”"
+  }
+ ],
+ "reward": {
+  "xp": 90,
+  "card": "Generations of Grace"
+ }
+}

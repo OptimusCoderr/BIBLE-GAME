@@ -32,10 +32,13 @@ function lookFor(kit: EnvKit, envId: string, tod: string, flags: string[]): Look
   return base;
 }
 
-export function World({ envId, tod, shadows, density }: { envId: string; tod: string; shadows: boolean; density: number }) {
+export function World({ envId, tod, shadows, density, rise }: { envId: string; tod: string; shadows: boolean; density: number; rise?: { flag?: string; level?: number; rain?: string } }) {
   const kit = kitFor(envId);
   const flags = useScene((s) => s.flags);
-  const look = lookFor(kit, envId, tod, flags);
+  const raining = !!rise?.rain && flags.includes(rise.rain);
+  const baseLook = lookFor(kit, envId, tod, flags);
+  const look = raining ? { ...baseLook, skyTop: '#3e4652', skyBottom: '#7c8590', fog: '#6f7780', fogFar: 80, sun: 0.7, ambient: 0.5, sunVis: 0, clouds: 1, sunColor: '#c8d0dc' } : baseLook;
+  const riseTo = rise?.flag && rise.level !== undefined && flags.includes(rise.flag) ? rise.level : undefined;
   const isCreation = envId === 'creation';
   const landUp = !isCreation || flags.includes('day3');
   const waterOn = true; // in Creation the waters of the deep are there from the start (Gen 1:2)
@@ -43,14 +46,16 @@ export function World({ envId, tod, shadows, density }: { envId: string; tod: st
   useEffect(() => {
     world.waterLevel = kit.water && waterOn ? kit.water.level : -999;
   }, [kit, waterOn]);
+  const hasWater = !!kit.water || riseTo !== undefined || !!rise?.level;
 
   return (
     <>
       <WindClock />
       <SkyDome look={look} />
       <Lights look={look} shadows={shadows} />
-      <Terrain kit={kit} landUp={landUp} creation={isCreation} dark={look.dark} />
-      {kit.water && waterOn && <Water level={kit.water.level} color={look.dark ? '#0b0b16' : isCreation && !flags.includes('day2') ? '#4a4f78' : kit.water.color} night={tod === 'night'} />}
+      {!kit.deck && <Terrain kit={kit} landUp={landUp} creation={isCreation} dark={look.dark} />}
+      {hasWater && waterOn && <Water level={kit.water?.level ?? -3} riseTo={riseTo} color={look.dark ? '#0b0b16' : isCreation && !flags.includes('day2') ? '#4a4f78' : raining ? '#4c6a80' : kit.water?.color ?? '#3f7fa8'} night={tod === 'night'} />}
+      {raining && <Rain />}
       {kit.mountains && (!isCreation || landUp) && <Mountains color={kit.mountains} fog={look.fog} />}
       {look.clouds > 0 && <Clouds night={tod === 'night'} />}
       {kit.scatter.map((d, i) => (
@@ -211,7 +216,18 @@ function Terrain({ kit, landUp, creation, dark }: { kit: EnvKit; landUp: boolean
   return <mesh ref={ref} geometry={geo} material={mat} receiveShadow userData={{ noCast: true }} />;
 }
 
-function Water({ level, color, night }: { level: number; color: string; night: boolean }) {
+function Water({ level, color, night, riseTo }: { level: number; color: string; night: boolean; riseTo?: number }) {
+  const grp = useRef<THREE.Group>(null);
+  const cur = useRef(level);
+  useEffect(() => { cur.current = level; world.waterLevel = level; }, [level]);
+  useFrame((_, dt) => {
+    const target = riseTo ?? level;
+    if (Math.abs(cur.current - target) > 0.001) {
+      cur.current += Math.sign(target - cur.current) * Math.min(Math.abs(target - cur.current), dt * 0.35);
+      world.waterLevel = cur.current;
+    }
+    if (grp.current) grp.current.position.y = cur.current - level;
+  });
   const mat = useMemo(() => {
     const m = new THREE.MeshPhongMaterial({ color, flatShading: true, transparent: true, opacity: 0.86, shininess: 90, specular: new THREE.Color('#d8f0ff') });
     m.onBeforeCompile = (sh) => {
@@ -229,7 +245,7 @@ function Water({ level, color, night }: { level: number; color: string; night: b
   }, []);
   useEffect(() => { mat.color.set(color); mat.specular.set(night ? '#6070a0' : '#d8f0ff'); }, [color, night, mat]);
   return (
-    <>
+    <group ref={grp}>
       <mesh rotation-x={-Math.PI / 2} position-y={level} material={mat} userData={{ noCast: true }}>
         <planeGeometry args={[260, 260, 110, 110]} />
       </mesh>
@@ -237,7 +253,32 @@ function Water({ level, color, night }: { level: number; color: string; night: b
         <ringGeometry args={[125, 900, 48, 1]} />
         <meshLambertMaterial color={color} />
       </mesh>
-    </>
+    </group>
+  );
+}
+
+/** Falling rain streaks that follow the player. */
+function Rain() {
+  const ref = useRef<THREE.InstancedMesh>(null);
+  const N = 900;
+  const drops = useMemo(() => Array.from({ length: N }, () => ({ x: (Math.random() - 0.5) * 50, y: Math.random() * 24, z: (Math.random() - 0.5) * 50, v: 18 + Math.random() * 8 })), []);
+  const m4 = useMemo(() => new THREE.Matrix4(), []);
+  useFrame((_, dt) => {
+    const im = ref.current; if (!im) return;
+    for (let i = 0; i < N; i++) {
+      const d = drops[i];
+      d.y -= d.v * Math.min(dt, 0.05);
+      if (d.y < -2) { d.y = 22; d.x = (Math.random() - 0.5) * 50; d.z = (Math.random() - 0.5) * 50; }
+      m4.makeTranslation(player.pos.x + d.x, (player.pos.y ?? 0) + d.y, player.pos.z + d.z);
+      im.setMatrixAt(i, m4);
+    }
+    im.instanceMatrix.needsUpdate = true;
+  });
+  return (
+    <instancedMesh ref={ref} args={[undefined, undefined, N]} frustumCulled={false} userData={{ noCast: true }}>
+      <boxGeometry args={[0.025, 0.7, 0.025]} />
+      <meshBasicMaterial color="#c8d8ea" transparent opacity={0.55} />
+    </instancedMesh>
   );
 }
 

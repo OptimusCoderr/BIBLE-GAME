@@ -1,0 +1,788 @@
+{
+ "id": 13,
+ "environment": "city",
+ "spawn": [
+  0,
+  26
+ ],
+ "worldRadius": 54,
+ "characters": [
+  "The people of Shinar",
+  "The foreman",
+  "An old shepherd"
+ ],
+ "summary": "On the plain of Shinar everyone speaks one language and has one plan: a tower to the heavens and a name for themselves. Help build it, ask why, and see what happens when the LORD comes down.",
+ "narration": [
+  "After the Flood, Noah’s family grew into many families, and all of them spoke one language.",
+  "God had told them to spread out and fill the earth. But on a wide plain called Shinar, they decided to stay together and build.",
+  "Bricks are baking, and the tower is rising. Everyone is talking about the name they will make."
+ ],
+ "keyVerse": {
+  "text": "Except the LORD build the house, they labour in vain that build it.",
+  "ref": "Psalm 127:1"
+ },
+ "lesson": "Pride wants to make its own name great. God opposes the proud but lifts up the humble, and the name worth having is the one God gives.",
+ "props": [
+  {
+   "type": "tower",
+   "kind": "2",
+   "pos": [
+    0,
+    -12
+   ],
+   "showWhen": "!t3"
+  },
+  {
+   "type": "tower",
+   "kind": "3",
+   "pos": [
+    0,
+    -12
+   ],
+   "showWhen": "t3&!t4"
+  },
+  {
+   "type": "tower",
+   "kind": "4",
+   "pos": [
+    0,
+    -12
+   ],
+   "showWhen": "t4&!t5"
+  },
+  {
+   "type": "tower",
+   "kind": "5",
+   "pos": [
+    0,
+    -12
+   ],
+   "showWhen": "t5"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -3
+   ],
+   "showWhen": "!t5"
+  },
+  {
+   "type": "kiln",
+   "pos": [
+    18,
+    6
+   ]
+  },
+  {
+   "type": "kiln",
+   "pos": [
+    22,
+    -4
+   ]
+  },
+  {
+   "type": "brickStack",
+   "pos": [
+    14,
+    0
+   ]
+  },
+  {
+   "type": "brickStack",
+   "pos": [
+    -12,
+    -6
+   ]
+  },
+  {
+   "type": "pit",
+   "pos": [
+    -20,
+    4
+   ]
+  },
+  {
+   "type": "pit",
+   "pos": [
+    -24,
+    -4
+   ]
+  },
+  {
+   "type": "house",
+   "pos": [
+    -16,
+    18
+   ],
+   "rot": 0.4
+  },
+  {
+   "type": "house",
+   "pos": [
+    16,
+    20
+   ],
+   "rot": -0.5
+  },
+  {
+   "type": "house",
+   "pos": [
+    -28,
+    10
+   ],
+   "rot": 1.2
+  },
+  {
+   "type": "tent",
+   "pos": [
+    26,
+    14
+   ]
+  },
+  {
+   "type": "banner",
+   "pos": [
+    -6,
+    4
+   ],
+   "showWhen": "!scattered"
+  },
+  {
+   "type": "banner",
+   "pos": [
+    6,
+    4
+   ],
+   "showWhen": "!scattered"
+  },
+  {
+   "type": "cart",
+   "pos": [
+    10,
+    10
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -38,
+    0
+   ],
+   "showWhen": "babble&!west"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    38,
+    2
+   ],
+   "showWhen": "babble&!east"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    40
+   ],
+   "showWhen": "babble&!south"
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    12,
+    14
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    -30,
+    22
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "foreman",
+   "name": "The foreman",
+   "pos": [
+    3,
+    4
+   ],
+   "rot": 3.1,
+   "look": {
+    "robe": "#a8503a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8c09a"
+   }
+  },
+  {
+   "id": "brickmaker",
+   "name": "A brickmaker",
+   "pos": [
+    16,
+    2
+   ],
+   "look": {
+    "robe": "#8a6a4a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8c09a"
+   }
+  },
+  {
+   "id": "mortar",
+   "name": "A mortar mixer",
+   "pos": [
+    -18,
+    0
+   ],
+   "look": {
+    "robe": "#5a6a8a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8c09a"
+   }
+  },
+  {
+   "id": "shepherd",
+   "name": "An old shepherd",
+   "pos": [
+    -24,
+    20
+   ],
+   "look": {
+    "robe": "#b8a88a",
+    "sash": "#5a3c22",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "staff": true,
+    "head": "hood",
+    "headColor": "#8a7a5a"
+   }
+  },
+  {
+   "id": "child",
+   "name": "A child",
+   "pos": [
+    -4,
+    14
+   ],
+   "look": {
+    "robe": "#c9a14e",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "scale": 0.7
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Let Us Make Brick",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "foreman",
+     "text": "Talk to the foreman",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the whole earth was of one language, and of one speech. (Genesis 11:1)"
+      },
+      {
+       "who": "The foreman",
+       "text": "Welcome to Shinar, the greatest building site in the world! Grab a hod, friend."
+      },
+      {
+       "who": "Scripture",
+       "text": "And they said one to another, Go to, let us make brick, and burn them throughly. And they had brick for stone, and slime had they for morter. (Genesis 11:3)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "brickmaker",
+     "text": "Talk to the brickmaker by the kilns",
+     "lines": [
+      {
+       "who": "A brickmaker",
+       "text": "Hot ones, fresh out of the kiln! Carry them over to the tower. Every brick bears our name!"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Carry bricks from the kilns",
+     "item": "brick",
+     "count": 8,
+     "spawns": [
+      [
+       14,
+       4
+      ],
+      [
+       16,
+       9
+      ],
+      [
+       20,
+       10
+      ],
+      [
+       24,
+       2
+      ],
+      [
+       19,
+       -8
+      ],
+      [
+       25,
+       -8
+      ],
+      [
+       12,
+       -4
+      ],
+      [
+       20,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Stack the bricks at the tower",
+     "pos": [
+      0,
+      -3
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "t3"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Another level rises. The workers cheer."
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Lay the bricks in rows",
+     "prompt": "Tap each brick into place along the row.",
+     "theme": "bricks",
+     "count": 10
+    },
+    {
+     "type": "talk",
+     "npc": "mortar",
+     "text": "Talk to the mortar mixer at the slime pits",
+     "lines": [
+      {
+       "who": "A mortar mixer",
+       "text": "Bricks are nothing without slime to hold them! Fill these pots from the pits. Phew, it’s sticky!"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Fill pots of slime for mortar",
+     "item": "pitch",
+     "count": 4,
+     "spawns": [
+      [
+       -18,
+       6
+      ],
+      [
+       -22,
+       2
+      ],
+      [
+       -26,
+       -2
+      ],
+      [
+       -22,
+       -7
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Bring the mortar to the tower",
+     "pos": [
+      0,
+      -3
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "t4"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Up and up. From the top, they say, you can see the whole plain of Shinar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Make Us a Name",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "foreman",
+     "text": "Ask the foreman about the plan",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Go to, let us build us a city and a tower, whose top may reach unto heaven; and let us make us a name, lest we be scattered abroad upon the face of the whole earth. (Genesis 11:4)"
+      },
+      {
+       "who": "The foreman",
+       "text": "Our name! Carved on the top so all generations will know who built it. And we stay right here, together, forever."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "shepherd",
+     "text": "Talk to the old shepherd at the edge of the city",
+     "lines": [
+      {
+       "who": "An old shepherd",
+       "text": "My grandfather’s grandfather came off the ark, you know. God told Noah’s sons, “Be fruitful, and multiply, and replenish the earth.”"
+      },
+      {
+       "who": "An old shepherd",
+       "text": "Fill the earth, He said. Not huddle on one plain and build a monument to ourselves."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Why the tower?",
+     "prompt": "Why were the people of Shinar really building the tower?",
+     "options": [
+      {
+       "text": "To make a name for themselves instead of honoring God",
+       "correct": true,
+       "reply": "“Let us make us a name” (Genesis 11:4). It was pride, and refusing to spread out as God had said. “Pride goeth before destruction” (Proverbs 16:18)."
+      },
+      {
+       "text": "To get closer to God and worship Him",
+       "reply": "Look again at Genesis 11:4: it was all about their own name, not God’s."
+      },
+      {
+       "text": "Because they needed a lookout tower",
+       "reply": "Their reason was bigger than that: “let us make us a name.”"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "The foreman wants more bricks",
+     "item": "brick",
+     "count": 6,
+     "spawns": [
+      [
+       15,
+       8
+      ],
+      [
+       21,
+       8
+      ],
+      [
+       23,
+       -1
+      ],
+      [
+       17,
+       -6
+      ],
+      [
+       13,
+       -2
+      ],
+      [
+       26,
+       -6
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Bring the bricks up to the tower",
+     "pos": [
+      0,
+      -3
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "t5"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "The tower reaches into the clouds. The crowd chants its own name, over and over."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "The LORD Came Down",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Go to the foot of the tower",
+     "pos": [
+      0,
+      -3
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "babble"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD came down to see the city and the tower, which the children of men builded. (Genesis 11:5)"
+      },
+      {
+       "who": "Narrator",
+       "text": "They built so high, yet God still had to “come down” to see it. Our tallest towers are small to Him."
+      },
+      {
+       "who": "Scripture",
+       "text": "Go to, let us go down, and there confound their language, that they may not understand one another’s speech. (Genesis 11:7)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "foreman",
+     "text": "Talk to the foreman",
+     "lines": [
+      {
+       "who": "The foreman",
+       "text": "Brrakka! Sem-ta lo vori? VORI! Nakka-ta brick?!"
+      },
+      {
+       "who": "Narrator",
+       "text": "He is shouting, but you can’t understand a single word. Neither can anyone else."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "brickmaker",
+     "text": "Talk to the brickmaker",
+     "lines": [
+      {
+       "who": "A brickmaker",
+       "text": "Ulu mana, ulu mana! Kesh pa doro?"
+      },
+      {
+       "who": "Narrator",
+       "text": "He holds up a brick and shrugs. Workers drop their tools, confused and frustrated."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Help a family set out to the west",
+     "label": "Help",
+     "pos": [
+      -38,
+      0
+     ],
+     "radius": 4,
+     "setFlags": [
+      "west"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "A family who now share the same new words load their donkey and head toward the setting sun."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Help a family set out to the east",
+     "label": "Help",
+     "pos": [
+      38,
+      2
+     ],
+     "radius": 4,
+     "setFlags": [
+      "east"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Another family, speaking a language all their own, walks toward the sunrise."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Help a family set out to the south",
+     "label": "Help",
+     "pos": [
+      0,
+      40
+     ],
+     "radius": 4,
+     "setFlags": [
+      "south",
+      "scattered"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "So the LORD scattered them abroad from thence upon the face of all the earth: and they left off to build the city. (Genesis 11:8)"
+      },
+      {
+       "who": "Scripture",
+       "text": "Therefore is the name of it called Babel; because the LORD did there confound the language of all the earth. (Genesis 11:9)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "child",
+     "text": "Talk to the child",
+     "lines": [
+      {
+       "who": "A child",
+       "text": "Bah-bel? Ba… Babel! That’s what Papa calls it now. It means mixed up."
+      },
+      {
+       "who": "Narrator",
+       "text": "They wanted to make a name for themselves. They got one: Babel, “confusion.” Soon God would call one man, Abram, and say, “I will make thy name great” (Genesis 12:2). The name worth having is the one God gives."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Except the LORD build the house, they labour in vain that build it.",
+      "ref": "Psalm 127:1"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Before Babel, how many languages did people speak?",
+   "options": [
+    "One",
+    "Two",
+    "Seventy",
+    "Hundreds"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "“The whole earth was of one language” (Genesis 11:1)."
+  },
+  {
+   "q": "What did the builders use instead of stone?",
+   "options": [
+    "Wood",
+    "Brick",
+    "Gold",
+    "Ice"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "“They had brick for stone” (Genesis 11:3)."
+  },
+  {
+   "q": "What did the builders want to make for themselves?",
+   "options": [
+    "A garden",
+    "A name",
+    "An ark",
+    "A temple for God"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "“Let us make us a name” (Genesis 11:4)."
+  },
+  {
+   "q": "What did God do to stop the tower?",
+   "options": [
+    "Sent a flood",
+    "Confused their language",
+    "Sent an earthquake",
+    "Sent fire"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 11:7."
+  },
+  {
+   "q": "What does the name Babel come from?",
+   "options": [
+    "God confused the language there",
+    "A king named Babel",
+    "The word for brick",
+    "The word for tower"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 11:9."
+  },
+  {
+   "q": "In which land was the tower built?",
+   "options": [
+    "Egypt",
+    "Canaan",
+    "Shinar",
+    "Eden"
+   ],
+   "answer": 2,
+   "d": 3,
+   "explain": "“They found a plain in the land of Shinar” (Genesis 11:2)."
+  },
+  {
+   "q": "What did they use for mortar?",
+   "options": [
+    "Slime",
+    "Clay",
+    "Sand",
+    "Honey"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "“Slime had they for morter” (Genesis 11:3). Slime here means bitumen, a kind of tar."
+  }
+ ],
+ "reward": {
+  "xp": 200,
+  "card": "The Name God Gives"
+ }
+}

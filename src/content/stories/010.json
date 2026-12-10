@@ -1,0 +1,657 @@
+{
+ "id": 10,
+ "environment": "ark",
+ "initialFlags": [
+  "rain"
+ ],
+ "waterRise": {
+  "rain": "rain"
+ },
+ "spawn": [
+  0,
+  2
+ ],
+ "worldRadius": 20,
+ "characters": [
+  "Noah",
+  "Noah’s wife",
+  "Shem",
+  "Ham",
+  "Japheth"
+ ],
+ "summary": "Ride out the great Flood on the deck of the ark: count the days of rain, care for the animals, and wait for the moment God remembers Noah.",
+ "narration": [
+  "The door of the ark is shut. The LORD Himself shut it.",
+  "Outside, the rain is falling harder than anyone has ever seen. The fountains of the deep are breaking open, and the ark begins to lift and float.",
+  "Eight people and a boat full of animals are now alone on the waters. But they are not forgotten."
+ ],
+ "keyVerse": {
+  "text": "And God remembered Noah, and every living thing, and all the cattle that was with him in the ark.",
+  "ref": "Genesis 8:1"
+ },
+ "lesson": "When the storm goes on and on, God has not forgotten us. He keeps His promises, and He is with us while we wait.",
+ "props": [
+  {
+   "type": "arkDeck",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "peaks",
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "cabin",
+   "pos": [
+    0,
+    14
+   ]
+  },
+  {
+   "type": "stall",
+   "kind": "lion",
+   "pos": [
+    -5,
+    -6
+   ],
+   "rot": 1.5708
+  },
+  {
+   "type": "stall",
+   "kind": "sheep",
+   "pos": [
+    -5.6,
+    1
+   ],
+   "rot": 1.5708
+  },
+  {
+   "type": "stall",
+   "kind": "giraffe",
+   "pos": [
+    5,
+    -6
+   ],
+   "rot": -1.5708
+  },
+  {
+   "type": "stall",
+   "kind": "elephant",
+   "pos": [
+    5.6,
+    1
+   ],
+   "rot": -1.5708
+  },
+  {
+   "type": "stall",
+   "kind": "zebra",
+   "pos": [
+    -4.6,
+    6
+   ],
+   "rot": 1.5708
+  },
+  {
+   "type": "stall",
+   "kind": "camel",
+   "pos": [
+    4.6,
+    6
+   ],
+   "rot": -1.5708
+  },
+  {
+   "type": "lamp",
+   "pos": [
+    0,
+    -9
+   ]
+  },
+  {
+   "type": "lamp",
+   "pos": [
+    -2.5,
+    4
+   ]
+  },
+  {
+   "type": "lamp",
+   "pos": [
+    2.5,
+    -2
+   ]
+  },
+  {
+   "type": "hay",
+   "pos": [
+    0,
+    9.6
+   ]
+  },
+  {
+   "type": "sack",
+   "pos": [
+    3.4,
+    -12.6
+   ]
+  },
+  {
+   "type": "sack",
+   "pos": [
+    -3.6,
+    10
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -16.5
+   ],
+   "showWhen": "days&!covered"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -16.5
+   ],
+   "showWhen": "wind&!ararat"
+  },
+  {
+   "type": "flock",
+   "kind": "dove",
+   "pos": [
+    0,
+    0
+   ],
+   "y": 9,
+   "showWhen": "ararat"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "noah",
+   "name": "Noah",
+   "pos": [
+    1.5,
+    3
+   ],
+   "look": {
+    "robe": "#8c6a4a",
+    "sash": "#3d2b1a",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#d9c8a8"
+   }
+  },
+  {
+   "id": "wife",
+   "name": "Noah’s wife",
+   "pos": [
+    -1,
+    5
+   ],
+   "look": {
+    "robe": "#9a6a8a",
+    "sash": "#e8c46b",
+    "hair": "#d9d2c5",
+    "head": "veil",
+    "headColor": "#c9b8d8"
+   }
+  },
+  {
+   "id": "shem",
+   "name": "Shem",
+   "pos": [
+    -1.5,
+    -4
+   ],
+   "look": {
+    "robe": "#6a8ab0",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true
+   }
+  },
+  {
+   "id": "ham",
+   "name": "Ham",
+   "pos": [
+    3,
+    -9
+   ],
+   "look": {
+    "robe": "#b07a4a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true
+   }
+  },
+  {
+   "id": "japheth",
+   "name": "Japheth",
+   "pos": [
+    -3,
+    -9.5
+   ],
+   "look": {
+    "robe": "#7aa06a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "The LORD Shut Him In",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "noah",
+     "text": "Talk to Noah",
+     "lines": [
+      {
+       "who": "Noah",
+       "text": "Do you hear it? Not just rain. The whole world is roaring."
+      },
+      {
+       "who": "Scripture",
+       "text": "The same day were all the fountains of the great deep broken up, and the windows of heaven were opened. (Genesis 7:11)"
+      },
+      {
+       "who": "Noah",
+       "text": "God told us it would rain for forty days. Let us count them together, one by one, and trust Him for each."
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Count the days of rain",
+     "prompt": "Tap each day as the rain falls, all the way to forty.",
+     "theme": "rain",
+     "count": 40,
+     "setFlags": [
+      "days"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the rain was upon the earth forty days and forty nights. (Genesis 7:12)"
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Look out from the bow of the ark",
+     "pos": [
+      0,
+      -16.5
+     ],
+     "radius": 2.6,
+     "setFlags": [
+      "covered"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the waters increased, and bare up the ark, and it was lift up above the earth. (Genesis 7:17)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And the waters prevailed exceedingly upon the earth; and all the high hills, that were under the whole heaven, were covered. (Genesis 7:19)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Watch the last mountain tops slip beneath the water. Somewhere down there were the fields Noah knew. Now there is only sea, and one boat."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Noah only remained alive, and they that were with him in the ark. (Genesis 7:23)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Hungry Mouths",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "shem",
+     "text": "Talk to Shem",
+     "lines": [
+      {
+       "who": "Shem",
+       "text": "Two of every kind, and every one of them is hungry! The elephants alone eat a mountain of hay."
+      },
+      {
+       "who": "Scripture",
+       "text": "And take thou unto thee of all food that is eaten… and it shall be for food for thee, and for them. (Genesis 6:21)"
+      },
+      {
+       "who": "Shem",
+       "text": "Bring hay from the store by the roof-house to the mangers, please."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Fetch hay from the store",
+     "item": "grain",
+     "count": 6,
+     "spawns": [
+      [
+       2,
+       8
+      ],
+      [
+       -2,
+       8.5
+      ],
+      [
+       3,
+       6.6
+      ],
+      [
+       -3,
+       7
+      ],
+      [
+       1,
+       9.2
+      ],
+      [
+       -1,
+       7.4
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Fill the mangers",
+     "pos": [
+      -4,
+      -1
+     ],
+     "radius": 3,
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Munching and crunching all around. Even the lion seems calmer with a full belly."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "japheth",
+     "text": "Talk to Japheth",
+     "lines": [
+      {
+       "who": "Japheth",
+       "text": "Rainwater is collecting in the jars at the bow. The animals need fresh water. Can you carry some?"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Carry water jars from the bow",
+     "item": "water",
+     "count": 4,
+     "spawns": [
+      [
+       -4,
+       -12
+      ],
+      [
+       4,
+       -12
+      ],
+      [
+       -3,
+       -14
+      ],
+      [
+       3,
+       -14.2
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Bring the water to the animals",
+     "pos": [
+      -4,
+      -1
+     ],
+     "radius": 3
+    },
+    {
+     "type": "activate",
+     "text": "Comfort the frightened animals",
+     "label": "Comfort",
+     "pos": [
+      -3.4,
+      -6
+     ],
+     "radius": 2.6,
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "The ark creaks and rolls. The lion pushes his great head into your hand, and the sheep press close."
+      },
+      {
+       "who": "Ham",
+       "text": "Ha! He likes you. We’re all a little scared some nights. Even lions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "God Remembered Noah",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "wife",
+     "text": "Talk to Noah’s wife",
+     "lines": [
+      {
+       "who": "Noah’s wife",
+       "text": "The rain stopped long ago, but the water doesn’t go down. Weeks… months…"
+      },
+      {
+       "who": "Scripture",
+       "text": "And the waters prevailed upon the earth an hundred and fifty days. (Genesis 7:24)"
+      },
+      {
+       "who": "Noah’s wife",
+       "text": "Some nights I wonder if God has forgotten us out here."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Holding on",
+     "prompt": "It has been so long. What can Noah’s family hold on to?",
+     "options": [
+      {
+       "text": "God’s promise: He made a covenant to keep them",
+       "correct": true,
+       "reply": "God had said, “But with thee will I establish my covenant” (Genesis 6:18). His promise was holding them, even in the waiting."
+      },
+      {
+       "text": "Nothing; they should give up hope",
+       "reply": "The waiting was long, but God was not gone. Look for His promise."
+      },
+      {
+       "text": "Their own strength",
+       "reply": "Their strength would run out. God’s promise wouldn’t."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "noah",
+     "text": "Talk to Noah",
+     "setFlags": [
+      "wind"
+     ],
+     "clearFlags": [
+      "rain"
+     ],
+     "lines": [
+      {
+       "who": "Noah",
+       "text": "Do you feel that? A wind… a warm wind from the east."
+      },
+      {
+       "who": "Scripture",
+       "text": "And God remembered Noah, and every living thing, and all the cattle that was with him in the ark: and God made a wind to pass over the earth, and the waters asswaged. (Genesis 8:1)"
+      },
+      {
+       "who": "Scripture",
+       "text": "The fountains also of the deep and the windows of heaven were stopped, and the rain from heaven was restrained. (Genesis 8:2)"
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Watch from the bow",
+     "pos": [
+      0,
+      -16.5
+     ],
+     "radius": 2.6,
+     "setFlags": [
+      "ararat"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the ark rested in the seventh month, on the seventeenth day of the month, upon the mountains of Ararat. (Genesis 8:4)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And the waters decreased continually until the tenth month: in the tenth month, on the first day of the month, were the tops of the mountains seen. (Genesis 8:5)"
+      },
+      {
+       "who": "Noah",
+       "text": "Mountains! God never forgot us. Not for one single day."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "And God remembered Noah, and every living thing, and all the cattle that was with him in the ark.",
+      "ref": "Genesis 8:1"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How long did the rain fall?",
+   "options": [
+    "7 days",
+    "40 days and 40 nights",
+    "150 days",
+    "1 year"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 7:12."
+  },
+  {
+   "q": "Who shut the door of the ark?",
+   "options": [
+    "Noah",
+    "Shem",
+    "The LORD",
+    "The wind"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "“And the LORD shut him in” (Genesis 7:16)."
+  },
+  {
+   "q": "What did God do for Noah when the waters prevailed?",
+   "options": [
+    "He forgot him",
+    "He remembered him and sent a wind",
+    "He sent another ark",
+    "He made it rain more"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 8:1."
+  },
+  {
+   "q": "Where did the ark come to rest?",
+   "options": [
+    "Mount Sinai",
+    "The mountains of Ararat",
+    "Mount Zion",
+    "The land of Nod"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 8:4."
+  },
+  {
+   "q": "How long did the waters prevail on the earth?",
+   "options": [
+    "40 days",
+    "100 days",
+    "150 days",
+    "7 days"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "Genesis 7:24."
+  },
+  {
+   "q": "Besides rain from the windows of heaven, where else did the floodwater come from?",
+   "options": [
+    "The fountains of the great deep",
+    "A broken dam",
+    "The river of Eden",
+    "Melting snow"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "Genesis 7:11."
+  },
+  {
+   "q": "How many people were saved in the ark?",
+   "options": [
+    "Two",
+    "Four",
+    "Eight",
+    "Twelve"
+   ],
+   "answer": 2,
+   "d": 3,
+   "explain": "Noah, his wife, his three sons and their wives (1 Peter 3:20)."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "God Remembered"
+ }
+}

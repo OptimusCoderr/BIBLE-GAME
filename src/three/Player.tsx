@@ -88,7 +88,7 @@ export function Player({ kit }: { kit: EnvKit }) {
       }
       const r = Math.hypot(nx, nz);
       if (r > world.radius) { nx *= world.radius / r; nz *= world.radius / r; }
-      if (heightAt(kit, nx, nz) * world.lift < world.waterLevel - 0.35) { nx = player.pos.x; nz = player.pos.z; }
+      if (heightAt(kit, nx, nz) * world.lift < world.waterLevel - 0.35 && heightAt(kit, player.pos.x, player.pos.z) * world.lift >= world.waterLevel - 0.35) { nx = player.pos.x; nz = player.pos.z; }
       player.pos.x = nx; player.pos.z = nz;
       const targetYaw = Math.atan2(dx, dz);
       let dy = targetYaw - player.yaw;

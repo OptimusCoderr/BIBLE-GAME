@@ -6,8 +6,10 @@ const root = new URL('../src/content/', import.meta.url);
 const catalog = JSON.parse(fs.readFileSync(new URL('catalog.json', root)));
 const byId = new Map(catalog.map((s) => [s.id, s]));
 const STEP_TYPES = new Set(['talk', 'reach', 'collect', 'deliver', 'activate', 'choice', 'timing', 'memory', 'match', 'tapCount']);
-const ENVS = new Set(['creation', 'garden', 'plains', 'mountain', 'desert', 'wildernessCamp', 'village', 'battlefield', 'sea']);
+const ENVS = new Set(['creation', 'garden', 'plains', 'mountain', 'desert', 'wildernessCamp', 'village', 'battlefield', 'sea', 'egypt', 'city', 'ark']);
 const contentTs = fs.readFileSync(new URL('../game/content.ts', root), 'utf8');
+const propSrc = ['Props.tsx', 'PropsGenesis.tsx'].map((f) => fs.readFileSync(new URL(`../three/${f}`, root), 'utf8')).join('\n');
+const PROP_TYPES = new Set([...propSrc.matchAll(/case '([a-zA-Z]+)':/g)].map((m) => m[1]));
 const errors = [];
 const err = (id, m) => errors.push(`story ${id}: ${m}`);
 
@@ -20,6 +22,7 @@ for (const f of files) {
   if (!byId.has(id)) err(id, 'not in catalog');
   if (!ENVS.has(s.environment)) err(id, `unknown environment kit "${s.environment}"`);
   for (const k of ['summary', 'narration', 'keyVerse', 'lesson', 'quests', 'quiz', 'reward', 'spawn', 'characters']) if (!s[k]) err(id, `missing ${k}`);
+  for (const p of s.props ?? []) if (!PROP_TYPES.has(p.type)) err(id, `unknown prop type "${p.type}"`);
   const npcIds = new Set((s.npcs ?? []).map((n) => n.id));
   for (const q of s.quests ?? []) {
     if (!q.steps?.length) err(id, `quest ${q.id} has no steps`);

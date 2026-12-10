@@ -1,0 +1,524 @@
+{
+ "id": 7,
+ "environment": "mountain",
+ "timeOfDay": "dusk",
+ "mood": "wonder",
+ "spawn": [
+  0,
+  14
+ ],
+ "worldRadius": 48,
+ "characters": [
+  "Enoch",
+  "Methuselah",
+  "Enoch’s daughter"
+ ],
+ "summary": "Spend a day beside Enoch, the man who walked with God for three hundred years, and see what happened at the end of his walk.",
+ "narration": [
+  "Seven generations after Adam lived a man named Enoch.",
+  "The Bible says something about him it says about very few people: “Enoch walked with God.” Not once, but every day, for three hundred years.",
+  "Walk with him today. Watch how he talks with God on the road, at home and on the hill, and see how his story ends."
+ ],
+ "keyVerse": {
+  "text": "And Enoch walked with God: and he was not; for God took him.",
+  "ref": "Genesis 5:24"
+ },
+ "lesson": "Walking with God means staying close to Him every day, in ordinary moments and with the people we love. A life like that pleases God.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    -10,
+    10
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -16,
+    4
+   ],
+   "rot": 0.6
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -8,
+    4
+   ]
+  },
+  {
+   "type": "path",
+   "pos": [
+    0,
+    -4
+   ]
+  },
+  {
+   "type": "path",
+   "pos": [
+    0,
+    -16
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    12,
+    -8
+   ],
+   "showWhen": "!walk1&started"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -12,
+    -18
+   ],
+   "showWhen": "walk1&!walk2"
+  },
+  {
+   "type": "stream",
+   "pos": [
+    18,
+    8
+   ]
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    10,
+    -10
+   ]
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    -14,
+    -20
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -30
+   ],
+   "showWhen": "home&!taken"
+  },
+  {
+   "type": "light",
+   "pos": [
+    0,
+    -30
+   ],
+   "showWhen": "taken"
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    6,
+    -32
+   ]
+  },
+  {
+   "type": "tree",
+   "pos": [
+    -6,
+    -33
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "enoch",
+   "name": "Enoch",
+   "pos": [
+    -4,
+    8
+   ],
+   "look": {
+    "robe": "#f0e6d0",
+    "sash": "#c9a14e",
+    "hair": "#bdb3a4",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#e8dcc4",
+    "staff": true
+   },
+   "showWhen": "!uphill"
+  },
+  {
+   "id": "enochHill",
+   "name": "Enoch",
+   "pos": [
+    1.5,
+    -28
+   ],
+   "rot": 3.1,
+   "look": {
+    "robe": "#f0e6d0",
+    "sash": "#c9a14e",
+    "hair": "#bdb3a4",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#e8dcc4",
+    "staff": true
+   },
+   "showWhen": "uphill&!taken"
+  },
+  {
+   "id": "methuselah",
+   "name": "Methuselah",
+   "pos": [
+    -12,
+    7
+   ],
+   "look": {
+    "robe": "#7a8ab0",
+    "sash": "#c9a14e",
+    "hair": "#2b1d14",
+    "scale": 0.8
+   }
+  },
+  {
+   "id": "daughter",
+   "name": "Enoch’s daughter",
+   "pos": [
+    -14,
+    12
+   ],
+   "look": {
+    "robe": "#c97a6a",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "head": "veil",
+    "headColor": "#efe3c8",
+    "scale": 0.85
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "A Walk at Dawn",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "enoch",
+     "text": "Talk to Enoch",
+     "setFlags": [
+      "started"
+     ],
+     "lines": [
+      {
+       "who": "Enoch",
+       "text": "Good morning, friend! I am going walking. I always walk with God in the morning. Would you come?"
+      },
+      {
+       "who": "Scripture",
+       "text": "And Enoch walked with God after he begat Methuselah three hundred years, and begat sons and daughters. (Genesis 5:22)"
+      },
+      {
+       "who": "Enoch",
+       "text": "Three hundred years of mornings like this one. He has never once been bad company."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Walk with Enoch to the bend in the path",
+     "pos": [
+      12,
+      -8
+     ],
+     "radius": 3,
+     "setFlags": [
+      "walk1"
+     ],
+     "lines": [
+      {
+       "who": "Enoch",
+       "text": "I tell Him everything as we go. What worries me, what I am thankful for. Sometimes I just listen."
+      },
+      {
+       "who": "Scripture",
+       "text": "Can two walk together, except they be agreed? (Amos 3:3)"
+      },
+      {
+       "who": "Enoch",
+       "text": "To walk with someone you have to go the same way. So each day I ask: which way are You going, LORD?"
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Walk on to the flowering hillside",
+     "pos": [
+      -12,
+      -18
+     ],
+     "radius": 3,
+     "setFlags": [
+      "walk2"
+     ],
+     "lines": [
+      {
+       "who": "Enoch",
+       "text": "Look, the flowers open toward the sun. A heart turns toward God the same way. Little by little, every day."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "What is walking with God?",
+     "prompt": "Enoch asks, “So, what do you think it means to walk with God?”",
+     "options": [
+      {
+       "text": "Staying close to Him every day: trusting, talking and obeying",
+       "correct": true,
+       "reply": "Yes! It is a friendship that goes on every day, not a visit now and then. “Walk humbly with thy God” (Micah 6:8)."
+      },
+      {
+       "text": "Taking very long hikes",
+       "reply": "Enoch laughs. “The feet are the easy part. It’s the heart that walks with God.”"
+      },
+      {
+       "text": "Being perfect so God will like you",
+       "reply": "Enoch shakes his head kindly. “No one walks perfectly. I walk with Him because He is good, and He keeps me close.”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Walking with God at Home",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "methuselah",
+     "text": "Talk to young Methuselah",
+     "lines": [
+      {
+       "who": "Methuselah",
+       "text": "Father is back! Did he tell you about God the whole way? He does that. I like it."
+      },
+      {
+       "who": "Methuselah",
+       "text": "Mother needs water from the stream. Will you help me carry it?"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Fill jars at the stream",
+     "item": "water",
+     "count": 3,
+     "spawns": [
+      [
+       17,
+       6
+      ],
+      [
+       20,
+       10
+      ],
+      [
+       16,
+       11
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Bring the water to the tents",
+     "pos": [
+      -10,
+      6
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "home"
+     ],
+     "lines": [
+      {
+       "who": "Enoch’s daughter",
+       "text": "Thank you! Father says walking with God isn’t only for hilltops. It’s for carrying water and sharing bread too."
+      },
+      {
+       "who": "Narrator",
+       "text": "Enoch walked with God and raised a family. His faith wasn’t kept apart from everyday life; it was everyday life."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "He Was Not",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "enoch",
+     "text": "Talk to Enoch at evening",
+     "setFlags": [
+      "uphill"
+     ],
+     "lines": [
+      {
+       "who": "Enoch",
+       "text": "Evening already. Come, let us climb the hill one more time. I want to see the sunset with Him."
+      },
+      {
+       "who": "Enoch",
+       "text": "I will go ahead. Meet me at the top."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "enochHill",
+     "text": "Climb the hill to meet Enoch",
+     "lines": [
+      {
+       "who": "Enoch",
+       "text": "Three hundred sixty-five years. Every one of them a gift. I have walked so far with Him…"
+      },
+      {
+       "who": "Enoch",
+       "text": "…and tonight it feels as though the path just keeps going up."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Stand where Enoch stood",
+     "pos": [
+      0,
+      -30
+     ],
+     "radius": 3,
+     "setFlags": [
+      "taken"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "A gentle light fills the hilltop. When it fades, Enoch is not there."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Enoch walked with God: and he was not; for God took him. (Genesis 5:24)"
+      },
+      {
+       "who": "Scripture",
+       "text": "By faith Enoch was translated that he should not see death; and was not found, because God had translated him: for before his translation he had this testimony, that he pleased God. (Hebrews 11:5)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "methuselah",
+     "text": "Go back to Methuselah",
+     "lines": [
+      {
+       "who": "Methuselah",
+       "text": "Father didn’t die… God just took him home. He always said he and God were walking the same way."
+      },
+      {
+       "who": "Methuselah",
+       "text": "One day I want people to say that about me: “He walked with God.”"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "And Enoch walked with God: and he was not; for God took him.",
+      "ref": "Genesis 5:24"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the Bible say Enoch did with God?",
+   "options": [
+    "Argued with God",
+    "Walked with God",
+    "Hid from God",
+    "Ran from God"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 5:24."
+  },
+  {
+   "q": "What happened at the end of Enoch’s life on earth?",
+   "options": [
+    "He sailed away",
+    "God took him, and he did not see death",
+    "He became king",
+    "He moved to Egypt"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "“He was not; for God took him” (Genesis 5:24; Hebrews 11:5)."
+  },
+  {
+   "q": "Who was Enoch’s son?",
+   "options": [
+    "Noah",
+    "Seth",
+    "Methuselah",
+    "Abel"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "Genesis 5:21."
+  },
+  {
+   "q": "How long did Enoch walk with God after Methuselah was born?",
+   "options": [
+    "30 years",
+    "300 years",
+    "40 days",
+    "969 years"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 5:22."
+  },
+  {
+   "q": "Hebrews says Enoch had a testimony. What was it?",
+   "options": [
+    "He was rich",
+    "He pleased God",
+    "He was strong",
+    "He built a city"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Hebrews 11:5."
+  },
+  {
+   "q": "How many years did Enoch live on earth?",
+   "options": [
+    "365",
+    "969",
+    "120",
+    "777"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "Genesis 5:23 — the same number as the days of a year."
+  }
+ ],
+ "reward": {
+  "xp": 90,
+  "card": "He Walked with God"
+ }
+}

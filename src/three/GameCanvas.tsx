@@ -57,7 +57,7 @@ export default function GameCanvas() {
       camera={{ fov: 55, near: 0.1, far: 900, position: [0, 8, 12] }}
       style={{ position: 'absolute', inset: 0, touchAction: 'none' }}
     >
-      <World envId={content.environment} tod={tod} shadows={shadows} density={density} />
+      <World envId={content.environment} tod={tod} shadows={shadows} density={density} rise={content.waterRise} />
       <Life envId={content.environment} kit={kit} night={tod === 'night'} />
       <FxLayer />
       <ShadowSetup on={shadows} />

@@ -95,6 +95,8 @@ export interface StoryContent {
   keyVerse: Verse;
   lesson: string;
   initialFlags?: string[];
+  /** Floodwater: once `flag` is set the water climbs to `level`; `rain` (a flag) brings rain and darkens the sky while it rains. */
+  waterRise?: { flag?: string; level?: number; rain?: string };
   props?: PropDef[];
   npcs?: NpcDef[];
   quests: Quest[];

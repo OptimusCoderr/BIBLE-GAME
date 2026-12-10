@@ -15,6 +15,8 @@ export interface EnvKit {
   scatter: ScatterDef[];
   mountains?: string;     // distant ring of peaks
   base?: number;          // raises the central island above the water
+  /** A walkable ship deck instead of terrain: [half-width x, half-length z, deck height]. */
+  deck?: [number, number, number];
 }
 
 export const ENV: Record<string, EnvKit> = {
@@ -105,6 +107,31 @@ export const ENV: Record<string, EnvKit> = {
     ],
     mountains: '#a49a86',
   },
+  egypt: {
+    ground: '#e6cc92', ground2: '#9fb05e', hills: 1.0, flat: 26, sky: ['#6fb0e8', '#ffe6b4'], fog: '#f4e2c0', fogFar: 150, sun: 1.75, ambient: 0.7,
+    scatter: [
+      { type: 'palm', count: 34, minR: 12, maxR: 66 },
+      { type: 'grass', count: 500, minR: 10, maxR: 46 },
+      { type: 'bush', count: 18, minR: 10, maxR: 60 },
+      { type: 'rock', count: 18, minR: 14, maxR: 70 },
+    ],
+    mountains: '#d6b386',
+  },
+  city: {
+    ground: '#cdb486', ground2: '#b8a070', hills: 0.9, flat: 26, sky: ['#7cb2e0', '#ffdcb0'], fog: '#ecd9b8', fogFar: 140, sun: 1.65, ambient: 0.66,
+    scatter: [
+      { type: 'palm', count: 16, minR: 16, maxR: 64 },
+      { type: 'grass', count: 400, minR: 12, maxR: 46 },
+      { type: 'rock', count: 22, minR: 12, maxR: 70 },
+      { type: 'bush', count: 16, minR: 12, maxR: 60 },
+    ],
+    mountains: '#b49a7e',
+  },
+  ark: {
+    ground: '#8a6038', ground2: '#7a5230', hills: 0, flat: 40, sky: ['#6f8aa8', '#d8dde0'], fog: '#b8c4cc', fogFar: 170, sun: 1.3, ambient: 0.62,
+    water: { level: 0.2, color: '#3f7298' }, deck: [7.2, 19, 3.2],
+    scatter: [],
+  },
   sea: {
     ground: '#d8c08c', ground2: '#a9b46a', hills: 3.5, flat: 10, sky: ['#6fa7d8', '#f7e3c8'], fog: '#dce6ea', fogFar: 160, sun: 1.5, ambient: 0.65,
     water: { level: 0.2, color: '#3f88b8' },
@@ -122,6 +149,7 @@ export function kitFor(id: string): EnvKit {
 
 /** Deterministic smooth noise-ish height field shared by terrain mesh and player. */
 export function heightAt(kit: EnvKit, x: number, z: number) {
+  if (kit.deck) { const [hx, hz, y] = kit.deck; return (x / hx) ** 2 + (z / hz) ** 2 <= 1 ? y : -6; }
   const d = Math.hypot(x, z);
   const n =
     Math.sin(x * 0.08) * Math.cos(z * 0.07) * 0.6 +

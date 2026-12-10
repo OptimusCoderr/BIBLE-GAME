@@ -9,13 +9,14 @@ import { heightAt, type EnvKit } from './environments';
 import { world } from './world';
 import { flagTest, useScene } from '../game/scene';
 import { rand } from './World';
+import { ExtraProp, EXTRA_RADIUS } from './PropsGenesis';
 
 const L = (c: string, e?: string) => <meshLambertMaterial color={c} flatShading emissive={e ?? '#000'} />;
 const glowMat = (c: string, o = 0.5) => <meshBasicMaterial color={c} transparent opacity={o} depthWrite={false} />;
 
 const RADIUS: Record<string, number> = {
   tree: 0.6, oak: 0.9, palm: 0.5, fruitTree: 0.6, rock: 0.8, tent: 1.8, house: 2.4, well: 1.1, altar: 1.0, stoneAltar: 1.0,
-  ark: 0, treeOfLife: 1.0, treeKnowledge: 1.0, trough: 1.0, logPile: 1.0, boulder: 1.6, tower: 3,
+  ark: 0, treeOfLife: 1.0, treeKnowledge: 1.0, trough: 1.0, logPile: 1.0, boulder: 1.6, tower: 6.5,
 };
 const ARK_COLLIDERS = (x: number, z: number, rot: number) => {
   const out = [] as { x: number; z: number; r: number }[];
@@ -30,7 +31,11 @@ export function Props({ defs, kit }: { defs: PropDef[]; kit: EnvKit }) {
     const cols: { x: number; z: number; r: number }[] = [];
     for (const d of visible) {
       if (d.type === 'ark' && d.kind !== 'frame') cols.push(...ARK_COLLIDERS(d.pos[0], d.pos[1], d.rot ?? 0));
-      const r = RADIUS[d.type];
+      if (d.type === 'palace' || d.type === 'wall') {
+        const rot = d.rot ?? 0, sc = d.scale ?? 1, n = d.type === 'palace' ? 6 : 4, step = d.type === 'palace' ? 3 : 2, off = d.type === 'palace' ? -1.5 : 0;
+        for (let i = 0; i < n; i++) { const lx = (i - (n - 1) / 2) * step * sc; cols.push({ x: d.pos[0] + Math.cos(rot) * lx + Math.sin(rot) * off * sc, z: d.pos[1] - Math.sin(rot) * lx + Math.cos(rot) * off * sc, r: (d.type === 'palace' ? 3.2 : 1.1) * sc }); }
+      }
+      const r = RADIUS[d.type] ?? EXTRA_RADIUS[d.type];
       if (r) cols.push({ x: d.pos[0], z: d.pos[1], r: r * (d.scale ?? 1) });
     }
     world.propColliders = cols;
@@ -61,7 +66,7 @@ function Grow({ children }: { children: React.ReactNode }) {
 function PropAt({ def, kit }: { def: PropDef; kit: EnvKit }) {
   const [x, z] = def.pos;
   const ground = useRef<THREE.Group>(null);
-  const sky = def.type === 'sun' || def.type === 'moon' || def.type === 'rainbow' || def.type === 'cloud' || def.type === 'flock' || def.type === 'rain';
+  const sky = def.type === 'sun' || def.type === 'moon' || def.type === 'rainbow' || def.type === 'cloud' || def.type === 'flock' || def.type === 'rain' || def.type === 'fireRain' || def.type === 'dreamStars';
   useFrame(() => {
     if (ground.current && !sky) ground.current.position.y = heightAt(kit, x, z) * world.lift + (def.y ?? 0);
   });
@@ -111,7 +116,7 @@ function Prop({ def }: { def: PropDef }) {
     case 'path': return <mesh position={[0, 0.04, 0]} rotation-x={-Math.PI / 2}><circleGeometry args={[0.7, 6]} />{L('#d8c49a')}</mesh>;
     case 'light': return <LightBurst />;
     case 'glowRing': return <mesh position={[0, 0.05, 0]} rotation-x={-Math.PI / 2}><ringGeometry args={[1.2, 1.6, 24]} />{glowMat('#fff2b0', 0.6)}</mesh>;
-    default: return <mesh><boxGeometry />{L('#f0f')}</mesh>;
+    default: return <ExtraProp def={def} />;
   }
 }
 

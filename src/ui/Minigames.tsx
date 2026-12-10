@@ -128,11 +128,17 @@ function Match({ step, done }: { step: Step; done: () => void }) {
 }
 
 /** Tap things to count them (stars in the sky, days of waiting …). */
+const THEME_ICONS: Record<string, string> = { bricks: '🧱', stones: '🪨', grain: '🌾', water: '💧', sheep: '🐑', wells: '⛲', rain: '🌧️', sheaves: '🌾', cows: '🐄', sacks: '💰', sons: '👤', dust: '✨' };
+
 function TapCount({ step, done }: { step: Step; done: () => void }) {
   const n = step.count ?? 10;
   const theme = step.theme ?? 'stars';
   const total = theme === 'stars' ? n + 40 : n;
-  const pts = useMemo(() => Array.from({ length: total }, (_, i) => ({ x: theme === 'stars' ? 4 + Math.random() * 92 : 6 + (i * 88) / Math.max(1, n - 1), y: theme === 'stars' ? 6 + Math.random() * 80 : 40, s: 0.7 + Math.random() * 0.8 })), [total, n, theme]);
+  const perRow = n > 12 ? 10 : n;
+  const rows = Math.ceil(n / perRow);
+  const pts = useMemo(() => Array.from({ length: total }, (_, i) => theme === 'stars'
+    ? { x: 4 + Math.random() * 92, y: 6 + Math.random() * 80, s: 0.7 + Math.random() * 0.8 }
+    : { x: 6 + ((i % perRow) * 88) / Math.max(1, perRow - 1), y: rows === 1 ? 40 : 12 + (Math.floor(i / perRow) * 70) / Math.max(1, rows - 1), s: rows > 2 ? 0.75 : 0.7 + Math.random() * 0.8 }), [total, n, theme, perRow, rows]);
   const [lit, setLit] = useState<number[]>([]);
   const tap = (i: number) => {
     if (lit.includes(i) || lit.length >= n) return;
@@ -149,8 +155,8 @@ function TapCount({ step, done }: { step: Step; done: () => void }) {
       <div className={`sky-field ${theme}`}>
         {pts.map((p, i) => (
           <button key={i} className={`tapdot ${lit.includes(i) ? 'lit' : ''}`} style={{ left: `${p.x}%`, top: `${p.y}%`, fontSize: `${p.s * (theme === 'stars' ? 18 : 30)}px` }} onClick={() => tap(i)}>
-            {theme === 'stars' ? '✦' : theme === 'days' ? (lit.includes(i) ? '☀️' : '🌙') : '●'}
-            {theme === 'days' && <small>{i + 1}</small>}
+            {theme === 'stars' ? '✦' : theme === 'days' ? (lit.includes(i) ? '☀️' : '🌙') : (THEME_ICONS[theme] ?? '●')}
+            {(theme === 'days' || n > 12) && <small>{i + 1}</small>}
           </button>
         ))}
       </div>

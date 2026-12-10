@@ -1,0 +1,745 @@
+{
+ "id": 6,
+ "environment": "plains",
+ "spawn": [
+  0,
+  16
+ ],
+ "worldRadius": 52,
+ "characters": [
+  "Adam",
+  "Eve",
+  "Cain",
+  "Abel",
+  "Seth"
+ ],
+ "summary": "Outside Eden, help two brothers with their work, bring offerings to God, and learn what God told Cain about anger — and what it means to be your brother’s keeper.",
+ "narration": [
+  "Adam and Eve now lived east of Eden. Life was harder — thorns grew, and bread came by the sweat of their brow. But God had not forgotten them.",
+  "Two sons were born: Cain, who worked the ground, and Abel, who kept the sheep.",
+  "One day both brothers brought gifts to God. What happened next shows us what God sees in our hearts."
+ ],
+ "keyVerse": {
+  "text": "If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door.",
+  "ref": "Genesis 4:7"
+ },
+ "lesson": "God looks at the heart behind our gifts. Anger is a door sin wants to walk through, but God gives us the power to rule over it, and He made us to care for one another.",
+ "props": [
+  {
+   "type": "house",
+   "pos": [
+    -14,
+    8
+   ],
+   "rot": 0.5
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -22,
+    2
+   ]
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -10,
+    14
+   ]
+  },
+  {
+   "type": "fence",
+   "pos": [
+    -24,
+    -10
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -24,
+    -10
+   ],
+   "showWhen": "!flock&lambs"
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -25,
+    -12
+   ],
+   "showWhen": "flock"
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -22,
+    -9
+   ],
+   "showWhen": "flock"
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -26,
+    -7
+   ],
+   "showWhen": "flock"
+  },
+  {
+   "type": "sheaf",
+   "pos": [
+    20,
+    -2
+   ]
+  },
+  {
+   "type": "sheaf",
+   "pos": [
+    24,
+    -6
+   ]
+  },
+  {
+   "type": "sheaf",
+   "pos": [
+    18,
+    -9
+   ]
+  },
+  {
+   "type": "sheaf",
+   "pos": [
+    26,
+    1
+   ]
+  },
+  {
+   "type": "sack",
+   "pos": [
+    14,
+    6
+   ],
+   "showWhen": "harvest"
+  },
+  {
+   "type": "sack",
+   "pos": [
+    15,
+    7
+   ],
+   "showWhen": "harvest"
+  },
+  {
+   "type": "stoneAltar",
+   "pos": [
+    -5,
+    -15
+   ],
+   "showWhen": "!offered"
+  },
+  {
+   "type": "stoneAltar",
+   "kind": "lit",
+   "pos": [
+    -5,
+    -15
+   ],
+   "showWhen": "offered"
+  },
+  {
+   "type": "light",
+   "pos": [
+    -5,
+    -15
+   ],
+   "showWhen": "offered"
+  },
+  {
+   "type": "stoneAltar",
+   "pos": [
+    5,
+    -15
+   ]
+  },
+  {
+   "type": "sheaf",
+   "kind": "gold",
+   "pos": [
+    5,
+    -12.6
+   ],
+   "scale": 0.7
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    -12,
+    11
+   ],
+   "showWhen": "seth"
+  },
+  {
+   "type": "sprout",
+   "kind": "grown",
+   "pos": [
+    -9,
+    10
+   ],
+   "showWhen": "seth"
+  },
+  {
+   "type": "tree",
+   "pos": [
+    30,
+    -26
+   ],
+   "scale": 1.6
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    -34,
+    26
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "eve",
+   "name": "Eve",
+   "pos": [
+    -11,
+    11
+   ],
+   "look": {
+    "robe": "#e8d7b0",
+    "sash": "#c97a6a",
+    "hair": "#6a5a4a",
+    "skin": "#c68a5f",
+    "head": "veil",
+    "headColor": "#d9c8a8"
+   }
+  },
+  {
+   "id": "adam",
+   "name": "Adam",
+   "pos": [
+    -17,
+    12
+   ],
+   "rot": 0.8,
+   "look": {
+    "robe": "#d8c9a0",
+    "sash": "#7a9a4a",
+    "hair": "#8a7a6a",
+    "skin": "#c68a5f",
+    "beard": true
+   }
+  },
+  {
+   "id": "abel",
+   "name": "Abel",
+   "pos": [
+    -18,
+    -4
+   ],
+   "look": {
+    "robe": "#e8dcc0",
+    "sash": "#6a9a5a",
+    "hair": "#4a3020",
+    "skin": "#c68a5f",
+    "staff": true
+   },
+   "showWhen": "!abelGone"
+  },
+  {
+   "id": "cain",
+   "name": "Cain",
+   "pos": [
+    16,
+    -2
+   ],
+   "rot": -1.2,
+   "look": {
+    "robe": "#8a5a32",
+    "sash": "#4a3020",
+    "hair": "#2b1d14",
+    "skin": "#b8784e",
+    "beard": true
+   },
+   "showWhen": "!nod"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Two Brothers",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "eve",
+     "text": "Talk to Eve",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the LORD. (Genesis 4:1)"
+      },
+      {
+       "who": "Eve",
+       "text": "When Cain was born I held him and laughed — a son, from the LORD! Then came his brother Abel."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Abel was a keeper of sheep, but Cain was a tiller of the ground. (Genesis 4:2)"
+      },
+      {
+       "who": "Eve",
+       "text": "Both my boys work so hard. Would you help them today? Abel is out with the flock."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "abel",
+     "text": "Find Abel with his flock",
+     "setFlags": [
+      "lambs"
+     ],
+     "lines": [
+      {
+       "who": "Abel",
+       "text": "Peace to you! Three of my lambs have wandered off again. They are small, and the hills are wide."
+      },
+      {
+       "who": "Abel",
+       "text": "Will you bring them back to the fold? They’ll follow you once they hear a kind voice."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Find the lost lambs",
+     "item": "animal:sheep",
+     "count": 3,
+     "follow": true,
+     "spawns": [
+      [
+       -38,
+       -24
+      ],
+      [
+       -30,
+       30
+      ],
+      [
+       -42,
+       6
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Lead the lambs to the fold",
+     "pos": [
+      -24,
+      -10
+     ],
+     "radius": 4,
+     "setFlags": [
+      "flock"
+     ],
+     "lines": [
+      {
+       "who": "Abel",
+       "text": "All of them, safe! The firstborn lamb is the finest of all. I think I know what I will give to God."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "cain",
+     "text": "Talk to Cain in his field",
+     "lines": [
+      {
+       "who": "Cain",
+       "text": "You helped my brother? Fine. The ground is my work — thorns and thistles, every single day."
+      },
+      {
+       "who": "Cain",
+       "text": "Gather the grain the reapers left and bring it to my storehouse."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather the grain from Cain’s field",
+     "item": "grain",
+     "count": 6,
+     "scatter": {
+      "center": [
+       22,
+       -4
+      ],
+      "radius": 7,
+      "seed": 61
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Bring the grain to Cain’s storehouse",
+     "pos": [
+      14,
+      5
+     ],
+     "radius": 3,
+     "setFlags": [
+      "harvest"
+     ],
+     "lines": [
+      {
+       "who": "Cain",
+       "text": "Good. That will do for an offering, I suppose. Some of it, anyway."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Two Offerings",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abel",
+     "text": "Talk to Abel",
+     "lines": [
+      {
+       "who": "Abel",
+       "text": "I am going to give God the very first lamb, and the best of it. Everything I have came from Him."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Abel, he also brought of the firstlings of his flock and of the fat thereof. (Genesis 4:4)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "What pleases God?",
+     "prompt": "Abel gives the first and best. What makes an offering pleasing to God?",
+     "options": [
+      {
+       "text": "A heart of faith that gives God its best",
+       "correct": true,
+       "reply": "“By faith Abel offered unto God a more excellent sacrifice than Cain” (Hebrews 11:4). God looks at the heart."
+      },
+      {
+       "text": "Whatever is left over at the end",
+       "reply": "Leftovers say “God comes last.” Abel gave God the first and the best."
+      },
+      {
+       "text": "The biggest pile wins",
+       "reply": "God doesn’t weigh gifts by size. He sees the faith and love behind them."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Lay Abel’s offering on the altar",
+     "label": "Offer",
+     "pos": [
+      -5,
+      -15
+     ],
+     "radius": 2.8,
+     "setFlags": [
+      "offered"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Abel’s altar glows warm in the evening light."
+      },
+      {
+       "who": "Scripture",
+       "text": "And the LORD had respect unto Abel and to his offering: But unto Cain and to his offering he had not respect. (Genesis 4:4-5)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "cain",
+     "text": "Talk to Cain",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Cain was very wroth, and his countenance fell. (Genesis 4:5)"
+      },
+      {
+       "who": "Cain",
+       "text": "Why him? Why always him? I brought something too!"
+      },
+      {
+       "who": "Scripture",
+       "text": "And the LORD said unto Cain, Why art thou wroth? and why is thy countenance fallen? If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him. (Genesis 4:6-7)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Anger at the door",
+     "prompt": "God warned Cain that sin was crouching at the door. What should Cain do with his anger?",
+     "options": [
+      {
+       "text": "Turn back to God and do what is right",
+       "correct": true,
+       "reply": "God told Cain the door was still open: “If thou doest well, shalt thou not be accepted?” He could rule over his anger."
+      },
+      {
+       "text": "Hold on to it — he has a right to be angry",
+       "reply": "Anger held on to grows. God said sin wanted Cain — but Cain could master it."
+      },
+      {
+       "text": "Blame Abel for making him look bad",
+       "reply": "Abel wasn’t the problem. God was speaking to Cain’s own heart."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "My Brother’s Keeper",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Go out to the far field",
+     "pos": [
+      26,
+      -24
+     ],
+     "radius": 4,
+     "setFlags": [
+      "abelGone"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Cain talked with Abel his brother: and it came to pass, when they were in the field, that Cain rose up against Abel his brother, and slew him. (Genesis 4:8)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Cain did not rule over his anger. It grew into the first murder, and Abel was gone. The field is very quiet."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Listen in the quiet field",
+     "label": "Listen",
+     "pos": [
+      26,
+      -24
+     ],
+     "radius": 4,
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD said unto Cain, Where is Abel thy brother? And he said, I know not: Am I my brother’s keeper? (Genesis 4:9)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And he said, What hast thou done? the voice of thy brother’s blood crieth unto me from the ground. (Genesis 4:10)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Am I my brother’s keeper?",
+     "prompt": "Cain asked, “Am I my brother’s keeper?” What is the answer?",
+     "options": [
+      {
+       "text": "Yes — God wants us to care for one another",
+       "correct": true,
+       "reply": "“He who loveth God love his brother also” (1 John 4:21). We are made to look out for each other."
+      },
+      {
+       "text": "No — everyone should look after themselves",
+       "reply": "That was Cain’s answer, and it was wrong. God cares about every brother and sister."
+      },
+      {
+       "text": "Only if they are nice to us",
+       "reply": "God’s love doesn’t wait for others to be nice first. Try again."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "cain",
+     "text": "Find Cain",
+     "setFlags": [
+      "nod"
+     ],
+     "lines": [
+      {
+       "who": "Cain",
+       "text": "My punishment is greater than I can bear. I must wander — and anyone who finds me will kill me."
+      },
+      {
+       "who": "Scripture",
+       "text": "And the LORD set a mark upon Cain, lest any finding him should kill him. (Genesis 4:15)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Even while He judged Cain, God protected his life. God’s mercy reaches further than we expect."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Cain went out from the presence of the LORD, and dwelt in the land of Nod, on the east of Eden. (Genesis 4:16)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "eve",
+     "text": "Go back to Eve",
+     "setFlags": [
+      "seth"
+     ],
+     "lines": [
+      {
+       "who": "Eve",
+       "text": "Two sons lost in one day: one in the ground, one gone into the east. I did not know a heart could hurt so much."
+      },
+      {
+       "who": "Narrator",
+       "text": "Time passed. Then Eve held a new baby in her arms."
+      },
+      {
+       "who": "Scripture",
+       "text": "And she bare a son, and called his name Seth: For God, said she, hath appointed me another seed instead of Abel, whom Cain slew. (Genesis 4:25)"
+      },
+      {
+       "who": "Scripture",
+       "text": "Then began men to call upon the name of the LORD. (Genesis 4:26)"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door.",
+      "ref": "Genesis 4:7"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What work did Abel do?",
+   "options": [
+    "He was a farmer",
+    "He kept sheep",
+    "He built boats",
+    "He was a fisherman"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "“Abel was a keeper of sheep” (Genesis 4:2)."
+  },
+  {
+   "q": "What work did Cain do?",
+   "options": [
+    "He kept sheep",
+    "He was a hunter",
+    "He worked the ground",
+    "He made bricks"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "“Cain was a tiller of the ground” (Genesis 4:2)."
+  },
+  {
+   "q": "What did Abel bring to God?",
+   "options": [
+    "Leftover bread",
+    "The firstlings of his flock",
+    "Gold",
+    "Flowers"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 4:4 — the first and best of his flock."
+  },
+  {
+   "q": "What did God say was “at the door” when Cain was angry?",
+   "options": [
+    "A lion",
+    "His brother",
+    "Sin",
+    "An angel"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "“Sin lieth at the door… and thou shalt rule over him” (Genesis 4:7)."
+  },
+  {
+   "q": "What did Cain answer when God asked “Where is Abel?”",
+   "options": [
+    "“He is in the field”",
+    "“Am I my brother’s keeper?”",
+    "“I am sorry”",
+    "“He went to Eden”"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 4:9."
+  },
+  {
+   "q": "How did God show mercy to Cain?",
+   "options": [
+    "He gave him a mark so no one would kill him",
+    "He gave him a new field",
+    "He let him return to Eden",
+    "He gave him a flock"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 4:15."
+  },
+  {
+   "q": "What was the name of the son born to Eve after Abel died?",
+   "options": [
+    "Enoch",
+    "Seth",
+    "Noah",
+    "Lamech"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 4:25 — “another seed instead of Abel.”"
+  },
+  {
+   "q": "Where did Cain go to live?",
+   "options": [
+    "The land of Nod, east of Eden",
+    "Egypt",
+    "Ur of the Chaldees",
+    "Mount Ararat"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "Genesis 4:16."
+  }
+ ],
+ "reward": {
+  "xp": 110,
+  "card": "My Brother’s Keeper"
+ }
+}

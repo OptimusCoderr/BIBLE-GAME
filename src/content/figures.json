@@ -314,7 +314,66 @@
    },
    {
     "story": 6,
-    "stage": "A grieving father"
+    "npc": "adam",
+    "stage": "A grieving father",
+    "age": "Grey in the beard now",
+    "mood": "Heavy-hearted, holding on",
+    "recall": [
+     {
+      "if": "said:5:hope",
+      "text": "You told me once that God hadn’t given up on me, {name}. I’ve needed that more than ever."
+     },
+     {
+      "if": "said:5:pray",
+      "text": "You prayed with me on the worst night in the garden, {name}. Will you pray with me again?"
+     }
+    ],
+    "open": [
+     "{name}. Sit by me, if you like. I don’t have many words today."
+    ],
+    "topics": [
+     {
+      "q": "How are you, Adam?",
+      "a": [
+       "My sons… I taught them both to work and to bring thanks to God. One brought his best. The other brought his anger.",
+       "Now Abel is gone and Cain wanders in Nod. This is what sin does: it doesn’t stay in a garden. It spreads."
+      ]
+     },
+     {
+      "q": "Do you blame yourself?",
+      "a": [
+       "Some nights. I was the first to turn from God. My boys were born outside Eden because of me.",
+       "But God doesn’t leave us in our blame. He gave Eve another son, Seth. And people have begun to call on His name again."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Adam looks toward the east, where Cain went.",
+     "options": [
+      {
+       "id": "hope",
+       "text": "God still has a plan for your family.",
+       "reply": "Seth… yes. The promise of the woman’s offspring isn’t lost. Not even now."
+      },
+      {
+       "id": "sit",
+       "text": "I’ll stay with you.",
+       "reply": "You were there in the garden too. You keep showing up, {name}. Thank you."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s call on the name of the LORD together.",
+       "reply": "Yes. LORD, comfort Eve. Watch over Cain in Nod. And thank You for Seth. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🕯️",
+     "title": "Sin spreads, grace stays",
+     "text": "Adam told me sin doesn’t stay where it starts. But God doesn’t leave us in it either. He gave Seth, and people began to call on His name."
+    },
+    "ref": "Gen 4"
    }
   ]
  },
@@ -505,7 +564,271 @@
    },
    {
     "story": 6,
-    "stage": "Two sons"
+    "npc": "eve",
+    "stage": "Two sons",
+    "age": "A mother now",
+    "mood": "Grieving, and then given hope",
+    "recall": [
+     {
+      "if": "said:5:hope",
+      "text": "{name}, you told me God hadn’t given up on us. I held on to that the day Abel died."
+     },
+     {
+      "if": "met:5",
+      "text": "You were there the day we left the garden, {name}. And you’re here again now."
+     }
+    ],
+    "open": [
+     "{name}… come in out of the wind. I was just watching the little one sleep."
+    ],
+    "topics": [
+     {
+      "q": "What were your boys like?",
+      "a": [
+       "Cain was strong and stubborn, always digging. Abel was gentle, always chasing a lamb.",
+       "When Cain was born I said, “I have gotten a man from the LORD.” I thought he might be the one to crush the serpent. I was wrong about so much."
+      ]
+     },
+     {
+      "q": "Who is the baby?",
+      "a": [
+       "Seth. “For God hath appointed me another seed instead of Abel.”",
+       "He didn’t replace Abel. No one could. But God gave us a future when I thought we had none."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Eve rocks baby Seth gently.",
+     "options": [
+      {
+       "id": "promise",
+       "text": "God’s promise is still alive.",
+       "reply": "Yes. Through this little family, somehow, God will bring the Rescuer. I believe that."
+      },
+      {
+       "id": "sorry",
+       "text": "I’m so sorry about Abel.",
+       "reply": "Thank you. Sorrow and hope in the same heart… I didn’t know both could fit."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for Seth.",
+       "reply": "LORD, let this child call on Your name. Let him walk with You all his days. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "👶",
+     "title": "Another seed",
+     "text": "Eve told me that Seth didn’t replace Abel, but God gave them a future when she thought they had none. Sorrow and hope fit in the same heart."
+    },
+    "ref": "Gen 4:25-26"
+   }
+  ]
+ },
+ {
+  "id": "enoch",
+  "name": "Enoch",
+  "icon": "🚶",
+  "title": "He walked with God",
+  "testament": "OT",
+  "tagline": "A father who walked with God every day for three hundred years, and then simply walked on home.",
+  "look": {
+   "robe": "#f0e6d0",
+   "sash": "#c9a14e",
+   "hair": "#bdb3a4",
+   "beard": true,
+   "head": "wrap",
+   "headColor": "#e8dcc4"
+  },
+  "chapters": [
+   {
+    "story": 7,
+    "npc": "enoch",
+    "stage": "A walk at dawn",
+    "age": "Over 300 years old",
+    "mood": "Peaceful and glad",
+    "open": [
+     "Ah, {name}! Walk with me a little? The road is better with company, and I already have the best company there is."
+    ],
+    "topics": [
+     {
+      "q": "What do you talk to God about?",
+      "a": [
+       "Everything. The weather, my children, the things I don’t understand. And I listen too. That’s the hard part.",
+       "Methuselah once asked me what God’s voice sounds like. I told him: like a friend who has been walking beside you so long, you’d know His step anywhere."
+      ]
+     },
+     {
+      "q": "Isn’t it hard to keep going for 300 years?",
+      "a": [
+       "Some days my feet drag. Some days I’m distracted, or cross with my children.",
+       "But walking with God isn’t about never stumbling. It’s about not letting go of His hand. Every morning I take it again."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Enoch pauses on the path and smiles at you.",
+     "options": [
+      {
+       "id": "walk",
+       "text": "I want to walk with God too.",
+       "reply": "Then you already are taking the first step. Take His hand tomorrow morning, and the next."
+      },
+      {
+       "id": "ask",
+       "text": "Will you teach me?",
+       "reply": "Gladly. Lesson one: start each day by saying good morning to Him. Lesson two: repeat for three hundred years!"
+      },
+      {
+       "id": "pray",
+       "text": "Can we pray as we walk?",
+       "reply": "That’s my favorite kind of prayer. LORD, this friend wants to walk with You. Keep them close, every step. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "👣",
+     "title": "Take His hand again",
+     "text": "Enoch said walking with God isn’t about never stumbling. It’s about taking His hand again every morning, for as long as you live."
+    },
+    "ref": "Gen 5:21-24; Heb 11:5"
+   }
+  ]
+ },
+ {
+  "id": "methuselah",
+  "name": "Methuselah",
+  "icon": "⏳",
+  "title": "The longest life",
+  "testament": "OT",
+  "tagline": "Enoch’s son, who watched his father walk into heaven and lived 969 years to tell about it.",
+  "look": {
+   "robe": "#8a7ab0",
+   "sash": "#e8c46b",
+   "hair": "#f2efe8",
+   "beard": true,
+   "head": "wrap",
+   "headColor": "#efe8dc"
+  },
+  "chapters": [
+   {
+    "story": 7,
+    "npc": "methuselah",
+    "stage": "Enoch’s boy",
+    "age": "A boy",
+    "mood": "Curious and proud of his father",
+    "open": [
+     "Hi! Are you walking with my father today? He walks with God, you know. Every day!"
+    ],
+    "topics": [
+     {
+      "q": "What is your father like?",
+      "a": [
+       "He laughs a lot. He tells me about God like God is in the next tent over.",
+       "Sometimes I see him stop on the path and just… listen. Then he smiles like someone told him something good."
+      ]
+     },
+     {
+      "q": "Do you want to walk with God too?",
+      "a": [
+       "I think so. But I’m not sure I know how yet.",
+       "Father says you don’t have to know how. You just have to start walking and keep going."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Methuselah hops from stone to stone.",
+     "options": [
+      {
+       "id": "start",
+       "text": "You can start today.",
+       "reply": "Today? …Okay! Good morning, God! Was that right?"
+      },
+      {
+       "id": "father",
+       "text": "Your father is a good example.",
+       "reply": "He is. I want to be like him when I’m old. Really, really old!"
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray together.",
+       "reply": "God, help me walk with You like my father does. Amen!",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🪨",
+     "title": "Good morning, God",
+     "text": "Young Methuselah’s first prayer was “Good morning, God! Was that right?” His father said you just start walking and keep going."
+    },
+    "ref": "Gen 5:21-24"
+   },
+   {
+    "story": 8,
+    "npc": "methuselah",
+    "stage": "The oldest man",
+    "age": "Hundreds of years old",
+    "mood": "Wise, warm and twinkling",
+    "recall": [
+     {
+      "if": "said:7:start",
+      "text": "{name}! You were the one who told me I could start walking with God that very day. I did. I never stopped."
+     },
+     {
+      "if": "met:7",
+      "text": "{name}… I knew you when I was a boy, the day my father walked into heaven. And here you are again!"
+     }
+    ],
+    "open": [
+     "Come, sit by the fire, {name}. At my age, every visitor is a gift, and every day is too."
+    ],
+    "topics": [
+     {
+      "q": "What is it like to live so long?",
+      "a": [
+       "I have seen so many sunrises I’ve stopped counting, and every one still makes me glad.",
+       "But I’ve also watched the world grow darker. People forget God so quickly. Long life is a gift only if you spend it with Him."
+      ]
+     },
+     {
+      "q": "Do you remember your father?",
+      "a": [
+       "Every day. The light on the hill, and then he was simply… not there. God took him.",
+       "I’ve tried to walk the way he walked. Not perfectly, but I’ve kept walking."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Methuselah warms his old hands by the fire.",
+     "options": [
+      {
+       "id": "days",
+       "text": "Teach me to number my days.",
+       "reply": "Ah, Psalm-wisdom! Count each day as a gift from Him, and spend it walking with Him."
+      },
+      {
+       "id": "noah",
+       "text": "Your grandson Noah will do great things.",
+       "reply": "I feel it in my bones, and my bones are very old! God has a plan for that boy."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for baby Noah.",
+       "reply": "LORD, keep this little one. Let him find grace in Your eyes. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🔥",
+     "title": "Still walking",
+     "text": "After hundreds of years, Methuselah said he never walked perfectly, but he kept walking with God the way his father did."
+    },
+    "ref": "Gen 5:25-29"
    }
   ]
  },
@@ -581,7 +904,70 @@
    },
    {
     "story": 10,
-    "stage": "The rain begins"
+    "npc": "noah",
+    "stage": "On the waters",
+    "age": "600 years old",
+    "mood": "Waiting on God",
+    "recall": [
+     {
+      "if": "said:9:help",
+      "text": "You helped me drive the pegs into this very deck, {name}. Can you feel how well it’s holding?"
+     },
+     {
+      "if": "said:9:pray",
+      "text": "You prayed for my strength when we were building, {name}. I’ve needed every bit of it out here."
+     },
+     {
+      "if": "said:9:faith",
+      "text": "“God keeps His promises,” you told me, {name}. I say it to myself every morning out here."
+     }
+    ],
+    "open": [
+     "{name}! Come stand by me at the rail. There’s nothing to see but water… and that’s exactly why I come here to pray."
+    ],
+    "topics": [
+     {
+      "q": "Are you afraid?",
+      "a": [
+       "When the ark first lifted off the ground, the whole hull groaned. My wife grabbed my arm so hard it bruised!",
+       "But God shut the door Himself. If He closed us in, He’s keeping us in. Fear comes, and then I remember that."
+      ]
+     },
+     {
+      "q": "What do you think about out here?",
+      "a": [
+       "Our old home is under all this water, and all those people… I begged them to turn back.",
+       "It breaks my heart. And yet God made a way of rescue, and He’ll make a new start. Judgment and mercy, both at once."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "The ark rocks gently. Noah watches the grey horizon.",
+     "options": [
+      {
+       "id": "remember",
+       "text": "God hasn’t forgotten you.",
+       "reply": "No, He hasn’t. One day I’ll tell my grandchildren: “And God remembered Noah.”"
+      },
+      {
+       "id": "wait",
+       "text": "Waiting is hard.",
+       "reply": "Hardest work I’ve ever done, and I built this boat! But waiting with God is still being with God."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray together at the rail.",
+       "reply": "LORD of the waters, we are in Your hands. Keep every creature here safe, and bring us to dry ground. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🌊",
+     "title": "He shut the door",
+     "text": "Noah said that if God shut them in, God was keeping them in. Out on the endless water, waiting with God was still being with God."
+    },
+    "ref": "Gen 7-8"
    },
    {
     "story": 11,
@@ -590,6 +976,10 @@
     "age": "601 years old",
     "mood": "Weary and hopeful",
     "recall": [
+     {
+      "if": "said:10:remember",
+      "text": "You stood at the rail with me, {name}, and said God hadn’t forgotten us. Look! He hadn’t!"
+     },
      {
       "if": "said:9:faith",
       "text": "You told me God keeps His promises. I held on to that the whole time the rain fell. You were right, {name}."
