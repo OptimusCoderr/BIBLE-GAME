@@ -8,6 +8,8 @@ export const input = {
   camPitch: 0.42,
   camDist: 9,
   interact: 0, // incremented on each interact press
+  jump: 0,     // incremented on each jump press
+  emote: { name: '' as '' | 'wave' | 'pray' | 'cheer', at: 0 },
   keys: new Set<string>(),
 };
 
@@ -22,3 +24,5 @@ export function keyAxis() {
 }
 
 export const isTouch = () => typeof window !== 'undefined' && ('ontouchstart' in window || navigator.maxTouchPoints > 0);
+
+export function doEmote(name: 'wave' | 'pray' | 'cheer') { input.emote = { name, at: performance.now() }; }

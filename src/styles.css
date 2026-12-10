@@ -221,3 +221,10 @@ fieldset:disabled { opacity: .5; }
 .lesson { font-size: .95rem; }
 .gained { text-align: left; list-style: none; padding: 0; }
 .loading-inline { display: grid; place-items: center; height: 100%; }
+.emotes { position: absolute; right: max(.7rem, env(safe-area-inset-right)); top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: .5rem; }
+.emote-btn { width: 48px; height: 48px; border-radius: 50%; border: 2px solid rgba(255,248,230,.7); background: rgba(40,24,10,.35); font-size: 1.4rem; cursor: pointer; transition: transform .12s; backdrop-filter: blur(2px); }
+.emote-btn:active { transform: scale(.88); }
+.emote-btn:hover { background: rgba(255,224,138,.5); }
+.jump-btn { position: absolute; right: max(1.2rem, env(safe-area-inset-right)); bottom: max(1.8rem, env(safe-area-inset-bottom)); width: 78px; height: 78px; border-radius: 50%; border: 3px solid rgba(255,248,230,.75); background: rgba(255,248,230,.3); color: #fff; font-size: 2rem; font-weight: 900; touch-action: none; text-shadow: 0 2px 4px rgba(0,0,0,.4); }
+.jump-btn:active { background: rgba(255,224,138,.6); }
+.interact.with-jump { bottom: calc(max(1.8rem, env(safe-area-inset-bottom)) + 92px); }

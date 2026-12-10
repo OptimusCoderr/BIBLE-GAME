@@ -3,7 +3,7 @@ import GameCanvas from '../three/GameCanvas';
 import {currentStep, useScene} from '../game/scene';
 import { player } from '../three/player';
 import { objectivePos } from '../three/Actors';
-import { input, isTouch } from '../game/input';
+import { doEmote, input, isTouch } from '../game/input';
 import { Joystick } from './Joystick';
 import { Minigame } from './Minigames';
 import { narrate, sfx, startMusic, stopMusic, stopNarration, type Mood } from '../game/audio';
@@ -71,12 +71,18 @@ function Hud({ onPause }: { onPause: () => void }) {
       </div>
       {s.followers.length > 0 && <div className="carry">🐾 {s.followers.length} following you</div>}
       {touch && <Joystick />}
+      <div className="emotes">
+        {([['wave', '👋', '1'], ['pray', '🙏', '2'], ['cheer', '🎉', '3']] as const).map(([name, icon, key]) => (
+          <button key={name} className="emote-btn" aria-label={name} title={`${name} (${key})`} onClick={() => doEmote(name)}>{icon}</button>
+        ))}
+      </div>
+      {touch && <button className="jump-btn" aria-label="Jump" onPointerDown={(e) => { e.preventDefault(); input.jump++; }}>⤒</button>}
       {s.near && (
-        <button className="interact" onClick={() => { input.interact++; }}>
+        <button className={`interact${touch ? ' with-jump' : ''}`} onClick={() => { input.interact++; }}>
           {s.near.label}{!touch && <span className="key">E</span>}
         </button>
       )}
-      {!touch && <div className="help">WASD / arrows to move · Shift to run · drag to look · E to interact</div>}
+      {!touch && <div className="help">WASD to move · Shift run · Space jump · drag to look · E interact · 1-3 emotes · click trees, flowers &amp; animals!</div>}
     </>
   );
 }

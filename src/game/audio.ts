@@ -127,3 +127,50 @@ export function narrate(text: string) {
   window.speechSynthesis.speak(u);
 }
 export const stopNarration = () => { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); };
+
+// ---- playful one-shot sounds (synthesized) ----
+export type Fun = 'boing' | 'animal' | 'splash' | 'leaves' | 'pop' | 'land' | 'bird';
+let lastFun: Record<string, number> = {};
+export function fun(kind: Fun, pitch = 1) {
+  if (!useGame.getState().settings.sfx) return;
+  const c = ensure();
+  if (!c || !master) return;
+  const now = c.currentTime;
+  if ((lastFun[kind] ?? -1) > now - 0.06) return;
+  lastFun[kind] = now;
+  const noise = (dur: number, freq: number, q: number, vol: number, type: BiquadFilterType = 'bandpass') => {
+    const len = Math.floor(c.sampleRate * dur);
+    const buf = c.createBuffer(1, len, c.sampleRate);
+    const d = buf.getChannelData(0);
+    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len);
+    const src = c.createBufferSource();
+    src.buffer = buf;
+    const f = c.createBiquadFilter();
+    f.type = type; f.frequency.value = freq; f.Q.value = q;
+    const g = c.createGain();
+    g.gain.value = vol;
+    src.connect(f).connect(g).connect(master!);
+    src.start(now);
+  };
+  const tone = (f0: number, f1: number, dur: number, vol: number, type: OscillatorType = 'sine') => {
+    const o = c.createOscillator();
+    const g = c.createGain();
+    o.type = type;
+    o.frequency.setValueAtTime(f0 * pitch, now);
+    o.frequency.exponentialRampToValueAtTime(f1 * pitch, now + dur);
+    g.gain.setValueAtTime(vol, now);
+    g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+    o.connect(g).connect(master!);
+    o.start(now);
+    o.stop(now + dur + 0.02);
+  };
+  switch (kind) {
+    case 'boing': tone(220, 520, 0.22, 0.12, 'triangle'); break;
+    case 'land': noise(0.12, 300, 0.8, 0.25, 'lowpass'); break;
+    case 'pop': tone(600, 1400, 0.08, 0.1); break;
+    case 'splash': noise(0.35, 1800, 0.6, 0.22); break;
+    case 'leaves': noise(0.4, 3500, 0.9, 0.16); break;
+    case 'bird': tone(2200, 3200, 0.09, 0.05); setTimeout(() => tone(2600, 3600, 0.08, 0.04), 110); break;
+    case 'animal': tone(330, 250, 0.35, 0.09, 'sawtooth'); noise(0.3, 700, 2, 0.05); break;
+  }
+}

@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useRef } from 'react';
-import { useFrame } from '@react-three/fiber';
+import { useFrame, type ThreeEvent } from '@react-three/fiber';
+import { fx } from './fx';
+import { fun } from '../game/audio';
 import * as THREE from 'three';
 import type { PropDef } from '../game/types';
 import { Animal } from './Animal';
@@ -142,14 +144,45 @@ function Tent({ color }: { color: string }) {
   );
 }
 
+const _wp = new THREE.Vector3();
 function Flame({ y, small }: { y: number; small?: boolean }) {
-  const r = useRef<THREE.Mesh>(null);
-  useFrame(({ clock }) => { if (r.current) { const s = 1 + Math.sin(clock.elapsedTime * 9) * 0.12; r.current.scale.set(s, 1 + Math.sin(clock.elapsedTime * 7) * 0.2, s); } });
+  const g = useRef<THREE.Group>(null);
+  const outer = useRef<THREE.Mesh>(null);
+  const inner = useRef<THREE.Mesh>(null);
+  const light = useRef<THREE.PointLight>(null);
+  const ember = useRef(0);
+  const k = small ? 1 : 1.5;
+  useFrame(({ clock }, dt) => {
+    const t = clock.elapsedTime;
+    if (outer.current) { const s = 1 + Math.sin(t * 9) * 0.12; outer.current.scale.set(s, 1 + Math.sin(t * 7) * 0.2 + Math.sin(t * 13) * 0.08, s); outer.current.rotation.y = t * 0.8; }
+    if (inner.current) { const s = 1 + Math.sin(t * 11 + 1) * 0.15; inner.current.scale.set(s, 1 + Math.sin(t * 8 + 2) * 0.25, s); inner.current.rotation.y = -t * 1.3; }
+    if (light.current) light.current.intensity = (small ? 9 : 14) * (0.85 + Math.sin(t * 12) * 0.08 + Math.sin(t * 7.3) * 0.07);
+    ember.current += dt;
+    if (ember.current > 0.25 && g.current) {
+      ember.current = 0;
+      g.current.getWorldPosition(_wp);
+      fx.burst(_wp.x, _wp.y + 0.3, _wp.z, { count: 1, color: ['#ffb347', '#ffd27a', '#ff7a3a'], speed: 0.3, up: 1.4, gravity: -0.4, life: 1.6, size: 0.04 * k, spread: 0.3 });
+    }
+  });
+  const tap = (e: ThreeEvent<MouseEvent>) => {
+    if (e.delta > 8 || !g.current) return;
+    e.stopPropagation();
+    g.current.getWorldPosition(_wp);
+    fx.burst(_wp.x, _wp.y + 0.3, _wp.z, { count: 24, color: ['#ffb347', '#ffd27a', '#ff7a3a', '#fff1b0'], speed: 1.2, up: 3.5, gravity: -0.2, life: 1.8, size: 0.05 * k, spread: 0.4 });
+    fun('pop', 0.6);
+  };
   return (
-    <mesh ref={r} position={[0, y + (small ? 0.2 : 0.35), 0]}>
-      <coneGeometry args={[small ? 0.22 : 0.35, small ? 0.6 : 0.9, 6]} />
-      <meshBasicMaterial color="#ffb347" />
-    </mesh>
+    <group ref={g} position={[0, y + (small ? 0.2 : 0.35), 0]} onClick={tap}>
+      <mesh ref={outer} userData={{ noCast: true }}>
+        <coneGeometry args={[small ? 0.24 : 0.36, small ? 0.65 : 0.95, 6]} />
+        <meshBasicMaterial color="#ff8c3a" transparent opacity={0.85} depthWrite={false} />
+      </mesh>
+      <mesh ref={inner} position-y={-0.06} userData={{ noCast: true }}>
+        <coneGeometry args={[small ? 0.13 : 0.2, small ? 0.42 : 0.6, 5]} />
+        <meshBasicMaterial color="#ffe27a" />
+      </mesh>
+      <pointLight ref={light} color="#ffa04a" distance={small ? 9 : 12} decay={1.6} position-y={0.4} />
+    </group>
   );
 }
 

@@ -13,7 +13,7 @@ npm run build      # validates content, type-checks and builds into dist/
 npm run preview    # serves dist/
 ```
 
-Controls: **WASD / arrows** to move, **Shift** to run, **drag** to look, **E / Space** to interact. On touch screens, use the virtual joystick and the on-screen action button.
+Controls: **WASD / arrows** to move, **Shift** to run, **Space** to jump, **drag** to look, **E / Enter** to interact, **1 / 2 / 3** to wave, pray or cheer. Click or tap trees, flowers, rocks, birds, animals and people: they react. On touch screens, use the virtual joystick, the jump button and the on-screen action button.
 
 ## Phase 1 status (done)
 
@@ -33,6 +33,17 @@ Controls: **WASD / arrows** to move, **Shift** to run, **drag** to look, **E / S
 | Saving | Guest progress saved in `localStorage` (account sync comes in Phase 2) |
 
 Scripture quotations are from the King James Version (public domain). Narration is paraphrased for young readers.
+
+## The living world
+
+- **Lighting:** real-time sun shadows that follow the player (switched off on the Low quality setting and on phones in Auto). The sky has a sun disc and glow, and clouds drift across it. In Creation there is no sun until the fourth day.
+- **Water:** animated, faceted waves.
+- **Wind:** trees, palms, bushes, flowers and thousands of grass blades sway in the wind. The grass parts as you walk through it (`src/three/wind.ts`).
+- **Things you can touch:** bump into or click a tree and it shakes, drops leaves and sometimes fruit or a bird. Flowers burst into petals and bushes rustle as you walk through them. Rocks clack, and campfires flicker, cast light and throw embers.
+- **Animals** (`src/three/Life.tsx`): sheep, goats, rabbits, deer, camels and donkeys wander. They come closer if you walk up slowly and scatter if you run at them. Tap one and it hops with a heart. Bird flocks peck at the ground and take off when you come near. There are butterflies by day, fireflies by night and drifting motes in the air.
+- **People:** NPCs wave when you arrive. Tap one for a greeting.
+- **You:** jump (Space or the ⤒ button) and use emotes (wave 👋, pray 🙏, cheer 🎉 with keys 1-3 or the side buttons). Running kicks up dust and widens the camera view, wading makes splashes, and the camera pulls in when a tree is in the way.
+- **Effects:** a shared particle and emoji pool, `fx.burst()` and `fx.emoji()` in `src/three/fx.tsx`.
 
 ## Adding a story
 

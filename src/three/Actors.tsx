@@ -1,5 +1,5 @@
-import { useEffect, useRef } from 'react';
-import { useFrame } from '@react-three/fiber';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useFrame, type ThreeEvent } from '@react-three/fiber';
 import * as THREE from 'three';
 import type { NpcDef, SecretDef, Vec2 } from '../game/types';
 import { Character } from './Character';
@@ -11,7 +11,8 @@ import {currentStep, flagTest, openUiStep, useScene, type Item} from '../game/sc
 import { player } from './player';
 import { useGame } from '../game/store';
 import { input } from '../game/input';
-import { sfx } from '../game/audio';
+import { fun, sfx } from '../game/audio';
+import { fx } from './fx';
 
 const gy = (kit: EnvKit, x: number, z: number) => heightAt(kit, x, z) * world.lift;
 
@@ -28,28 +29,61 @@ export function Npcs({ npcs, kit }: { npcs: NpcDef[]; kit: EnvKit }) {
   return <>{shown.map((n, i) => <Npc key={n.id} npc={n} kit={kit} highlight={talkTarget === n.id} phase={i} />)}</>;
 }
 
+const GREETINGS = ['Shalom!', 'Peace be with you!', 'Welcome, friend!', 'The LORD bless thee!', 'Good day to you!', 'Grace and peace!'];
+
 function Npc({ npc, kit, highlight, phase }: { npc: NpcDef; kit: EnvKit; highlight: boolean; phase: number }) {
   const g = useRef<THREE.Group>(null);
   const body = useRef<THREE.Group>(null);
   const lying = npc.pose === 'lying';
+  const greeted = useRef(false);
+  const em = useRef<{ name: '' | 'wave' | 'cheer'; t: number }>({ name: '', t: 0 });
+  const [say, setSay] = useState('');
+  const sayTimer = useRef<number | undefined>(undefined);
+  const pose = useMemo(() => () => ({ emote: em.current.name, emoteT: em.current.t }), []);
+  useEffect(() => () => window.clearTimeout(sayTimer.current), []);
+  const speak = (text: string) => {
+    setSay(text);
+    window.clearTimeout(sayTimer.current);
+    sayTimer.current = window.setTimeout(() => setSay(''), 2600);
+  };
   useFrame((_, dt) => {
     if (!g.current) return;
     g.current.position.set(npc.pos[0], gy(kit, npc.pos[0], npc.pos[1]), npc.pos[1]);
+    if (em.current.name) { em.current.t += dt; if (em.current.t > 1.8) em.current.name = ''; }
     if (lying || !body.current) return;
     const dx = player.pos.x - npc.pos[0], dz = player.pos.z - npc.pos[1];
-    const want = Math.hypot(dx, dz) < 7 ? Math.atan2(dx, dz) : npc.rot ?? 0;
+    const pd = Math.hypot(dx, dz);
+    // wave hello the first time the player comes close
+    if (pd < 5.5 && !greeted.current && !useScene.getState().overlay) {
+      greeted.current = true;
+      em.current = { name: 'wave', t: 0 };
+      fx.emoji('👋', npc.pos[0], gy(kit, npc.pos[0], npc.pos[1]) + 2.9 * (npc.look.scale ?? 1), npc.pos[1]);
+    }
+    if (pd > 14) greeted.current = false;
+    const want = pd < 7 ? Math.atan2(dx, dz) : npc.rot ?? 0;
     let d = want - body.current.rotation.y;
     while (d > Math.PI) d -= Math.PI * 2;
     while (d < -Math.PI) d += Math.PI * 2;
     body.current.rotation.y += d * Math.min(1, dt * 4);
   });
+  const tap = (e: ThreeEvent<MouseEvent>) => {
+    if (e.delta > 8) return;
+    e.stopPropagation();
+    const s = useScene.getState();
+    if (s.overlay) return;
+    if (highlight && s.near) { sfx('click'); s.near.action(); return; }
+    if (lying) return;
+    em.current = { name: Math.random() < 0.3 ? 'cheer' : 'wave', t: 0 };
+    speak(highlight ? 'Come closer, I have something to tell you.' : GREETINGS[Math.floor(Math.random() * GREETINGS.length)]);
+    fun('pop', 0.8);
+  };
   const s = npc.look.scale ?? 1;
   return (
-    <group ref={g}>
+    <group ref={g} onClick={tap}>
       <group ref={body} rotation={lying ? [-Math.PI / 2, npc.rot ?? 0, 0] : [0, npc.rot ?? 0, 0]} position-y={lying ? 0.4 * s : 0}>
-        <Character look={npc.look} phase={phase} />
+        <Character look={npc.look} phase={phase} pose={pose} />
       </group>
-      {!lying && <Label text={npc.name} y={2.55 * s + 0.2} size={0.9} />}
+      {!lying && <Label text={say ? `“${say}”` : npc.name} y={2.55 * s + 0.2} size={say ? 1 : 0.9} bg={say ? 'rgba(255,250,235,0.92)' : undefined} color={say ? '#3a2614' : undefined} />}
       {highlight && <Bubble y={2.55 * s + 0.9} />}
     </group>
   );

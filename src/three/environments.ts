@@ -22,6 +22,7 @@ export const ENV: Record<string, EnvKit> = {
     ground: '#6fae5a', ground2: '#8cc46b', hills: 2.2, flat: 22, sky: ['#5ea3e0', '#ffe3b0'], fog: '#cfe4f0', fogFar: 140, sun: 1.6, ambient: 0.65,
     water: { level: 0.3, color: '#3d8fc4' }, base: 1.6,
     scatter: [
+      { type: 'grass', count: 2600, minR: 2, maxR: 46, showWhen: 'day3' },
       { type: 'tree', count: 50, minR: 12, maxR: 60, showWhen: 'day3' },
       { type: 'bush', count: 50, minR: 6, maxR: 55, showWhen: 'day3' },
       { type: 'flower', count: 120, minR: 3, maxR: 45, showWhen: 'day3' },
@@ -33,6 +34,7 @@ export const ENV: Record<string, EnvKit> = {
     ground: '#5fae4f', ground2: '#86c95e', hills: 1.6, flat: 20, sky: ['#69b4ea', '#fff0c6'], fog: '#d8f0d0', fogFar: 120, sun: 1.6, ambient: 0.7,
     water: { level: -0.7, color: '#4fa8d8' },
     scatter: [
+      { type: 'grass', count: 2800, minR: 2, maxR: 48 },
       { type: 'fruitTree', count: 26, minR: 14, maxR: 55 },
       { type: 'tree', count: 40, minR: 16, maxR: 65 },
       { type: 'bush', count: 60, minR: 6, maxR: 55 },
@@ -43,6 +45,7 @@ export const ENV: Record<string, EnvKit> = {
   plains: {
     ground: '#8fb35a', ground2: '#a9c26a', hills: 2.4, flat: 20, sky: ['#7ab6e6', '#fde6bf'], fog: '#e4e9d6', fogFar: 130, sun: 1.5, ambient: 0.62,
     scatter: [
+      { type: 'grass', count: 2600, minR: 2, maxR: 48 },
       { type: 'tree', count: 70, minR: 18, maxR: 70 },
       { type: 'bush', count: 40, minR: 8, maxR: 60 },
       { type: 'rock', count: 30, minR: 8, maxR: 65 },
@@ -54,6 +57,7 @@ export const ENV: Record<string, EnvKit> = {
     ground: '#7d9a5c', ground2: '#a39a74', hills: 4.5, flat: 16, sky: ['#6aa6de', '#fbe0c4'], fog: '#dfe6ea', fogFar: 140, sun: 1.5, ambient: 0.62,
     water: { level: -2.2, color: '#4a8fc0' },
     scatter: [
+      { type: 'grass', count: 1400, minR: 2, maxR: 44 },
       { type: 'rock', count: 60, minR: 8, maxR: 70 },
       { type: 'bush', count: 30, minR: 8, maxR: 60 },
       { type: 'tree', count: 18, minR: 20, maxR: 70 },
@@ -72,6 +76,7 @@ export const ENV: Record<string, EnvKit> = {
   wildernessCamp: {
     ground: '#cfb27c', ground2: '#b99b66', hills: 1.8, flat: 22, sky: ['#7fb4e0', '#ffe2b2'], fog: '#eedcbc', fogFar: 130, sun: 1.6, ambient: 0.66,
     scatter: [
+      { type: 'grass', count: 350, minR: 6, maxR: 44 },
       { type: 'oak', count: 10, minR: 12, maxR: 45 },
       { type: 'rock', count: 40, minR: 8, maxR: 70 },
       { type: 'bush', count: 30, minR: 8, maxR: 60 },
@@ -82,6 +87,7 @@ export const ENV: Record<string, EnvKit> = {
   village: {
     ground: '#c9b07a', ground2: '#a9b46a', hills: 1.4, flat: 22, sky: ['#76b0e2', '#ffe8c2'], fog: '#efe2c4', fogFar: 130, sun: 1.6, ambient: 0.66,
     scatter: [
+      { type: 'grass', count: 700, minR: 8, maxR: 46 },
       { type: 'palm', count: 18, minR: 12, maxR: 60 },
       { type: 'oak', count: 12, minR: 16, maxR: 60 },
       { type: 'rock', count: 25, minR: 10, maxR: 70 },
@@ -92,6 +98,7 @@ export const ENV: Record<string, EnvKit> = {
   battlefield: {
     ground: '#a7a66a', ground2: '#c2b179', hills: 3.0, flat: 16, sky: ['#86b3d8', '#f6dfc0'], fog: '#e6dcc6', fogFar: 130, sun: 1.5, ambient: 0.6,
     scatter: [
+      { type: 'grass', count: 1200, minR: 4, maxR: 46 },
       { type: 'rock', count: 50, minR: 10, maxR: 70 },
       { type: 'bush', count: 40, minR: 10, maxR: 65 },
       { type: 'oak', count: 14, minR: 22, maxR: 70 },
@@ -102,6 +109,7 @@ export const ENV: Record<string, EnvKit> = {
     ground: '#d8c08c', ground2: '#a9b46a', hills: 3.5, flat: 10, sky: ['#6fa7d8', '#f7e3c8'], fog: '#dce6ea', fogFar: 160, sun: 1.5, ambient: 0.65,
     water: { level: 0.2, color: '#3f88b8' },
     scatter: [
+      { type: 'grass', count: 300, minR: 2, maxR: 11 },
       { type: 'rock', count: 20, minR: 5, maxR: 20 },
       { type: 'bush', count: 20, minR: 4, maxR: 16 },
     ],
