@@ -90,9 +90,12 @@ function Npc({ npc, kit, highlight, phase }: { npc: NpcDef; kit: EnvKit; highlig
   const s = npc.look.scale ?? 1;
   return (
     <group ref={g} onClick={tap}>
-      <group ref={body} rotation={lying ? [-Math.PI / 2, npc.rot ?? 0, 0] : [0, npc.rot ?? 0, 0]} position-y={lying ? 0.4 * s : 0}>
-        <Character look={npc.look} phase={phase} pose={pose} />
+      <group rotation-y={lying ? npc.turn ?? 0 : 0}>
+        <group ref={body} rotation={lying ? [-Math.PI / 2, npc.rot ?? 0, 0] : [0, npc.rot ?? 0, 0]} position-y={lying ? 0.4 * s : 0}>
+          <Character look={npc.look} phase={phase} pose={pose} />
+        </group>
       </group>
+      {lying && npc.name && <Label text={fig && !talked ? `💛 ${npc.name}` : npc.name} y={1.5} size={0.85} />}
       {!lying && <Label text={say ? `“${say}”` : fig && !talked ? `💛 ${npc.name}` : npc.name} y={2.55 * s + 0.2} size={say ? 1 : 0.9} bg={say ? 'rgba(255,250,235,0.92)' : undefined} color={say ? '#3a2614' : undefined} />}
       {highlight && <Bubble y={2.55 * s + 0.9} />}
     </group>

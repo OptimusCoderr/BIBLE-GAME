@@ -78,7 +78,7 @@ export interface PropDef {
   showWhen?: string;      // flag expression: "a" | "!a" | "a&b"
 }
 
-export interface NpcDef { id: string; name: string; pos: Vec2; rot?: number; look: Look; showWhen?: string; pose?: 'stand' | 'lying' }
+export interface NpcDef { id: string; name: string; pos: Vec2; rot?: number; turn?: number; look: Look; showWhen?: string; pose?: 'stand' | 'lying' }
 
 export interface SecretDef { pos: Vec2; discovers: number; hint: string; showWhen?: string }
 

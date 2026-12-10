@@ -40,7 +40,8 @@
    "pos": [
     0,
     -6
-   ]
+   ],
+   "rot": 1.5708
   },
   {
    "type": "lamp",
@@ -60,7 +61,7 @@
    "type": "glowRing",
    "pos": [
     0,
-    -2
+    -2.6
    ],
    "showWhen": "gathered&!crossed"
   },
@@ -153,10 +154,11 @@
    "id": "jacob",
    "name": "Israel",
    "pos": [
-    0,
+    1.0,
     -6
    ],
    "pose": "lying",
+   "turn": 1.5708,
    "look": {
     "robe": "#4a7a9a",
     "sash": "#e8c46b",
@@ -172,8 +174,8 @@
    "id": "joseph",
    "name": "Joseph",
    "pos": [
-    -3,
-    -1
+    -3.2,
+    -3
    ],
    "look": {
     "robe": "#f6f2e6",
@@ -187,8 +189,8 @@
    "id": "ephraim",
    "name": "Ephraim",
    "pos": [
-    2,
-    0
+    1.3,
+    -4.1
    ],
    "look": {
     "robe": "#4a8a6a",
@@ -202,8 +204,8 @@
    "id": "manasseh",
    "name": "Manasseh",
    "pos": [
-    -1,
-    0.5
+    -1.3,
+    -4.1
    ],
    "look": {
     "robe": "#c84a3a",
@@ -301,7 +303,7 @@
      "label": "Watch",
      "pos": [
       0,
-      -2
+      -2.6
      ],
      "radius": 3,
      "setFlags": [
@@ -425,7 +427,7 @@
      "label": "Stay",
      "pos": [
       0,
-      -3
+      -2.6
      ],
      "radius": 3,
      "setFlags": [
