@@ -1,0 +1,483 @@
+{
+ "id": 21,
+ "environment": "mountain",
+ "timeOfDay": "dusk",
+ "spawn": [
+  0,
+  16
+ ],
+ "worldRadius": 48,
+ "characters": [
+  "Abraham",
+  "The LORD",
+  "Two angels"
+ ],
+ "summary": "Walk with Abraham and his visitors toward the cliffs above Sodom, and listen as Abraham asks the LORD again and again to spare the city.",
+ "narration": [
+  "The three visitors had eaten at Abraham’s tent and promised a son to Sarah. Now they rose to leave, and looked toward Sodom.",
+  "Abraham walked with them to send them on their way.",
+  "Then the LORD told Abraham what He was about to do, and Abraham, Lot’s uncle, could not stay silent."
+ ],
+ "keyVerse": {
+  "text": "Shall not the Judge of all the earth do right?",
+  "ref": "Genesis 18:25"
+ },
+ "lesson": "God invites His friends to pray boldly for others. Abraham trusted that God is both just and merciful, and he kept asking.",
+ "props": [
+  {
+   "type": "glowRing",
+   "pos": [
+    10,
+    -20
+   ],
+   "showWhen": "walk&!edge"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -12,
+    18
+   ]
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -18,
+    14
+   ],
+   "scale": 1.4
+  },
+  {
+   "type": "house",
+   "pos": [
+    36,
+    -52
+   ],
+   "scale": 0.8
+  },
+  {
+   "type": "house",
+   "pos": [
+    44,
+    -48
+   ],
+   "scale": 0.8
+  },
+  {
+   "type": "house",
+   "pos": [
+    40,
+    -58
+   ],
+   "scale": 0.8
+  },
+  {
+   "type": "tower",
+   "kind": "2",
+   "pos": [
+    48,
+    -56
+   ],
+   "scale": 0.5
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    14,
+    -24
+   ]
+  },
+  {
+   "type": "rock",
+   "pos": [
+    6,
+    -24
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "abraham",
+   "name": "Abraham",
+   "pos": [
+    -2,
+    12
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#ece6dc",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   }
+  },
+  {
+   "id": "lord",
+   "name": "The LORD",
+   "pos": [
+    2,
+    10
+   ],
+   "look": {
+    "robe": "#fbf6ea",
+    "sash": "#e8d39a",
+    "hair": "#c9a15e",
+    "glow": true,
+    "scale": 1.05
+   },
+   "showWhen": "!edge"
+  },
+  {
+   "id": "lordEdge",
+   "name": "The LORD",
+   "pos": [
+    12,
+    -18
+   ],
+   "rot": 2.4,
+   "look": {
+    "robe": "#fbf6ea",
+    "sash": "#e8d39a",
+    "hair": "#c9a15e",
+    "glow": true,
+    "scale": 1.05
+   },
+   "showWhen": "edge&!gone"
+  },
+  {
+   "id": "angel1",
+   "name": "Angel",
+   "pos": [
+    4,
+    13
+   ],
+   "look": {
+    "robe": "#fbf6ea",
+    "sash": "#e8d39a",
+    "hair": "#c9a15e",
+    "glow": true
+   },
+   "showWhen": "!walk"
+  },
+  {
+   "id": "angel2",
+   "name": "Angel",
+   "pos": [
+    6,
+    11
+   ],
+   "look": {
+    "robe": "#fbf6ea",
+    "sash": "#e8d39a",
+    "hair": "#c9a15e",
+    "glow": true
+   },
+   "showWhen": "!walk"
+  },
+  {
+   "id": "abrahamEdge",
+   "name": "Abraham",
+   "pos": [
+    8,
+    -17
+   ],
+   "rot": 2,
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#ece6dc",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   },
+   "showWhen": "edge"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Toward Sodom",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abraham",
+     "text": "Talk to Abraham",
+     "lines": [
+      {
+       "who": "Abraham",
+       "text": "My guests are leaving. I will walk with them a little way, toward the cliffs that look down on the plain."
+      },
+      {
+       "who": "Scripture",
+       "text": "And the LORD said, Shall I hide from Abraham that thing which I do? (Genesis 18:17)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "lord",
+     "text": "Listen to the LORD",
+     "setFlags": [
+      "walk"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Because the cry of Sodom and Gomorrah is great, and because their sin is very grievous; I will go down now, and see. (Genesis 18:20-21)"
+      },
+      {
+       "who": "Narrator",
+       "text": "The two angels walk on toward Sodom. Abraham stays, standing before the LORD."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Walk to the cliff edge",
+     "pos": [
+      10,
+      -20
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "edge"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Far below, in the evening haze, lie the cities of the plain. Somewhere down there is Lot."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Abraham Asks",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abrahamEdge",
+     "text": "Listen to Abraham pray",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Abraham drew near, and said, Wilt thou also destroy the righteous with the wicked? Peradventure there be fifty righteous within the city. (Genesis 18:23-24)"
+      },
+      {
+       "who": "Scripture",
+       "text": "That be far from thee to do after this manner, to slay the righteous with the wicked… Shall not the Judge of all the earth do right? (Genesis 18:25)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And the LORD said, If I find in Sodom fifty righteous within the city, then I will spare all the place for their sakes. (Genesis 18:26)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "lordEdge",
+     "text": "Hear Abraham keep asking",
+     "lines": [
+      {
+       "who": "Abraham",
+       "text": "Behold now, I have taken upon me to speak unto the Lord, which am but dust and ashes… What if there are forty-five?"
+      },
+      {
+       "who": "Scripture",
+       "text": "If I find there forty and five, I will not destroy it. (Genesis 18:28)"
+      },
+      {
+       "who": "Abraham",
+       "text": "Forty? …Thirty? …Twenty?"
+      },
+      {
+       "who": "Scripture",
+       "text": "I will not destroy it for twenty’s sake. (Genesis 18:31)"
+      },
+      {
+       "who": "Abraham",
+       "text": "Oh let not the Lord be angry, and I will speak yet but this once: Peradventure ten shall be found there."
+      },
+      {
+       "who": "Scripture",
+       "text": "And he said, I will not destroy it for ten’s sake. (Genesis 18:32)"
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "text": "Remember Abraham’s prayer",
+     "prompt": "Match each number Abraham asked about with the LORD’s answer.",
+     "pairs": [
+      [
+       "Fifty righteous",
+       "“I will spare all the place”"
+      ],
+      [
+       "Forty-five",
+       "“I will not destroy it”"
+      ],
+      [
+       "Forty",
+       "“I will not do it for forty’s sake”"
+      ],
+      [
+       "Thirty",
+       "“I will not do it, if I find thirty”"
+      ],
+      [
+       "Twenty",
+       "“…for twenty’s sake”"
+      ],
+      [
+       "Ten",
+       "“…for ten’s sake”"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Why keep asking?",
+     "prompt": "Why did Abraham keep asking God, again and again?",
+     "options": [
+      {
+       "text": "He cared about the people and trusted God is just and merciful",
+       "correct": true,
+       "reply": "“Shall not the Judge of all the earth do right?” Abraham knew God’s heart, and God welcomed his bold, humble prayer."
+      },
+      {
+       "text": "He wanted to win an argument with God",
+       "reply": "Abraham called himself “dust and ashes.” He was humble, not proud."
+      },
+      {
+       "text": "He didn’t care about Sodom",
+       "reply": "He cared enough to keep asking six times!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Dust and Ashes",
+   "steps": [
+    {
+     "type": "activate",
+     "text": "Watch the LORD go His way",
+     "label": "Watch",
+     "pos": [
+      12,
+      -18
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "gone"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD went his way, as soon as he had left communing with Abraham: and Abraham returned unto his place. (Genesis 18:33)"
+      },
+      {
+       "who": "Narrator",
+       "text": "There were not even ten righteous in Sodom. But God would send His angels to bring Lot out first. He remembered Abraham’s prayer (Genesis 19:29)."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "abrahamEdge",
+     "text": "Walk home with Abraham",
+     "lines": [
+      {
+       "who": "Abraham",
+       "text": "I am only dust and ashes, and still He let me speak with Him like a friend."
+      },
+      {
+       "who": "Abraham",
+       "text": "Pray for people, my friend. Even the ones far below, in the dark. God listens."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Shall not the Judge of all the earth do right?",
+      "ref": "Genesis 18:25"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which city did Abraham pray for?",
+   "options": [
+    "Babel",
+    "Sodom",
+    "Salem",
+    "Ur"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 18:20-24."
+  },
+  {
+   "q": "How many righteous people did Abraham first ask about?",
+   "options": [
+    "Ten",
+    "Twenty",
+    "Fifty",
+    "A hundred"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "Genesis 18:24."
+  },
+  {
+   "q": "What was the last number Abraham asked about?",
+   "options": [
+    "Ten",
+    "Five",
+    "One",
+    "Twenty"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 18:32."
+  },
+  {
+   "q": "What did Abraham call himself when speaking to the Lord?",
+   "options": [
+    "A great king",
+    "Dust and ashes",
+    "A mighty man",
+    "A prophet"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 18:27."
+  },
+  {
+   "q": "Complete Abraham’s question: “Shall not the Judge of all the earth…”",
+   "options": [
+    "“…be angry?”",
+    "“…do right?”",
+    "“…go away?”",
+    "“…be silent?”"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 18:25."
+  }
+ ],
+ "reward": {
+  "xp": 110,
+  "card": "The Friend Who Prayed"
+ }
+}

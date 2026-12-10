@@ -1,0 +1,699 @@
+{
+ "id": 15,
+ "environment": "mountain",
+ "spawn": [
+  0,
+  14
+ ],
+ "worldRadius": 52,
+ "characters": [
+  "Abram",
+  "Lot",
+  "Abram’s herdsman",
+  "Lot’s herdsman"
+ ],
+ "summary": "Abram and his nephew Lot have so many animals that their herdsmen are fighting. Watch Abram choose peace, let Lot choose first, and hear what God promises next.",
+ "narration": [
+  "Abram came back from Egypt very rich in cattle, silver and gold. His nephew Lot also had flocks, herds and tents.",
+  "But the land could not hold them both. There were not enough wells or enough grass, and their herdsmen began to quarrel.",
+  "Abram is about to make a choice that shows what kind of man he is."
+ ],
+ "keyVerse": {
+  "text": "Let there be no strife, I pray thee, between me and thee… for we be brethren.",
+  "ref": "Genesis 13:8"
+ },
+ "lesson": "Abram chose peace over getting the best for himself. When we trust God to provide, we can be generous and let others go first.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    -8,
+    6
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -14,
+    0
+   ],
+   "rot": 0.5
+  },
+  {
+   "type": "stoneAltar",
+   "pos": [
+    -4,
+    -4
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    12,
+    8
+   ],
+   "showWhen": "!lotGone"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    18,
+    4
+   ],
+   "rot": -0.5,
+   "showWhen": "!lotGone"
+  },
+  {
+   "type": "well",
+   "pos": [
+    2,
+    8
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -16,
+    12
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -20,
+    8
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    -22,
+    2
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    -12,
+    14
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    14,
+    14
+   ],
+   "showWhen": "!lotGone"
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    20,
+    10
+   ],
+   "showWhen": "!lotGone"
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    22,
+    16
+   ],
+   "showWhen": "!lotGone"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    14,
+    -14
+   ],
+   "showWhen": "peace&!looked"
+  },
+  {
+   "type": "river",
+   "pos": [
+    46,
+    -40
+   ],
+   "rot": 0.6
+  },
+  {
+   "type": "house",
+   "pos": [
+    40,
+    -50
+   ],
+   "scale": 0.8
+  },
+  {
+   "type": "house",
+   "pos": [
+    46,
+    -46
+   ],
+   "scale": 0.8
+  },
+  {
+   "type": "tower",
+   "kind": "2",
+   "pos": [
+    52,
+    -54
+   ],
+   "scale": 0.5
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -24
+   ],
+   "showWhen": "promise&!north"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    26
+   ],
+   "showWhen": "promise&!south"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    26,
+    0
+   ],
+   "showWhen": "promise&!east"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -26,
+    0
+   ],
+   "showWhen": "promise&!west"
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -30,
+    -20
+   ],
+   "scale": 1.6
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -34,
+    -16
+   ],
+   "scale": 1.3
+  },
+  {
+   "type": "stoneAltar",
+   "kind": "lit",
+   "pos": [
+    -30,
+    -14
+   ],
+   "showWhen": "mamre"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "abram",
+   "name": "Abram",
+   "pos": [
+    -4,
+    0
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#cfc6b8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   }
+  },
+  {
+   "id": "lot",
+   "name": "Lot",
+   "pos": [
+    10,
+    4
+   ],
+   "rot": -1,
+   "look": {
+    "robe": "#8a9a5a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "!lotGone"
+  },
+  {
+   "id": "aherd",
+   "name": "Abram’s herdsman",
+   "pos": [
+    -2,
+    10
+   ],
+   "rot": 1.2,
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  },
+  {
+   "id": "lherd",
+   "name": "Lot’s herdsman",
+   "pos": [
+    5,
+    10
+   ],
+   "rot": -1.2,
+   "look": {
+    "robe": "#8a9a5a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "!lotGone"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Trouble at the Well",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abram",
+     "text": "Talk to Abram at the altar",
+     "lines": [
+      {
+       "who": "Abram",
+       "text": "We are back where we started, at the altar I built near Bethel. It is good to call on the name of the LORD here again."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Abram was very rich in cattle, in silver, and in gold. (Genesis 13:2)"
+      },
+      {
+       "who": "Abram",
+       "text": "But listen… is that shouting by the well?"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "aherd",
+     "text": "Talk to Abram’s herdsman",
+     "lines": [
+      {
+       "who": "Abram’s herdsman",
+       "text": "Lot’s men drove our sheep away from the water again! There isn’t enough for everyone!"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "lherd",
+     "text": "Talk to Lot’s herdsman",
+     "lines": [
+      {
+       "who": "Lot’s herdsman",
+       "text": "Your men took the best grass first! Our goats are getting thin!"
+      },
+      {
+       "who": "Scripture",
+       "text": "And there was a strife between the herdmen of Abram’s cattle and the herdmen of Lot’s cattle. (Genesis 13:7)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "What will Abram do?",
+     "prompt": "Abram is the elder. He could take the best land. What does he choose?",
+     "options": [
+      {
+       "text": "Make peace and let Lot choose first",
+       "correct": true,
+       "reply": "“Is not the whole land before thee? separate thyself, I pray thee, from me: if thou wilt take the left hand, then I will go to the right” (Genesis 13:9)."
+      },
+      {
+       "text": "Take the best land. He’s the oldest",
+       "reply": "Abram had the right to choose first, but he gave it away for the sake of peace."
+      },
+      {
+       "text": "Let the herdsmen fight it out",
+       "reply": "Abram didn’t want strife in his family. “For we be brethren.”"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "abram",
+     "text": "Tell Abram",
+     "setFlags": [
+      "peace"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Abram said unto Lot, Let there be no strife, I pray thee, between me and thee, and between my herdmen and thy herdmen; for we be brethren. (Genesis 13:8)"
+      },
+      {
+       "who": "Abram",
+       "text": "Lot, the whole land is before you. You choose. If you go left, I’ll go right."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Lot Chooses",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "lot",
+     "text": "Talk to Lot",
+     "lines": [
+      {
+       "who": "Lot",
+       "text": "Uncle, you’d really let me choose? Come with me to the ridge. I want to look."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Look out from the ridge",
+     "pos": [
+      14,
+      -14
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "looked"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Lot lifted up his eyes, and beheld all the plain of Jordan, that it was well watered every where… even as the garden of the LORD. (Genesis 13:10)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Far off, past the green river plain, you can just see the walls of a city called Sodom."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "What Lot sees",
+     "prompt": "Lot sees the rich green plain and the city of Sodom. What is the danger in his choice?",
+     "options": [
+      {
+       "text": "He looked at what was rich and easy, and pitched his tent near wicked Sodom",
+       "correct": true,
+       "reply": "“The men of Sodom were wicked and sinners before the LORD exceedingly” (Genesis 13:13). Choosing by our eyes alone can lead us toward trouble."
+      },
+      {
+       "text": "There’s no danger; green grass is always best",
+       "reply": "The grass was good, but Lot moved “toward Sodom” (Genesis 13:12), and that would cost him dearly."
+      },
+      {
+       "text": "The river might flood",
+       "reply": "The real danger wasn’t water. It was the wickedness of the city he moved toward."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "lot",
+     "text": "Hear Lot’s choice",
+     "setFlags": [
+      "lotGone"
+     ],
+     "lines": [
+      {
+       "who": "Lot",
+       "text": "I’ll take the plain of Jordan, eastward. Thank you, Uncle. Goodbye!"
+      },
+      {
+       "who": "Scripture",
+       "text": "Then Lot chose him all the plain of Jordan; and Lot journeyed east: and they separated themselves the one from the other. (Genesis 13:11)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Lot’s tents, flocks and herdsmen move off down the valley."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Lift Up Thine Eyes",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abram",
+     "text": "Talk to Abram",
+     "setFlags": [
+      "promise"
+     ],
+     "lines": [
+      {
+       "who": "Abram",
+       "text": "Lot took the best. And yet… I feel no loss. Listen. The LORD is speaking."
+      },
+      {
+       "who": "Scripture",
+       "text": "Lift up now thine eyes, and look from the place where thou art northward, and southward, and eastward, and westward: For all the land which thou seest, to thee will I give it, and to thy seed for ever. (Genesis 13:14-15)"
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Look northward",
+     "label": "Look",
+     "pos": [
+      0,
+      -24
+     ],
+     "radius": 4,
+     "setFlags": [
+      "north"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Hills rolling away to the north, as far as you can see."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Look southward",
+     "label": "Look",
+     "pos": [
+      0,
+      26
+     ],
+     "radius": 4,
+     "setFlags": [
+      "south"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "The dry hills of the Negev, shimmering in the heat."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Look eastward",
+     "label": "Look",
+     "pos": [
+      26,
+      0
+     ],
+     "radius": 4,
+     "setFlags": [
+      "east"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "The green Jordan valley, where Lot has gone."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Look westward",
+     "label": "Look",
+     "pos": [
+      -26,
+      0
+     ],
+     "radius": 4,
+     "setFlags": [
+      "west"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Toward the great sea, beyond sight."
+      },
+      {
+       "who": "Scripture",
+       "text": "And I will make thy seed as the dust of the earth: so that if a man can number the dust of the earth, then shall thy seed also be numbered. (Genesis 13:16)"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather stones for a new altar at Mamre",
+     "item": "stone",
+     "count": 5,
+     "scatter": {
+      "center": [
+       -26,
+       -24
+      ],
+      "radius": 7,
+      "seed": 151
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Build the altar under the oaks of Mamre",
+     "pos": [
+      -30,
+      -14
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "mamre"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Then Abram removed his tent, and came and dwelt in the plain of Mamre, which is in Hebron, and built there an altar unto the LORD. (Genesis 13:18)"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Let there be no strife, I pray thee, between me and thee… for we be brethren.",
+      "ref": "Genesis 13:8"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did Abram and Lot need to separate?",
+   "options": [
+    "They had too many animals for the land",
+    "They were angry about money",
+    "God told Lot to go to Egypt",
+    "Their tents burned"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "“The land was not able to bear them” (Genesis 13:6)."
+  },
+  {
+   "q": "Who chose first which land to take?",
+   "options": [
+    "Abram",
+    "Lot",
+    "The herdsmen",
+    "Sarai"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Abram generously let Lot choose (Genesis 13:9)."
+  },
+  {
+   "q": "Which land did Lot choose?",
+   "options": [
+    "The mountains",
+    "The plain of Jordan",
+    "Egypt",
+    "The desert"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 13:11."
+  },
+  {
+   "q": "Abram said there should be no strife between them because…",
+   "options": [
+    "“We be brethren”",
+    "“I am older”",
+    "“God is watching”",
+    "“We are rich”"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 13:8."
+  },
+  {
+   "q": "God said Abram’s seed would be as many as…",
+   "options": [
+    "The fish of the sea",
+    "The dust of the earth",
+    "The trees of the forest",
+    "The birds of the air"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 13:16."
+  },
+  {
+   "q": "Where did Abram move and build an altar after Lot left?",
+   "options": [
+    "Bethel",
+    "The plain of Mamre in Hebron",
+    "Sodom",
+    "Ur"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 13:18."
+  }
+ ],
+ "reward": {
+  "xp": 110,
+  "card": "Peace Before Plenty"
+ }
+}

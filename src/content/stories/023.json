@@ -1,0 +1,515 @@
+{
+ "id": 23,
+ "environment": "village",
+ "spawn": [
+  0,
+  18
+ ],
+ "worldRadius": 46,
+ "characters": [
+  "Abraham",
+  "Sarah",
+  "Baby Isaac",
+  "The neighbors"
+ ],
+ "summary": "The promise has come true: Sarah, at ninety, holds her son Isaac. Spread the joy, gather a feast, and laugh along with everyone who hears.",
+ "narration": [
+  "Twenty-five years earlier God had promised Abraham a son. Abraham was now a hundred years old, and Sarah ninety.",
+  "Once Sarah had laughed in the tent when she heard it, because it seemed impossible.",
+  "But nothing is too hard for the LORD. Listen: a baby is crying in Abraham’s tent."
+ ],
+ "keyVerse": {
+  "text": "And the LORD visited Sarah as he had said, and the LORD did unto Sarah as he had spoken.",
+  "ref": "Genesis 21:1"
+ },
+ "lesson": "God keeps His promises, right on time, His time. Waiting can be long, but when God fulfills His word, it turns our doubts into laughter and joy.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    -6,
+    0
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -14,
+    -6
+   ],
+   "rot": 0.5
+  },
+  {
+   "type": "bed",
+   "pos": [
+    -4,
+    2
+   ],
+   "scale": 0.45
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -18,
+    6
+   ],
+   "scale": 1.5
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -22,
+    -2
+   ],
+   "scale": 1.3
+  },
+  {
+   "type": "table",
+   "pos": [
+    6,
+    -6
+   ],
+   "showWhen": "!feast"
+  },
+  {
+   "type": "table",
+   "kind": "feast",
+   "pos": [
+    6,
+    -6
+   ],
+   "showWhen": "feast"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    6,
+    -6
+   ],
+   "showWhen": "named&!feast"
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    -2,
+    6
+   ]
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    2,
+    4
+   ]
+  },
+  {
+   "type": "house",
+   "pos": [
+    18,
+    10
+   ],
+   "rot": -0.6
+  },
+  {
+   "type": "tent",
+   "pos": [
+    22,
+    -8
+   ],
+   "rot": -0.4
+  },
+  {
+   "type": "well",
+   "pos": [
+    10,
+    14
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -20,
+    18
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    -24,
+    14
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    26,
+    4
+   ]
+  },
+  {
+   "type": "banner",
+   "pos": [
+    3,
+    -10
+   ],
+   "showWhen": "feast"
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    10,
+    -4
+   ],
+   "showWhen": "feast"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "sarah",
+   "name": "Sarah",
+   "pos": [
+    -2,
+    3
+   ],
+   "look": {
+    "robe": "#b0566a",
+    "sash": "#e8c46b",
+    "hair": "#d8d0c4",
+    "head": "veil",
+    "headColor": "#f2e6d0"
+   }
+  },
+  {
+   "id": "abraham",
+   "name": "Abraham",
+   "pos": [
+    -7,
+    4
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#ece6dc",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   }
+  },
+  {
+   "id": "n1",
+   "name": "Neighbor",
+   "pos": [
+    16,
+    6
+   ],
+   "look": {
+    "robe": "#6a8ab0",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "head": "veil",
+    "headColor": "#efe3c8"
+   }
+  },
+  {
+   "id": "n2",
+   "name": "Shepherd",
+   "pos": [
+    -18,
+    14
+   ],
+   "look": {
+    "robe": "#8a6a4a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8c09a"
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Water-carrier",
+   "pos": [
+    12,
+    12
+   ],
+   "look": {
+    "robe": "#a86a8a",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "head": "veil",
+    "headColor": "#efe3c8"
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "A Promise Kept",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "sarah",
+     "text": "Visit Sarah",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD visited Sarah as he had said, and the LORD did unto Sarah as he had spoken. For Sarah conceived, and bare Abraham a son in his old age, at the set time of which God had spoken to him. (Genesis 21:1-2)"
+      },
+      {
+       "who": "Sarah",
+       "text": "Look at him! Look at his tiny hands! I’m ninety years old and I’m holding my own son!"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "abraham",
+     "text": "Talk to Abraham",
+     "setFlags": [
+      "named"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Abraham called the name of his son that was born unto him, whom Sarah bare to him, Isaac. (Genesis 21:3)"
+      },
+      {
+       "who": "Abraham",
+       "text": "Isaac. It means “he laughs.” God told me to call him that before he was even born."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Why “Isaac”?",
+     "prompt": "Why is “laughter” such a good name for this baby?",
+     "options": [
+      {
+       "text": "God turned Sarah’s doubtful laugh into a laugh of joy",
+       "correct": true,
+       "reply": "“God hath made me to laugh, so that all that hear will laugh with me” (Genesis 21:6)."
+      },
+      {
+       "text": "Because he was a noisy baby",
+       "reply": "Maybe! But the name meant much more. Think about Sarah laughing in the tent."
+      },
+      {
+       "text": "Because Abraham told a joke",
+       "reply": "The joy came from God keeping an impossible promise."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Peek at baby Isaac",
+     "label": "Peek",
+     "pos": [
+      -4,
+      2
+     ],
+     "radius": 2.5,
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Isaac yawns an enormous yawn, then sneezes. Sarah bursts out laughing all over again."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Laugh With Me",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "sarah",
+     "text": "Talk to Sarah",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Sarah said, God hath made me to laugh, so that all that hear will laugh with me. (Genesis 21:6)"
+      },
+      {
+       "who": "Sarah",
+       "text": "Go and tell the neighbors! Everyone who said “impossible” — tell them!"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "n1",
+     "text": "Tell the neighbor",
+     "lines": [
+      {
+       "who": "Neighbor",
+       "text": "Sarah? Ninety-year-old Sarah? Ha! Haha! Oh, that’s wonderful! Praise the God of Abraham!"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "n2",
+     "text": "Tell the shepherd",
+     "lines": [
+      {
+       "who": "Shepherd",
+       "text": "A son for old Abraham? Hoo! I’m laughing so hard the sheep are staring at me!"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "n3",
+     "text": "Tell the water-carrier",
+     "lines": [
+      {
+       "who": "Water-carrier",
+       "text": "Who would have said unto Abraham, that Sarah should have given children suck? Ha! Nobody! Only God!"
+      },
+      {
+       "who": "Narrator",
+       "text": "All over the camp, people are laughing with Sarah, just as she said."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "The Great Feast",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abraham",
+     "text": "Talk to Abraham",
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "The years pass quickly. Isaac grows from a tiny baby into a little boy."
+      },
+      {
+       "who": "Scripture",
+       "text": "And the child grew, and was weaned: and Abraham made a great feast the same day that Isaac was weaned. (Genesis 21:8)"
+      },
+      {
+       "who": "Abraham",
+       "text": "A feast for my son! Help us gather bread and fruit for everyone."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather bread for the feast",
+     "item": "bread",
+     "count": 5,
+     "scatter": {
+      "center": [
+       16,
+       -12
+      ],
+      "radius": 7,
+      "seed": 231
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Lay the feast table",
+     "pos": [
+      6,
+      -6
+     ],
+     "radius": 3,
+     "setFlags": [
+      "feast"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Music, dancing and laughter under the oaks. Isaac runs between the tables with honey on his chin."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "And the LORD visited Sarah as he had said, and the LORD did unto Sarah as he had spoken.",
+      "ref": "Genesis 21:1"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Abraham and Sarah name their son?",
+   "options": [
+    "Ishmael",
+    "Isaac",
+    "Jacob",
+    "Joseph"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 21:3."
+  },
+  {
+   "q": "How old was Abraham when Isaac was born?",
+   "options": [
+    "75",
+    "90",
+    "100",
+    "120"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "Genesis 21:5."
+  },
+  {
+   "q": "What does the name Isaac mean?",
+   "options": [
+    "He laughs",
+    "Gift",
+    "Strong",
+    "Son of my right hand"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Sarah said, “God hath made me to laugh” (Genesis 21:6)."
+  },
+  {
+   "q": "Did God keep His promise at the time He said?",
+   "options": [
+    "Yes, at the set time",
+    "No, it was late",
+    "No, it never happened",
+    "Only partly"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "“At the set time of which God had spoken” (Genesis 21:2)."
+  },
+  {
+   "q": "When did Abraham make a great feast?",
+   "options": [
+    "When Isaac was born",
+    "The day Isaac was weaned",
+    "When Isaac married",
+    "On Isaac’s 12th birthday"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 21:8."
+  }
+ ],
+ "reward": {
+  "xp": 110,
+  "card": "God Made Me Laugh"
+ }
+}

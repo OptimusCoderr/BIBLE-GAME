@@ -1,0 +1,492 @@
+{
+ "id": 25,
+ "environment": "village",
+ "timeOfDay": "dusk",
+ "spawn": [
+  0,
+  18
+ ],
+ "worldRadius": 46,
+ "characters": [
+  "Abraham",
+  "Isaac",
+  "Ephron the Hittite",
+  "The children of Heth"
+ ],
+ "summary": "Sarah has died at 127. Stand with Abraham as he grieves, and help him honorably buy the cave of Machpelah, the first piece of the Promised Land he ever owned.",
+ "narration": [
+  "Sarah lived a hundred and twenty-seven years. She died in Hebron, in the land of Canaan.",
+  "Abraham had walked beside her through every journey: Ur, Haran, Egypt, Mamre. Now he wept for her.",
+  "He was still a stranger in this land God had promised. He did not even own a place to bury his wife."
+ ],
+ "keyVerse": {
+  "text": "But now they desire a better country, that is, an heavenly.",
+  "ref": "Hebrews 11:16"
+ },
+ "lesson": "Grief is real, and it is right to mourn the people we love. Abraham held on to God’s promise even in sorrow, and he did what was honest and right.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    -6,
+    10
+   ]
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -16,
+    12
+   ],
+   "scale": 1.4
+  },
+  {
+   "type": "gate",
+   "pos": [
+    10,
+    0
+   ],
+   "rot": -1.5708
+  },
+  {
+   "type": "wall",
+   "pos": [
+    10,
+    -7
+   ],
+   "rot": -1.5708
+  },
+  {
+   "type": "wall",
+   "pos": [
+    10,
+    7
+   ],
+   "rot": -1.5708
+  },
+  {
+   "type": "house",
+   "pos": [
+    20,
+    -6
+   ],
+   "rot": -1.2
+  },
+  {
+   "type": "house",
+   "pos": [
+    22,
+    8
+   ],
+   "rot": -1.6
+  },
+  {
+   "type": "cave",
+   "pos": [
+    -14,
+    -22
+   ],
+   "rot": 0.6
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -12,
+    -18
+   ],
+   "showWhen": "bought&!buried"
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -20,
+    -16
+   ]
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -8,
+    -26
+   ]
+  },
+  {
+   "type": "tree",
+   "pos": [
+    -22,
+    -26
+   ]
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    -11,
+    -17
+   ],
+   "showWhen": "buried"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    7,
+    2
+   ],
+   "showWhen": "silver&!paid"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "abraham",
+   "name": "Abraham",
+   "pos": [
+    -4,
+    8
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#ece6dc",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   },
+   "showWhen": "!buried"
+  },
+  {
+   "id": "isaac",
+   "name": "Isaac",
+   "pos": [
+    0,
+    10
+   ],
+   "look": {
+    "robe": "#e8d39a",
+    "sash": "#5d7fb0",
+    "hair": "#3b2a1e",
+    "beard": true
+   }
+  },
+  {
+   "id": "ephron",
+   "name": "Ephron the Hittite",
+   "pos": [
+    14,
+    2
+   ],
+   "rot": -1.6,
+   "look": {
+    "robe": "#a8703a",
+    "sash": "#c9a14e",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "hood",
+    "headColor": "#6a5a4a"
+   }
+  },
+  {
+   "id": "elder",
+   "name": "An elder of Heth",
+   "pos": [
+    14,
+    -3
+   ],
+   "rot": -1.6,
+   "look": {
+    "robe": "#5a6a8a",
+    "sash": "#c9a14e",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "hood",
+    "headColor": "#6a5a4a"
+   }
+  },
+  {
+   "id": "abrahamCave",
+   "name": "Abraham",
+   "pos": [
+    -10,
+    -16
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#ece6dc",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   },
+   "showWhen": "buried"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Abraham Weeps",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abraham",
+     "text": "Sit with Abraham",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Sarah died… and Abraham came to mourn for Sarah, and to weep for her. (Genesis 23:2)"
+      },
+      {
+       "who": "Abraham",
+       "text": "She left everything to follow me, and to follow God. She laughed when Isaac was born. I can still hear it."
+      },
+      {
+       "who": "Abraham",
+       "text": "I am a stranger and a sojourner here. God promised this whole land to us, and I do not own a single grave."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "isaac",
+     "text": "Talk to Isaac",
+     "lines": [
+      {
+       "who": "Isaac",
+       "text": "Mother used to tell me how she laughed in the tent when the visitors came. She said God turned that laugh into me."
+      },
+      {
+       "who": "Isaac",
+       "text": "Father is going to the city gate to ask the Hittites for a burial place. Will you go with him?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "At the Gate of Heth",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "elder",
+     "text": "Speak to the elders at the gate",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "I am a stranger and a sojourner with you: give me a possession of a buryingplace with you, that I may bury my dead out of my sight. (Genesis 23:4)"
+      },
+      {
+       "who": "Scripture",
+       "text": "Hear us, my lord: thou art a mighty prince among us: in the choice of our sepulchres bury thy dead. (Genesis 23:6)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "ephron",
+     "text": "Talk to Ephron the Hittite",
+     "lines": [
+      {
+       "who": "Ephron",
+       "text": "The field and the cave of Machpelah? My lord, I give it to you! Take it, for free, in front of everyone."
+      },
+      {
+       "who": "Ephron",
+       "text": "…though, of course, the land is worth four hundred shekels of silver. What is that between you and me?"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "A gift or a purchase?",
+     "prompt": "Ephron offers the cave “for free,” but mentions its price. What should Abraham do?",
+     "options": [
+      {
+       "text": "Pay the full price honestly, in front of witnesses",
+       "correct": true,
+       "reply": "Abraham weighed out four hundred shekels of silver (Genesis 23:16). The land would be truly and honestly his, the first piece of the promise."
+      },
+      {
+       "text": "Take it for free",
+       "reply": "Then it might not truly be his, and people could say he took advantage. Abraham chose to pay."
+      },
+      {
+       "text": "Haggle the price down",
+       "reply": "Abraham didn’t bargain. He paid the full price, honestly."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Bring the bags of silver",
+     "item": "sack",
+     "count": 4,
+     "spawns": [
+      [
+       -8,
+       12
+      ],
+      [
+       -4,
+       13
+      ],
+      [
+       -9,
+       7
+      ],
+      [
+       -2,
+       6
+      ]
+     ],
+     "setFlags": [
+      "silver"
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Weigh out the silver at the gate",
+     "pos": [
+      7,
+      2
+     ],
+     "radius": 3,
+     "setFlags": [
+      "paid",
+      "bought"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Abraham weighed to Ephron the silver… four hundred shekels of silver, current money with the merchant. (Genesis 23:16)"
+      },
+      {
+       "who": "Narrator",
+       "text": "The field, the cave and all the trees in it were made sure to Abraham, in front of everyone at the gate."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "A Better Country",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Go to the cave of Machpelah",
+     "pos": [
+      -12,
+      -18
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "buried"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And after this, Abraham buried Sarah his wife in the cave of the field of Machpelah before Mamre: the same is Hebron in the land of Canaan. (Genesis 23:19)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Someone leaves flowers by the entrance."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "abrahamCave",
+     "text": "Talk to Abraham",
+     "lines": [
+      {
+       "who": "Abraham",
+       "text": "One cave. One field. That is all of the Promised Land I will ever own while I live."
+      },
+      {
+       "who": "Abraham",
+       "text": "But God’s promises are bigger than one lifetime. Sarah and I were looking for a city whose builder and maker is God."
+      },
+      {
+       "who": "Scripture",
+       "text": "These all died in faith, not having received the promises, but having seen them afar off. (Hebrews 11:13)"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "But now they desire a better country, that is, an heavenly.",
+      "ref": "Hebrews 11:16"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How old was Sarah when she died?",
+   "options": [
+    "90",
+    "100",
+    "127",
+    "175"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "Genesis 23:1."
+  },
+  {
+   "q": "What did Abraham do when Sarah died?",
+   "options": [
+    "He moved to Egypt",
+    "He mourned and wept for her",
+    "He built a tower",
+    "He forgot her"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 23:2."
+  },
+  {
+   "q": "Which cave did Abraham buy?",
+   "options": [
+    "The cave of Adullam",
+    "The cave of Machpelah",
+    "The cave of Elijah",
+    "The cave by the sea"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 23:9, 19."
+  },
+  {
+   "q": "How much silver did Abraham pay?",
+   "options": [
+    "30 shekels",
+    "100 shekels",
+    "400 shekels",
+    "Nothing"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "Genesis 23:16."
+  },
+  {
+   "q": "What did Abraham call himself among the Hittites?",
+   "options": [
+    "A king",
+    "A stranger and a sojourner",
+    "A shepherd",
+    "A prophet"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 23:4."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "A Better Country"
+ }
+}

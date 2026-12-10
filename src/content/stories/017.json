@@ -1,0 +1,448 @@
+{
+ "id": 17,
+ "environment": "village",
+ "spawn": [
+  0,
+  18
+ ],
+ "worldRadius": 46,
+ "characters": [
+  "Abram",
+  "Melchizedek, king of Salem",
+  "The king of Sodom"
+ ],
+ "summary": "Coming home from the battle, Abram is met by a mysterious priest-king who brings bread and wine and a blessing. Then the king of Sodom makes an offer.",
+ "narration": [
+  "Abram was returning from the battle, with Lot and all the goods brought back.",
+  "In a valley called the king’s dale, two kings came out to meet him.",
+  "One was the king of Sodom. The other was a king no one expected: Melchizedek, king of Salem and priest of the Most High God."
+ ],
+ "keyVerse": {
+  "text": "Blessed be Abram of the most high God, possessor of heaven and earth.",
+  "ref": "Genesis 14:19"
+ },
+ "lesson": "Abram gave God the honor and refused to let anyone else claim they made him rich. Everything good comes from the Most High God, the possessor of heaven and earth.",
+ "props": [
+  {
+   "type": "table",
+   "kind": "feast",
+   "pos": [
+    0,
+    -6
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -6
+   ],
+   "showWhen": "met&!bread"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -16,
+    -8
+   ]
+  },
+  {
+   "type": "banner",
+   "pos": [
+    -12,
+    -14
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    18,
+    -4
+   ],
+   "rot": -0.6
+  },
+  {
+   "type": "banner",
+   "pos": [
+    14,
+    -10
+   ]
+  },
+  {
+   "type": "cart",
+   "pos": [
+    -6,
+    12
+   ]
+  },
+  {
+   "type": "sack",
+   "pos": [
+    -4,
+    10
+   ]
+  },
+  {
+   "type": "sack",
+   "pos": [
+    -8,
+    10
+   ]
+  },
+  {
+   "type": "sack",
+   "pos": [
+    -5,
+    14
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    -14,
+    14
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    10,
+    14
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -20,
+    -20
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    22,
+    -18
+   ]
+  },
+  {
+   "type": "light",
+   "pos": [
+    -3,
+    -9
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "abram",
+   "name": "Abram",
+   "pos": [
+    2,
+    10
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#cfc6b8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   }
+  },
+  {
+   "id": "melchizedek",
+   "name": "Melchizedek",
+   "pos": [
+    -3,
+    -9
+   ],
+   "look": {
+    "robe": "#6a3a8a",
+    "sash": "#e8c46b",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "head": "crown",
+    "headColor": "#e8c46b",
+    "staff": true
+   }
+  },
+  {
+   "id": "sodomKing",
+   "name": "The king of Sodom",
+   "pos": [
+    14,
+    -6
+   ],
+   "rot": -1,
+   "look": {
+    "robe": "#a83a3a",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "crown",
+    "headColor": "#c9a14e"
+   }
+  },
+  {
+   "id": "lot",
+   "name": "Lot",
+   "pos": [
+    6,
+    12
+   ],
+   "look": {
+    "robe": "#8a9a5a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Bread and Wine",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abram",
+     "text": "Talk to Abram",
+     "lines": [
+      {
+       "who": "Abram",
+       "text": "We are home, and Lot is safe. But look: someone is waiting for us at a table in the valley."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "melchizedek",
+     "text": "Meet the king of Salem",
+     "setFlags": [
+      "met"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God. (Genesis 14:18)"
+      },
+      {
+       "who": "Melchizedek",
+       "text": "Come, Abram, and your companions. You are weary. Eat."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Share the bread and wine",
+     "label": "Share",
+     "pos": [
+      0,
+      -6
+     ],
+     "radius": 3,
+     "setFlags": [
+      "bread"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Simple bread and wine, after a long night of battle. It tastes like peace."
+      },
+      {
+       "who": "Scripture",
+       "text": "And he blessed him, and said, Blessed be Abram of the most high God, possessor of heaven and earth: And blessed be the most high God, which hath delivered thine enemies into thy hand. (Genesis 14:19-20)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Who won the battle?",
+     "prompt": "Melchizedek’s blessing says who really won the battle. Who was it?",
+     "options": [
+      {
+       "text": "The most high God delivered the enemies",
+       "correct": true,
+       "reply": "Yes! Abram’s little band won because God fought for them (Genesis 14:20)."
+      },
+      {
+       "text": "Abram’s great army",
+       "reply": "Abram had 318 men against four kings. Melchizedek gives the glory to God."
+      },
+      {
+       "text": "The king of Sodom",
+       "reply": "The king of Sodom had lost! Look again at the blessing."
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Set aside a tenth",
+     "prompt": "Count out the spoils by tens: tap each sack. The tenth goes to God’s priest.",
+     "theme": "sacks",
+     "count": 10,
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he gave him tithes of all. (Genesis 14:20)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Abram gave a tenth of everything to Melchizedek, honoring God, who had given the victory."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Not a Thread",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "sodomKing",
+     "text": "Hear the king of Sodom’s offer",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the king of Sodom said unto Abram, Give me the persons, and take the goods to thyself. (Genesis 14:21)"
+      },
+      {
+       "who": "The king of Sodom",
+       "text": "Keep all the treasure, Abram! You’ll be the richest man in the land, and everyone will know Sodom made you so."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Abram’s answer",
+     "prompt": "The king offers Abram all the riches. What does Abram say?",
+     "options": [
+      {
+       "text": "“I will not take from a thread even to a shoelatchet”",
+       "correct": true,
+       "reply": "Abram said he would take nothing, “lest thou shouldest say, I have made Abram rich” (Genesis 14:23). God alone would be his provider."
+      },
+      {
+       "text": "“Thank you! I’ll take it all”",
+       "reply": "Abram didn’t want the king of wicked Sodom to say he made Abram rich."
+      },
+      {
+       "text": "“Give me half”",
+       "reply": "Abram refused even a thread or a sandal strap for himself."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "abram",
+     "text": "Talk to Abram",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "I have lift up mine hand unto the LORD, the most high God, the possessor of heaven and earth, That I will not take from a thread even to a shoelatchet. (Genesis 14:22-23)"
+      },
+      {
+       "who": "Abram",
+       "text": "Only let my young men have the food they ate, and let my allies take their share. For me, nothing. God is enough."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "lot",
+     "text": "Talk to Lot",
+     "lines": [
+      {
+       "who": "Lot",
+       "text": "Uncle turned down a fortune. I… I don’t think I would have."
+      },
+      {
+       "who": "Lot",
+       "text": "Maybe that’s why God is with him the way He is."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Blessed be Abram of the most high God, possessor of heaven and earth.",
+      "ref": "Genesis 14:19"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Melchizedek bring out to Abram?",
+   "options": [
+    "Gold and silver",
+    "Bread and wine",
+    "A sword",
+    "A crown"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 14:18."
+  },
+  {
+   "q": "Melchizedek was king of which city?",
+   "options": [
+    "Sodom",
+    "Salem",
+    "Ur",
+    "Babel"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 14:18."
+  },
+  {
+   "q": "Melchizedek was a priest of…",
+   "options": [
+    "The sun",
+    "The most high God",
+    "The king of Sodom",
+    "Egypt"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 14:18."
+  },
+  {
+   "q": "What did Abram give Melchizedek?",
+   "options": [
+    "A tenth of all (tithes)",
+    "His sword",
+    "His camels",
+    "Nothing"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "“He gave him tithes of all” (Genesis 14:20)."
+  },
+  {
+   "q": "Why did Abram refuse the king of Sodom’s riches?",
+   "options": [
+    "They were too heavy",
+    "So no one could say the king made Abram rich",
+    "He was angry",
+    "He wanted more"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 14:23."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "Priest of the Most High"
+ }
+}

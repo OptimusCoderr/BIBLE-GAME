@@ -1,0 +1,592 @@
+{
+ "id": 24,
+ "environment": "mountain",
+ "timeOfDay": "dawn",
+ "mood": "wonder",
+ "spawn": [
+  0,
+  24
+ ],
+ "worldRadius": 50,
+ "characters": [
+  "Abraham",
+  "Isaac",
+  "Two young servants",
+  "The angel of the LORD"
+ ],
+ "summary": "God gives Abraham the hardest test of his life. Travel three days to Mount Moriah, climb with Abraham and Isaac, and see how God provides.",
+ "narration": [
+  "Isaac had grown into a young man, the son of the promise, the son Abraham loved.",
+  "Then God tested Abraham. He asked him to go to the land of Moriah and offer Isaac there on a mountain.",
+  "Abraham didn’t understand. But he had learned in a hundred years that God is faithful, and he rose up early in the morning."
+ ],
+ "keyVerse": {
+  "text": "My son, God will provide himself a lamb for a burnt offering.",
+  "ref": "Genesis 22:8"
+ },
+ "lesson": "Abraham trusted God with what he loved most, believing God would keep His promise. God provided the ram, and one day He would provide His own Son, Jesus, the Lamb of God.",
+ "props": [
+  {
+   "type": "logPile",
+   "pos": [
+    -12,
+    20
+   ],
+   "showWhen": "!wood"
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -2,
+    16
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    -6,
+    18
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -4,
+    -12
+   ],
+   "showWhen": "travelled&!stay"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -30
+   ],
+   "showWhen": "climb&!altar"
+  },
+  {
+   "type": "stoneAltar",
+   "pos": [
+    0,
+    -30
+   ],
+   "showWhen": "altar&!provided"
+  },
+  {
+   "type": "stoneAltar",
+   "kind": "lit",
+   "pos": [
+    0,
+    -30
+   ],
+   "showWhen": "provided"
+  },
+  {
+   "type": "thicket",
+   "pos": [
+    6,
+    -33
+   ],
+   "showWhen": "!ram"
+  },
+  {
+   "type": "thicket",
+   "kind": "ram",
+   "pos": [
+    6,
+    -33
+   ],
+   "showWhen": "ram&!provided"
+  },
+  {
+   "type": "thicket",
+   "pos": [
+    6,
+    -33
+   ],
+   "showWhen": "provided"
+  },
+  {
+   "type": "light",
+   "pos": [
+    0,
+    -27
+   ],
+   "showWhen": "ram"
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    -10,
+    -28
+   ]
+  },
+  {
+   "type": "rock",
+   "pos": [
+    10,
+    -24
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "abraham",
+   "name": "Abraham",
+   "pos": [
+    -4,
+    18
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#ece6dc",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   },
+   "showWhen": "!stay"
+  },
+  {
+   "id": "isaac",
+   "name": "Isaac",
+   "pos": [
+    2,
+    18
+   ],
+   "look": {
+    "robe": "#e8d39a",
+    "sash": "#5d7fb0",
+    "hair": "#3b2a1e",
+    "scale": 0.85
+   },
+   "showWhen": "!stay"
+  },
+  {
+   "id": "servant",
+   "name": "A young servant",
+   "pos": [
+    -9,
+    16
+   ],
+   "look": {
+    "robe": "#7a6a5a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8c09a"
+   },
+   "showWhen": "!stay"
+  },
+  {
+   "id": "servantWait",
+   "name": "A young servant",
+   "pos": [
+    -7,
+    -10
+   ],
+   "look": {
+    "robe": "#7a6a5a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8c09a"
+   },
+   "showWhen": "stay"
+  },
+  {
+   "id": "abrahamUp",
+   "name": "Abraham",
+   "pos": [
+    -2,
+    -20
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#ece6dc",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   },
+   "showWhen": "stay"
+  },
+  {
+   "id": "isaacUp",
+   "name": "Isaac",
+   "pos": [
+    2,
+    -19
+   ],
+   "look": {
+    "robe": "#e8d39a",
+    "sash": "#5d7fb0",
+    "hair": "#3b2a1e",
+    "scale": 0.85
+   },
+   "showWhen": "stay"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Early in the Morning",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abraham",
+     "text": "Talk to Abraham",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And it came to pass after these things, that God did tempt Abraham, and said unto him, Abraham: and he said, Behold, here I am. (Genesis 22:1)"
+      },
+      {
+       "who": "Scripture",
+       "text": "Take now thy son, thine only son Isaac, whom thou lovest, and get thee into the land of Moriah; and offer him there for a burnt offering upon one of the mountains which I will tell thee of. (Genesis 22:2)"
+      },
+      {
+       "who": "Abraham",
+       "text": "I don’t understand it. But I know Him. He gave us Isaac when it was impossible. He will not break His promise now."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Cleave wood for the journey",
+     "item": "wood",
+     "count": 5,
+     "scatter": {
+      "center": [
+       -16,
+       22
+      ],
+      "radius": 6,
+      "seed": 241
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Load the wood onto the donkey",
+     "pos": [
+      -6,
+      18
+     ],
+     "radius": 3,
+     "setFlags": [
+      "wood"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Abraham rose up early in the morning, and saddled his ass, and took two of his young men with him, and Isaac his son, and clave the wood for the burnt offering. (Genesis 22:3)"
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Three days’ journey",
+     "prompt": "Tap each day of the long walk to Moriah.",
+     "theme": "days",
+     "count": 3,
+     "setFlags": [
+      "travelled"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Then on the third day Abraham lifted up his eyes, and saw the place afar off. (Genesis 22:4)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "God Will Provide",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Walk to the foot of the mountain",
+     "pos": [
+      -4,
+      -12
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "stay"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Abraham said unto his young men, Abide ye here with the ass; and I and the lad will go yonder and worship, and come again to you. (Genesis 22:5)"
+      },
+      {
+       "who": "Narrator",
+       "text": "“We will come again to you.” Both of them. Abraham believed God could even raise Isaac from the dead (Hebrews 11:19)."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "isaacUp",
+     "text": "Climb with Isaac",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Abraham took the wood of the burnt offering, and laid it upon Isaac his son. (Genesis 22:6)"
+      },
+      {
+       "who": "Isaac",
+       "text": "My father… Behold the fire and the wood: but where is the lamb for a burnt offering?"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "abrahamUp",
+     "text": "Hear Abraham’s answer",
+     "setFlags": [
+      "climb"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Abraham said, My son, God will provide himself a lamb for a burnt offering: so they went both of them together. (Genesis 22:8)"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather stones for the altar",
+     "item": "stone",
+     "count": 5,
+     "scatter": {
+      "center": [
+       -4,
+       -30
+      ],
+      "radius": 5,
+      "seed": 242
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Build the altar on the mountain",
+     "pos": [
+      0,
+      -30
+     ],
+     "radius": 3,
+     "setFlags": [
+      "altar"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And they came to the place which God had told him of; and Abraham built an altar there, and laid the wood in order. (Genesis 22:9)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "The LORD Will Provide",
+   "steps": [
+    {
+     "type": "activate",
+     "text": "The moment of trust",
+     "label": "Watch",
+     "pos": [
+      0,
+      -27
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "ram"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Isaac lets his old father lay him on the wood. He doesn’t run. Abraham’s hands shake, but he trusts God to the very end."
+      },
+      {
+       "who": "Scripture",
+       "text": "And the angel of the LORD called unto him out of heaven, and said, Abraham, Abraham: and he said, Here am I. (Genesis 22:11)"
+      },
+      {
+       "who": "Scripture",
+       "text": "Lay not thine hand upon the lad, neither do thou any thing unto him: for now I know that thou fearest God, seeing thou hast not withheld thy son, thine only son from me. (Genesis 22:12)"
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Look behind: the ram in the thicket",
+     "label": "Look",
+     "pos": [
+      6,
+      -33
+     ],
+     "radius": 3,
+     "setFlags": [
+      "provided"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Abraham lifted up his eyes, and looked, and behold behind him a ram caught in a thicket by his horns: and Abraham went and took the ram, and offered him up for a burnt offering in the stead of his son. (Genesis 22:13)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And Abraham called the name of that place Jehovahjireh. (Genesis 22:14)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Jehovah-jireh means “The LORD will provide.”"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "The Lamb God provides",
+     "prompt": "A ram died in Isaac’s place. Many years later, on these same hills, who did God provide as the Lamb?",
+     "options": [
+      {
+       "text": "Jesus, His only Son, the Lamb of God",
+       "correct": true,
+       "reply": "“Behold the Lamb of God, which taketh away the sin of the world” (John 1:29). God did not withhold His own Son, but gave Him for us."
+      },
+      {
+       "text": "Another ram",
+       "reply": "Think bigger! God was pointing to the greatest gift of all."
+      },
+      {
+       "text": "No one",
+       "reply": "God kept His word: “God will provide himself a lamb.” Who is the Lamb of God?"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "isaacUp",
+     "text": "Talk to Isaac",
+     "lines": [
+      {
+       "who": "Isaac",
+       "text": "Father said God would provide, and He did. I will never forget this mountain."
+      },
+      {
+       "who": "Scripture",
+       "text": "By myself have I sworn, saith the LORD… in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice. (Genesis 22:16-18)"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "My son, God will provide himself a lamb for a burnt offering.",
+      "ref": "Genesis 22:8"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where did God send Abraham and Isaac?",
+   "options": [
+    "Egypt",
+    "The land of Moriah",
+    "Sodom",
+    "Mount Sinai"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 22:2."
+  },
+  {
+   "q": "What did Isaac ask his father?",
+   "options": [
+    "“Where is the lamb?”",
+    "“Are we lost?”",
+    "“Can we go home?”",
+    "“Where is the donkey?”"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 22:7."
+  },
+  {
+   "q": "What did God provide in Isaac’s place?",
+   "options": [
+    "A lamb from home",
+    "A ram caught in a thicket",
+    "A dove",
+    "A goat"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 22:13."
+  },
+  {
+   "q": "What does Jehovah-jireh mean?",
+   "options": [
+    "The LORD is my shepherd",
+    "The LORD will provide",
+    "The LORD is peace",
+    "The LORD sees"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 22:14."
+  },
+  {
+   "q": "On which day did Abraham see the place afar off?",
+   "options": [
+    "The first",
+    "The third",
+    "The seventh",
+    "The fortieth"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 22:4."
+  },
+  {
+   "q": "Abraham told the servants “I and the lad will… come again to you.” What did he believe?",
+   "options": [
+    "That God could even raise Isaac from the dead",
+    "That he would get lost",
+    "That the trip was short",
+    "Nothing"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "Hebrews 11:19."
+  },
+  {
+   "q": "Who does the ram in Isaac’s place point us to?",
+   "options": [
+    "Moses",
+    "Jesus, the Lamb of God",
+    "David",
+    "Noah"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "John 1:29."
+  }
+ ],
+ "reward": {
+  "xp": 200,
+  "card": "The LORD Will Provide"
+ }
+}

@@ -1,0 +1,488 @@
+{
+ "id": 16,
+ "environment": "battlefield",
+ "timeOfDay": "night",
+ "mood": "tension",
+ "spawn": [
+  0,
+  20
+ ],
+ "worldRadius": 50,
+ "characters": [
+  "Abram",
+  "A messenger",
+  "Abram’s trained servants",
+  "Lot"
+ ],
+ "summary": "Kings from the east have carried Lot away. Abram gathers his household and goes after them by night to bring his nephew home.",
+ "narration": [
+  "Lot had moved to Sodom. Then war came: four kings from the east fought the kings of the plain, and Sodom fell.",
+  "The raiders took everything: food, goods, people. And they took Lot.",
+  "A man who escaped is running toward Abram’s tents at Mamre with the news."
+ ],
+ "keyVerse": {
+  "text": "A friend loveth at all times, and a brother is born for adversity.",
+  "ref": "Proverbs 17:17"
+ },
+ "lesson": "Abram didn’t say “Lot chose his own way, it’s his problem.” Real love goes after people when they are in trouble, and God gives the strength.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    -10,
+    18
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -16,
+    12
+   ]
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -6,
+    14
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -20,
+    0
+   ],
+   "showWhen": "armed&!split"
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -6,
+    -34
+   ],
+   "showWhen": "!routed"
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    8,
+    -38
+   ],
+   "showWhen": "!routed"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -12,
+    -40
+   ],
+   "showWhen": "!routed"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    12,
+    -42
+   ],
+   "showWhen": "!routed"
+  },
+  {
+   "type": "banner",
+   "pos": [
+    0,
+    -44
+   ],
+   "showWhen": "!routed"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -14,
+    -26
+   ],
+   "showWhen": "split&!left"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    14,
+    -26
+   ],
+   "showWhen": "left&!right"
+  },
+  {
+   "type": "cart",
+   "pos": [
+    4,
+    -40
+   ]
+  },
+  {
+   "type": "sack",
+   "pos": [
+    6,
+    -36
+   ]
+  },
+  {
+   "type": "sack",
+   "pos": [
+    -4,
+    -40
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "abram",
+   "name": "Abram",
+   "pos": [
+    -4,
+    16
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#cfc6b8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   }
+  },
+  {
+   "id": "messenger",
+   "name": "A messenger",
+   "pos": [
+    4,
+    18
+   ],
+   "look": {
+    "robe": "#9a8a7a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true
+   }
+  },
+  {
+   "id": "servant1",
+   "name": "Eliezer",
+   "pos": [
+    -20,
+    4
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#3a2a1a",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "helmet",
+    "headColor": "#9a8a6a"
+   }
+  },
+  {
+   "id": "lot",
+   "name": "Lot",
+   "pos": [
+    2,
+    -38
+   ],
+   "look": {
+    "robe": "#8a9a5a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "routed"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Lot Is Taken",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "messenger",
+     "text": "Talk to the messenger",
+     "lines": [
+      {
+       "who": "A messenger",
+       "text": "Abram the Hebrew! Sodom has fallen! The kings of the east took everything… and they took your brother’s son, Lot!"
+      },
+      {
+       "who": "Scripture",
+       "text": "And when Abram heard that his brother was taken captive, he armed his trained servants, born in his own house, three hundred and eighteen. (Genesis 14:14)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "abram",
+     "text": "Talk to Abram",
+     "lines": [
+      {
+       "who": "Abram",
+       "text": "Lot chose his own road, but he is still my family. We go tonight."
+      },
+      {
+       "who": "Abram",
+       "text": "Gather water skins and supplies. It is a long chase, all the way north to Dan."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather supplies for the chase",
+     "item": "pack",
+     "count": 4,
+     "scatter": {
+      "center": [
+       -14,
+       16
+      ],
+      "radius": 6,
+      "seed": 161
+     }
+    },
+    {
+     "type": "talk",
+     "npc": "servant1",
+     "text": "Bring the supplies to Eliezer",
+     "setFlags": [
+      "armed"
+     ],
+     "lines": [
+      {
+       "who": "Eliezer",
+       "text": "Three hundred and eighteen men, all born in Abram’s house. We’re few against four kings, but our master trusts the Most High God."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "By Night",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "March north and meet the company",
+     "pos": [
+      -20,
+      0
+     ],
+     "radius": 4,
+     "setFlags": [
+      "split"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he divided himself against them, he and his servants, by night, and smote them, and pursued them. (Genesis 14:15)"
+      },
+      {
+       "who": "Eliezer",
+       "text": "Half go left, half go right. Quietly now."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Lead the left company quietly",
+     "pos": [
+      -14,
+      -26
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "left"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Torches hidden, feet soft on the stony ground. The enemy fires flicker ahead."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Signal the right company",
+     "pos": [
+      14,
+      -26
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "right"
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Where does victory come from?",
+     "prompt": "318 men against the armies of four kings. Where will the victory come from?",
+     "options": [
+      {
+       "text": "From the Most High God, who fights for His people",
+       "correct": true,
+       "reply": "Later Melchizedek would say, “Blessed be the most high God, which hath delivered thine enemies into thy hand” (Genesis 14:20)."
+      },
+      {
+       "text": "From having more soldiers",
+       "reply": "Abram had far fewer. The victory was God’s."
+      },
+      {
+       "text": "From luck",
+       "reply": "This wasn’t luck. God was with Abram."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Rush the camp at Dan!",
+     "pos": [
+      0,
+      -36
+     ],
+     "radius": 5,
+     "setFlags": [
+      "routed"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Shouts from both sides in the dark! The raiders panic and flee north toward Hobah, leaving everything behind."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Bringing Lot Home",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "lot",
+     "text": "Find Lot among the captives",
+     "lines": [
+      {
+       "who": "Lot",
+       "text": "Uncle?! You came for me? After I took the best land and left?"
+      },
+      {
+       "who": "Abram",
+       "text": "You are my family, Lot. Of course I came."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather the stolen goods",
+     "item": "sack",
+     "count": 5,
+     "scatter": {
+      "center": [
+       0,
+       -40
+      ],
+      "radius": 8,
+      "seed": 162
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Load the goods onto the cart",
+     "pos": [
+      4,
+      -38
+     ],
+     "radius": 3,
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he brought back all the goods, and also brought again his brother Lot, and his goods, and the women also, and the people. (Genesis 14:16)"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "A friend loveth at all times, and a brother is born for adversity.",
+      "ref": "Proverbs 17:17"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was taken captive when Sodom fell?",
+   "options": [
+    "Sarai",
+    "Lot",
+    "Isaac",
+    "Melchizedek"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 14:12."
+  },
+  {
+   "q": "How many trained servants did Abram take?",
+   "options": [
+    "12",
+    "40",
+    "318",
+    "1000"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "Genesis 14:14."
+  },
+  {
+   "q": "When did Abram attack?",
+   "options": [
+    "At noon",
+    "By night",
+    "On the Sabbath",
+    "At dawn"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "“By night” (Genesis 14:15)."
+  },
+  {
+   "q": "How far north did Abram pursue the raiders?",
+   "options": [
+    "To Egypt",
+    "To Dan, and on to Hobah",
+    "To Ur",
+    "To the sea"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 14:14-15."
+  },
+  {
+   "q": "What did Abram bring back?",
+   "options": [
+    "Only Lot",
+    "Lot, the people and all the goods",
+    "Nothing",
+    "Only the goods"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 14:16."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "Born for Adversity"
+ }
+}

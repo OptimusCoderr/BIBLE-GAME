@@ -1,0 +1,469 @@
+{
+ "id": 19,
+ "environment": "desert",
+ "spawn": [
+  0,
+  18
+ ],
+ "worldRadius": 50,
+ "characters": [
+  "Hagar",
+  "Ishmael",
+  "The angel of the LORD"
+ ],
+ "summary": "Sent away into the wilderness of Beersheba, Hagar and her son run out of water. Search the desert, hear the God who sees, and find the well He shows her.",
+ "narration": [
+  "Years before, Hagar had run away into this same desert, and the angel of the LORD found her by a fountain. She called Him “Thou God seest me.”",
+  "Now she is here again with her son Ishmael, sent away from Abraham’s tents with bread and a skin of water.",
+  "The water is almost gone, the sun is high, and the boy is tired. Hagar does not know where to go."
+ ],
+ "keyVerse": {
+  "text": "Thou God seest me.",
+  "ref": "Genesis 16:13"
+ },
+ "lesson": "God sees people others overlook. He heard Ishmael’s voice in the desert, opened Hagar’s eyes, and provided what they needed. No one is invisible to Him.",
+ "props": [
+  {
+   "type": "bush",
+   "pos": [
+    10,
+    -6
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    24,
+    10
+   ],
+   "showWhen": "search&!dry1"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -24,
+    6
+   ],
+   "showWhen": "dry1&!dry2"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    2,
+    -26
+   ],
+   "showWhen": "dry2&!rest"
+  },
+  {
+   "type": "well",
+   "pos": [
+    -14,
+    -18
+   ],
+   "showWhen": "eyes"
+  },
+  {
+   "type": "light",
+   "pos": [
+    -14,
+    -18
+   ],
+   "showWhen": "eyes&!drink"
+  },
+  {
+   "type": "rock",
+   "pos": [
+    24,
+    12
+   ]
+  },
+  {
+   "type": "rock",
+   "pos": [
+    -24,
+    4
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -18,
+    -22
+   ],
+   "showWhen": "eyes"
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    30,
+    -30
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "hagar",
+   "name": "Hagar",
+   "pos": [
+    -2,
+    12
+   ],
+   "look": {
+    "robe": "#c98a4a",
+    "sash": "#6a3a2a",
+    "hair": "#1e140e",
+    "skin": "#9a6440",
+    "head": "veil",
+    "headColor": "#e8a86a"
+   }
+  },
+  {
+   "id": "ishmael",
+   "name": "Ishmael",
+   "pos": [
+    2,
+    12
+   ],
+   "look": {
+    "robe": "#d8b07a",
+    "sash": "#6a3a2a",
+    "hair": "#1e140e",
+    "skin": "#9a6440",
+    "scale": 0.75
+   },
+   "showWhen": "!rest"
+  },
+  {
+   "id": "ishmaelRest",
+   "name": "Ishmael",
+   "pos": [
+    10,
+    -4.5
+   ],
+   "pose": "lying",
+   "look": {
+    "robe": "#d8b07a",
+    "sash": "#6a3a2a",
+    "hair": "#1e140e",
+    "skin": "#9a6440",
+    "scale": 0.75
+   },
+   "showWhen": "rest&!drink"
+  },
+  {
+   "id": "ishmaelUp",
+   "name": "Ishmael",
+   "pos": [
+    9,
+    -3
+   ],
+   "look": {
+    "robe": "#d8b07a",
+    "sash": "#6a3a2a",
+    "hair": "#1e140e",
+    "skin": "#9a6440",
+    "scale": 0.75
+   },
+   "showWhen": "drink"
+  },
+  {
+   "id": "hagarFar",
+   "name": "Hagar",
+   "pos": [
+    2,
+    -24
+   ],
+   "look": {
+    "robe": "#c98a4a",
+    "sash": "#6a3a2a",
+    "hair": "#1e140e",
+    "skin": "#9a6440",
+    "head": "veil",
+    "headColor": "#e8a86a"
+   },
+   "showWhen": "rest"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "The Last of the Water",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "hagar",
+     "text": "Talk to Hagar",
+     "setFlags": [
+      "search"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Abraham rose up early in the morning, and took bread, and a bottle of water, and gave it unto Hagar… and the child, and sent her away: and she departed, and wandered in the wilderness of Beersheba. (Genesis 21:14)"
+      },
+      {
+       "who": "Hagar",
+       "text": "The water skin is empty. Will you help me look? There might be a spring among the rocks."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "ishmael",
+     "text": "Talk to Ishmael",
+     "lines": [
+      {
+       "who": "Ishmael",
+       "text": "Mother says God saw her once, a long time ago, by a fountain. Do you think He can see us now?"
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Search the eastern rocks for water",
+     "pos": [
+      24,
+      10
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "dry1"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Dry sand under the rocks. Nothing."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Search the western rocks",
+     "pos": [
+      -24,
+      6
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "dry2"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Dust. A lizard. No water anywhere."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Go back to Hagar",
+     "pos": [
+      0,
+      10
+     ],
+     "radius": 4,
+     "setFlags": [
+      "rest"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the water was spent in the bottle, and she cast the child under one of the shrubs. (Genesis 21:15)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And she went, and sat her down over against him a good way off… for she said, Let me not see the death of the child. And she sat over against him, and lift up her voice, and wept. (Genesis 21:16)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "The God Who Hears",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "ishmaelRest",
+     "text": "Sit with Ishmael under the shrub",
+     "lines": [
+      {
+       "who": "Ishmael",
+       "text": "I’m so thirsty… God, are You there? Please help my mother."
+      },
+      {
+       "who": "Scripture",
+       "text": "And God heard the voice of the lad; and the angel of God called to Hagar out of heaven, and said unto her, What aileth thee, Hagar? fear not; for God hath heard the voice of the lad where he is. (Genesis 21:17)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "hagarFar",
+     "text": "Go to Hagar",
+     "setFlags": [
+      "eyes"
+     ],
+     "lines": [
+      {
+       "who": "Hagar",
+       "text": "Did you hear it? “God hath heard the voice of the lad where he is.” Where he is, under that little bush!"
+      },
+      {
+       "who": "Scripture",
+       "text": "Arise, lift up the lad, and hold him in thine hand; for I will make him a great nation. (Genesis 21:18)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And God opened her eyes, and she saw a well of water. (Genesis 21:19)"
+      },
+      {
+       "who": "Hagar",
+       "text": "There! A well! It was there the whole time!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Seen and heard",
+     "prompt": "Hagar was a servant, sent away and alone. What does this story show about God?",
+     "options": [
+      {
+       "text": "He sees and hears people others overlook",
+       "correct": true,
+       "reply": "Long ago Hagar named Him “Thou God seest me” (Genesis 16:13). Now He heard her boy too. No one is invisible to God."
+      },
+      {
+       "text": "He only cares about important people",
+       "reply": "Hagar was a servant woman in the desert, and God came to her twice!"
+      },
+      {
+       "text": "He was too far away to help",
+       "reply": "He was close enough to hear a thirsty boy under a bush."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Fill the water skin at the well",
+     "item": "water",
+     "count": 1,
+     "spawns": [
+      [
+       -12,
+       -16
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Bring water to Ishmael",
+     "pos": [
+      10,
+      -4
+     ],
+     "radius": 3,
+     "setFlags": [
+      "drink"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Ishmael drinks and drinks. Color comes back to his cheeks, and he grins."
+      },
+      {
+       "who": "Scripture",
+       "text": "And God was with the lad; and he grew, and dwelt in the wilderness, and became an archer. (Genesis 21:20)"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Thou God seest me.",
+      "ref": "Genesis 16:13"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Abraham give Hagar when she left?",
+   "options": [
+    "Gold",
+    "Bread and a bottle of water",
+    "A camel",
+    "A tent"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 21:14."
+  },
+  {
+   "q": "What was Hagar’s son’s name?",
+   "options": [
+    "Isaac",
+    "Ishmael",
+    "Esau",
+    "Lot"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 16:15."
+  },
+  {
+   "q": "Whose voice did God hear in the desert?",
+   "options": [
+    "Abraham’s",
+    "The lad’s (Ishmael’s)",
+    "Sarah’s",
+    "An angel’s"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "“God hath heard the voice of the lad where he is” (Genesis 21:17)."
+  },
+  {
+   "q": "What did Hagar see when God opened her eyes?",
+   "options": [
+    "A city",
+    "A well of water",
+    "A caravan",
+    "Her home"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 21:19."
+  },
+  {
+   "q": "What did Hagar call God the first time He found her in the desert?",
+   "options": [
+    "“Thou God seest me”",
+    "“The LORD will provide”",
+    "“The LORD is my banner”",
+    "“The LORD is peace”"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 16:13."
+  },
+  {
+   "q": "What did Ishmael become when he grew up?",
+   "options": [
+    "A shepherd",
+    "An archer",
+    "A king",
+    "A sailor"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 21:20."
+  }
+ ],
+ "reward": {
+  "xp": 110,
+  "card": "The God Who Sees"
+ }
+}

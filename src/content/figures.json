@@ -1174,11 +1174,184 @@
    },
    {
     "story": 15,
-    "stage": "Letting Lot choose first"
+    "npc": "abram",
+    "stage": "Letting Lot choose first",
+    "age": "About 80",
+    "mood": "Peaceful, though it costs him",
+    "recall": [
+     {
+      "if": "said:14:go",
+      "text": "{name}, you told me to go when God called. I went. And look, He has brought us back to this altar."
+     },
+     {
+      "if": "met:14",
+      "text": "We left Haran together, {name}. Now Lot and I must part ways."
+     }
+    ],
+    "open": [
+     "{name}. The herdsmen are shouting again. I cannot let our family be torn apart over grass and water."
+    ],
+    "topics": [
+     {
+      "q": "Why let Lot choose first?",
+      "a": [
+       "I am the elder. By rights I should choose. But rights are a poor thing to win if you lose your brother.",
+       "Besides, the land is God’s gift, not my grab. If He means to give it to me, He will. I don’t need to take the best."
+      ]
+     },
+     {
+      "q": "What if Lot takes the best land?",
+      "a": [
+       "Then he takes it. The green plain will be his, and I will have the hills.",
+       "But I would rather have the hills with God’s blessing than the garden without it."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Abram watches Lot’s herds moving down the valley.",
+     "options": [
+      {
+       "id": "generous",
+       "text": "That was generous, Abram.",
+       "reply": "Generosity is easy when you trust the One who gives. He has never let me go hungry."
+      },
+      {
+       "id": "worry",
+       "text": "I’m worried about Lot near Sodom.",
+       "reply": "So am I, {name}. I will pray for him. I think I will need to, more than once."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s thank God together.",
+       "reply": "LORD, Lot chose the plain. I choose You. Lead us both. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🌾",
+     "title": "The hills with God",
+     "text": "Abram let Lot take the green plain. He said he would rather have the hills with God’s blessing than the garden without it."
+    },
+    "ref": "Gen 13"
    },
    {
     "story": 16,
-    "stage": "Rescuing Lot"
+    "npc": "abram",
+    "stage": "Rescuing Lot",
+    "age": "Over 80",
+    "mood": "Resolute",
+    "recall": [
+     {
+      "if": "said:15:worry",
+      "text": "You were worried about Lot near Sodom, {name}. You were right to be. Now we go to bring him home."
+     }
+    ],
+    "open": [
+     "{name}, they have taken Lot. I am an old shepherd, not a warrior. But we ride tonight."
+    ],
+    "topics": [
+     {
+      "q": "Why go after him?",
+      "a": [
+       "Because he is my brother’s son. Because I promised his father I would look after him.",
+       "Lot made his choice and it led him into trouble. That doesn’t make him less family."
+      ]
+     },
+     {
+      "q": "Aren’t you afraid?",
+      "a": [
+       "Of four kings and their armies? Yes, a little.",
+       "But God has said, “I will bless them that bless thee.” He did not bring me this far to abandon me in a night battle."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Abram tightens the straps on his water skin.",
+     "options": [
+      {
+       "id": "with",
+       "text": "I’m coming with you.",
+       "reply": "Then stay close and keep your torch low. God goes before us."
+      },
+      {
+       "id": "family",
+       "text": "Family is worth it.",
+       "reply": "Always. Even when they wander off. Especially then."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray before we go.",
+       "reply": "Most High God, go before us tonight. Bring Lot home. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🔦",
+     "title": "Especially then",
+     "text": "Abram went after Lot by night. He said family is worth it, even when they wander off. Especially then."
+    },
+    "ref": "Gen 14:1-16"
+   },
+   {
+    "story": 17,
+    "npc": "abram",
+    "stage": "Not a thread",
+    "age": "Over 80",
+    "mood": "Grateful and clear-eyed",
+    "recall": [
+     {
+      "if": "said:16:with",
+      "text": "You rode beside me in the dark, {name}. And look: God gave us the victory."
+     }
+    ],
+    "open": [
+     "{name}, did you taste that bread? I’ve eaten at kings’ tables, but never one like that."
+    ],
+    "topics": [
+     {
+      "q": "Who is Melchizedek?",
+      "a": [
+       "A king of Salem, and a priest of the Most High God. I didn’t know there was such a man in this land.",
+       "He blessed me in God’s name and blessed God for the victory. It was as if heaven itself came to meet us in the valley."
+      ]
+     },
+     {
+      "q": "Why turn down the riches?",
+      "a": [
+       "Because the king of Sodom would always say, “I made Abram rich.”",
+       "I made a promise to the LORD, possessor of heaven and earth. He is my reward. I don’t want anyone else’s name on my blessings."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Abram smiles and brushes crumbs from his beard.",
+     "options": [
+      {
+       "id": "enough",
+       "text": "God is enough for you.",
+       "reply": "He is more than enough. That is what I’m learning."
+      },
+      {
+       "id": "tithe",
+       "text": "I saw you give a tenth.",
+       "reply": "Giving back to God reminds my heart whose it all is."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s bless the Most High God.",
+       "reply": "Blessed be the most high God, possessor of heaven and earth! Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🍞",
+     "title": "No other name",
+     "text": "Abram refused the king of Sodom’s riches so no one could say they made him rich. God was his reward."
+    },
+    "ref": "Gen 14:17-24"
    },
    {
     "story": 18,
@@ -1308,19 +1481,256 @@
    },
    {
     "story": 21,
-    "stage": "Pleading for Sodom"
+    "npc": "abraham",
+    "stage": "Pleading for Sodom",
+    "age": "99 years old",
+    "mood": "Bold and humble at once",
+    "recall": [
+     {
+      "if": "said:20:nothing",
+      "text": "{name}! You reminded me nothing is too hard for the LORD. Tonight I am going to need that."
+     },
+     {
+      "if": "said:15:worry",
+      "text": "You were worried about Lot near Sodom, {name}. Now I am too, more than ever."
+     }
+    ],
+    "open": [
+     "{name}, walk with me. My guests are looking toward Sodom, and my heart is pounding."
+    ],
+    "topics": [
+     {
+      "q": "Can you really ask God to change His mind?",
+      "a": [
+       "I am only dust and ashes. Who am I to speak to the Judge of all the earth?",
+       "And yet He told me what He planned. Friends tell friends their plans, so that they can talk. I think He wants me to ask."
+      ]
+     },
+     {
+      "q": "What are you hoping for?",
+      "a": [
+       "That there are fifty good people in that city. Or forty. Or even ten.",
+       "Lot is there, and his family. I cannot stand here and say nothing."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Abraham looks down toward the dark plain.",
+     "options": [
+      {
+       "id": "ask",
+       "text": "Keep asking. God is listening.",
+       "reply": "Then I will ask again, and again, as long as He lets me."
+      },
+      {
+       "id": "just",
+       "text": "God will do what is right.",
+       "reply": "Yes. The Judge of all the earth will do right. I can rest in that."
+      },
+      {
+       "id": "pray",
+       "text": "I’ll pray with you for Lot.",
+       "reply": "LORD, remember Lot. Pull him out of the fire. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🙏",
+     "title": "Dust and ashes, still heard",
+     "text": "Abraham called himself dust and ashes, but God let him ask six times. Friends tell friends their plans so they can talk."
+    },
+    "ref": "Gen 18:16-33"
    },
    {
     "story": 23,
-    "stage": "Holding Isaac at last"
+    "npc": "abraham",
+    "stage": "Holding Isaac at last",
+    "age": "100 years old",
+    "mood": "Overflowing with joy",
+    "recall": [
+     {
+      "if": "said:18:count",
+      "text": "{name}, remember when we counted the stars together? This is the first of them!"
+     },
+     {
+      "if": "said:20:name",
+      "text": "You asked me what we’d name him, {name}. Isaac. He laughs!"
+     }
+    ],
+    "open": [
+     "{name}! Have you seen him? Have you heard him? A hundred years old, and I’m a father!"
+    ],
+    "topics": [
+     {
+      "q": "How does it feel?",
+      "a": [
+       "Like every promise God ever made me just came true at once.",
+       "Twenty-five years of waiting. Some nights I doubted. But God was never late, only on time, His time."
+      ]
+     },
+     {
+      "q": "What will you teach Isaac?",
+      "a": [
+       "To call on the name of the LORD. To trust Him when it looks impossible.",
+       "And that his own name is a reminder: God turned our laughter of doubt into laughter of joy."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Abraham can’t stop smiling.",
+     "options": [
+      {
+       "id": "faithful",
+       "text": "God is faithful!",
+       "reply": "He is! Write it on your heart, {name}: He does what He says."
+      },
+      {
+       "id": "laugh",
+       "text": "Ha! I can’t stop laughing either!",
+       "reply": "Good! Sarah says all who hear will laugh with her!"
+      },
+      {
+       "id": "pray",
+       "text": "Let’s give thanks for Isaac.",
+       "reply": "Thank You, LORD, for this little one. You kept Your word. Amen!",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "👶",
+     "title": "Never late",
+     "text": "Abraham waited twenty-five years for Isaac. He said God was never late, only on time, His time."
+    },
+    "ref": "Gen 21:1-8"
    },
    {
     "story": 24,
-    "stage": "The hardest test"
+    "npc": "abraham",
+    "as": true,
+    "stage": "The hardest test",
+    "age": "Old and grey",
+    "mood": "Trusting through tears",
+    "recall": [
+     {
+      "if": "said:23:faithful",
+      "text": "You told me God is faithful, {name}. This morning I need to believe that more than I ever have."
+     },
+     {
+      "if": "met:23",
+      "text": "You were there the day Isaac was born, {name}. And now God asks this of me."
+     }
+    ],
+    "open": [
+     "{name}… I didn’t sleep. God has asked me to do something I don’t understand."
+    ],
+    "topics": [
+     {
+      "q": "How can you obey?",
+      "a": [
+       "I don’t know how He will do it. I only know who He is.",
+       "He promised that through Isaac my family would be counted. If He asks for Isaac, He must be able to give him back, even from the dead."
+      ]
+     },
+     {
+      "q": "What will you tell Isaac?",
+      "a": [
+       "The truth, as much as I can. That God will provide.",
+       "I keep saying it to myself as well: God will provide. God will provide."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Abraham’s hands are shaking as he ties the wood.",
+     "options": [
+      {
+       "id": "provide",
+       "text": "God will provide.",
+       "reply": "Yes. Say it again for me as we walk, {name}. God will provide."
+      },
+      {
+       "id": "with",
+       "text": "I won’t leave you.",
+       "reply": "Thank you. It helps to have a friend on this road."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray before we go.",
+       "reply": "LORD, I don’t understand, but I trust You. Provide. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🐏",
+     "title": "The LORD will provide",
+     "text": "On the hardest morning of his life Abraham kept saying, “God will provide.” On Mount Moriah, God did, and one day He gave His own Son."
+    },
+    "ref": "Gen 22"
    },
    {
     "story": 25,
-    "stage": "Saying goodbye to Sarah"
+    "npc": "abraham",
+    "stage": "Saying goodbye to Sarah",
+    "age": "137 years old",
+    "mood": "Grieving, holding on to hope",
+    "recall": [
+     {
+      "if": "said:24:provide",
+      "text": "On Moriah you said, “God will provide,” {name}. He did then. He will now, even in this."
+     },
+     {
+      "if": "met:20",
+      "text": "You sat in our tent the day the visitors came, {name}. Sarah laughed so hard. I miss that laugh."
+     }
+    ],
+    "open": [
+     "{name}… thank you for coming. I don’t have many words today."
+    ],
+    "topics": [
+     {
+      "q": "What was Sarah like?",
+      "a": [
+       "Brave. Funny. Stubborn. She left everything to follow me into the unknown.",
+       "When Isaac was born she laughed and laughed. “God hath made me to laugh.” I want to remember her laughing."
+      ]
+     },
+     {
+      "q": "How do you keep hoping?",
+      "a": [
+       "God’s promises are bigger than one lifetime.",
+       "Sarah and I never saw the whole land. But we were looking for a better country, one God Himself is building."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Abraham wipes his eyes and looks toward the cave.",
+     "options": [
+      {
+       "id": "remember",
+       "text": "Tell me more about her.",
+       "reply": "Ah, {name}. Let me tell you about the day she met three strangers with a hot loaf of bread…"
+      },
+      {
+       "id": "hope",
+       "text": "She’s with God now.",
+       "reply": "Yes. And God is not the God of the dead, but of the living. That is my hope."
+      },
+      {
+       "id": "pray",
+       "text": "Can I pray for you?",
+       "reply": "Please. …Amen. The ache is still here, but so is He.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🌿",
+     "title": "A better country",
+     "text": "Abraham told me Sarah was brave, funny and stubborn. He grieved, and he still held on to the better country God is building."
+    },
+    "ref": "Gen 23"
    }
   ]
  },
@@ -1458,11 +1868,549 @@
    },
    {
     "story": 23,
-    "stage": "God made me laugh"
+    "npc": "sarah",
+    "stage": "God made me laugh",
+    "age": "90 years old",
+    "mood": "Laughing with joy",
+    "recall": [
+     {
+      "if": "said:20:joy",
+      "text": "You told me to let the joy come, {name}. Well! It came, and it’s eight pounds and very loud!"
+     },
+     {
+      "if": "met:20",
+      "text": "{name}! You were in the tent when I laughed at the visitors. Look what God did!"
+     }
+    ],
+    "open": [
+     "{name}, come quickly, he’s awake! Hold out your finger, he grabs everything!"
+    ],
+    "topics": [
+     {
+      "q": "Do you remember laughing in the tent?",
+      "a": [
+       "Ha! How could I forget? I laughed because it was impossible. Then I lied and said I didn’t.",
+       "God wasn’t angry for long. He just kept His promise and let me laugh again, the good kind this time."
+      ]
+     },
+     {
+      "q": "What is it like being a mother at ninety?",
+      "a": [
+       "My back aches and I can’t sleep and I wouldn’t trade it for anything in the world.",
+       "Every time I look at him I think: is any thing too hard for the LORD?"
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Sarah rocks little Isaac, smiling.",
+     "options": [
+      {
+       "id": "laugh",
+       "text": "I’m laughing with you!",
+       "reply": "Good! That’s what I said would happen. All who hear will laugh with me!"
+      },
+      {
+       "id": "nothing",
+       "text": "Nothing is too hard for God.",
+       "reply": "Nothing at all. I’m the proof, and so is he."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s bless baby Isaac.",
+       "reply": "LORD, let this child of laughter love You all his days. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "😂",
+     "title": "The good kind of laugh",
+     "text": "Sarah once laughed because God’s promise seemed impossible. Then God kept it and gave her the good kind of laugh: Isaac."
+    },
+    "ref": "Gen 21:1-7"
    },
    {
     "story": 25,
     "stage": "Her final rest"
+   }
+  ]
+ },
+ {
+  "id": "lot",
+  "name": "Lot",
+  "icon": "🧂",
+  "title": "Abraham’s nephew",
+  "testament": "OT",
+  "tagline": "He followed his uncle out of Haran, chose the green plain near Sodom, and was rescued again and again by mercy.",
+  "look": {
+   "robe": "#8a9a5a",
+   "sash": "#5a3c22",
+   "hair": "#3b2a1e",
+   "beard": true,
+   "head": "wrap",
+   "headColor": "#c9b28a"
+  },
+  "chapters": [
+   {
+    "story": 14,
+    "npc": "lot",
+    "stage": "Following Uncle Abram",
+    "age": "A young man",
+    "mood": "Adventurous",
+    "open": [
+     "{name}! Uncle Abram says God told him to go, but not where. I said I’d come anyway. Adventure!"
+    ],
+    "topics": [
+     {
+      "q": "Why did you come along?",
+      "a": [
+       "My father died back in Ur. Uncle Abram has looked after me ever since.",
+       "Wherever he goes, I go. Besides, I want to see this land God is talking about."
+      ]
+     },
+     {
+      "q": "Do you hear God like your uncle does?",
+      "a": [
+       "Not like him. Uncle Abram talks to God like you talk to a friend across the fire.",
+       "I mostly listen to Uncle Abram. Maybe one day I’ll hear for myself."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Lot hoists a heavy pack onto a camel.",
+     "options": [
+      {
+       "id": "listen",
+       "text": "You can listen to God for yourself too.",
+       "reply": "Can I? …I suppose I could try. Someday."
+      },
+      {
+       "id": "loyal",
+       "text": "Your uncle is lucky to have you.",
+       "reply": "Ha! Tell him that when my camels are slow."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for the journey.",
+       "reply": "God of my uncle… keep us safe on the road. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🐫",
+     "title": "Wherever he goes",
+     "text": "Young Lot said wherever Uncle Abram goes, he goes. He hoped one day to hear God for himself."
+    },
+    "ref": "Gen 12:4-5"
+   },
+   {
+    "story": 15,
+    "npc": "lot",
+    "stage": "The green plain",
+    "age": "Grown, with herds of his own",
+    "mood": "Tempted",
+    "recall": [
+     {
+      "if": "said:14:listen",
+      "text": "You once told me I could listen to God myself, {name}. I… haven’t been very good at it."
+     }
+    ],
+    "open": [
+     "{name}, have you seen the Jordan valley? Green as a garden! Uncle says I can choose."
+    ],
+    "topics": [
+     {
+      "q": "What will you choose?",
+      "a": [
+       "The plain, of course! Water everywhere, rich grass, and a city nearby with markets.",
+       "Sodom has a bad name, I know. But I won’t live in it, just near it."
+      ]
+     },
+     {
+      "q": "What about your uncle?",
+      "a": [
+       "He’ll take the hills. He says he doesn’t mind.",
+       "I don’t understand him. Who gives away the best?"
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Lot gazes down at the green plain and the distant city.",
+     "options": [
+      {
+       "id": "careful",
+       "text": "Be careful near Sodom.",
+       "reply": "I will. Probably. It’s only near."
+      },
+      {
+       "id": "ask",
+       "text": "Have you asked God which way to go?",
+       "reply": "I… hadn’t thought of that. My eyes already chose, I think."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s ask God together.",
+       "reply": "Uh… God, guide me. Amen. Quick prayers count, right?",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "👁️",
+     "title": "My eyes already chose",
+     "text": "Lot admitted his eyes chose the green plain before he ever asked God. It would cost him dearly."
+    },
+    "ref": "Gen 13:10-13"
+   },
+   {
+    "story": 16,
+    "npc": "lot",
+    "stage": "Captive",
+    "age": "Grown",
+    "mood": "Ashamed and grateful",
+    "recall": [
+     {
+      "if": "said:15:careful",
+      "text": "You warned me to be careful near Sodom, {name}. I moved right into it. And now look."
+     },
+     {
+      "if": "said:15:ask",
+      "text": "You asked if I’d asked God which way to go. I never did, {name}."
+     }
+    ],
+    "open": [
+     "{name}?! You came with Uncle Abram? You came for me?"
+    ],
+    "topics": [
+     {
+      "q": "Are you hurt?",
+      "a": [
+       "Bruised. Tied up for days. They took everything I had.",
+       "I chose the best land and lost it all in one raid. And the uncle I left behind came to get me."
+      ]
+     },
+     {
+      "q": "What will you do now?",
+      "a": [
+       "Go home, I suppose. Back to Sodom.",
+       "…I know. I know what you’re thinking. It’s just, my family is there now."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Lot rubs the rope marks on his wrists.",
+     "options": [
+      {
+       "id": "grace",
+       "text": "Your uncle’s love is like God’s.",
+       "reply": "Coming after someone who walked away from you… yes. That’s what God is like, isn’t it?"
+      },
+      {
+       "id": "leave",
+       "text": "Maybe don’t go back to Sodom.",
+       "reply": "Maybe. I’ll think about it. I really will."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s thank God you’re free.",
+       "reply": "Thank You, God, for my uncle, and for sending him. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🪢",
+     "title": "He came after me",
+     "text": "Lot chose the best land and lost it all. The uncle he left behind came after him in the night."
+    },
+    "ref": "Gen 14:12-16"
+   },
+   {
+    "story": 22,
+    "npc": "lot",
+    "stage": "The last night in Sodom",
+    "age": "Older now",
+    "mood": "Afraid, and slow to leave",
+    "recall": [
+     {
+      "if": "said:16:leave",
+      "text": "You told me not to go back to Sodom, {name}. I went back anyway. I wish I hadn’t."
+     },
+     {
+      "if": "said:16:grace",
+      "text": "You said Uncle Abram’s love was like God’s, {name}. Tonight God has sent angels. Again, mercy."
+     }
+    ],
+    "open": [
+     "{name}, these two strangers… they are angels. And they say this city will not see another sunset."
+    ],
+    "topics": [
+     {
+      "q": "Why is it so hard to leave?",
+      "a": [
+       "Everything I built is here. My house, my seat at the gate, my daughters’ futures.",
+       "I chose this place one choice at a time: near Sodom, then into Sodom, then the gate of Sodom."
+      ]
+     },
+     {
+      "q": "Will your family come?",
+      "a": [
+       "My sons-in-law laughed at me. My wife keeps saying we need more time.",
+       "Pray they come, {name}. Pray I don’t linger."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Lot glances back at his house in the grey dawn.",
+     "options": [
+      {
+       "id": "go",
+       "text": "Go now. Don’t look back.",
+       "reply": "Yes. Yes. Take my hand if I stop, {name}."
+      },
+      {
+       "id": "mercy",
+       "text": "God is being merciful to you.",
+       "reply": "He is. More than I deserve. He keeps pulling me out."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray as we run.",
+       "reply": "LORD, be merciful. Get us out. Amen!",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🧂",
+     "title": "One choice at a time",
+     "text": "Lot said he got into Sodom one choice at a time. God pulled him out by the hand, because He remembered Abraham."
+    },
+    "ref": "Gen 19"
+   }
+  ]
+ },
+ {
+  "id": "hagar",
+  "name": "Hagar",
+  "icon": "👁️",
+  "title": "Seen by God",
+  "testament": "OT",
+  "tagline": "An Egyptian servant, twice alone in the desert, who met the God who sees and hears.",
+  "look": {
+   "robe": "#c98a4a",
+   "sash": "#6a3a2a",
+   "hair": "#1e140e",
+   "skin": "#9a6440",
+   "head": "veil",
+   "headColor": "#e8a86a"
+  },
+  "chapters": [
+   {
+    "story": 19,
+    "npc": "hagar",
+    "stage": "In the wilderness again",
+    "age": "A mother",
+    "mood": "Exhausted and afraid",
+    "open": [
+     "You’re out here too? I thought there was no one in this whole desert but me and my boy."
+    ],
+    "topics": [
+     {
+      "q": "How did you end up here?",
+      "a": [
+       "I was Sarah’s servant from Egypt. There was jealousy and hurt in that camp, some of it my own doing.",
+       "Now Abraham has sent us away with bread and one skin of water. And the water is nearly gone."
+      ]
+     },
+     {
+      "q": "Have you been here before?",
+      "a": [
+       "Once, years ago. I ran away, and the angel of the LORD found me by a spring.",
+       "I gave Him a name that day: “Thou God seest me.” I wonder if He still does."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Hagar pulls Ishmael close, shading his face from the sun.",
+     "options": [
+      {
+       "id": "seen",
+       "text": "He still sees you.",
+       "reply": "Do you think so? …Then let Him see us now. Please."
+      },
+      {
+       "id": "help",
+       "text": "I’ll help you look for water.",
+       "reply": "Thank you. I can’t carry him and search at the same time."
+      },
+      {
+       "id": "pray",
+       "text": "Can we pray together?",
+       "reply": "I don’t know Abraham’s words. Will you say it? …God who sees, see us. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "👁️",
+     "title": "Thou God seest me",
+     "text": "Hagar named God “Thou God seest me.” In the desert again, He heard her son under a bush and showed her a well."
+    },
+    "ref": "Gen 16; 21:8-21"
+   }
+  ]
+ },
+ {
+  "id": "isaac",
+  "name": "Isaac",
+  "icon": "😄",
+  "title": "The son of laughter",
+  "testament": "OT",
+  "tagline": "The child of the promise, who climbed Moriah with his father and grew into a quiet man of wells and prayer.",
+  "look": {
+   "robe": "#e8d39a",
+   "sash": "#5d7fb0",
+   "hair": "#3b2a1e",
+   "beard": true
+  },
+  "chapters": [
+   {
+    "story": 23,
+    "stage": "A baby named Laughter"
+   },
+   {
+    "story": 24,
+    "npc": "isaac",
+    "stage": "Climbing Moriah",
+    "age": "A young man",
+    "mood": "Trusting, with questions",
+    "open": [
+     "Hello, {name}. Father is very quiet this morning. He keeps looking at me and then at the sky."
+    ],
+    "topics": [
+     {
+      "q": "Do you know where you’re going?",
+      "a": [
+       "A mountain in Moriah, to worship. Father says God will show us which one.",
+       "We have the wood and the fire and the knife. But no lamb. I keep wondering about that."
+      ]
+     },
+     {
+      "q": "What is your father like?",
+      "a": [
+       "He laughs when he tells me how I was born. He says I’m proof that nothing is too hard for God.",
+       "I trust him. And he trusts God. So I suppose I trust God too."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Isaac shoulders a bundle of wood.",
+     "options": [
+      {
+       "id": "trust",
+       "text": "Your father trusts God, and so can you.",
+       "reply": "I will. Whatever happens on that mountain."
+      },
+      {
+       "id": "lamb",
+       "text": "God will provide the lamb.",
+       "reply": "That’s what Father says too. You sound just like him."
+      },
+      {
+       "id": "pray",
+       "text": "Let’s pray for your father.",
+       "reply": "God, give my father strength today. He looks so tired. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "🪵",
+     "title": "So I trust God too",
+     "text": "Isaac carried the wood up Moriah. He said he trusted his father, and his father trusted God, so he trusted God too."
+    },
+    "ref": "Gen 22"
+   },
+   {
+    "story": 25,
+    "npc": "isaac",
+    "stage": "Losing his mother",
+    "age": "37 years old",
+    "mood": "Quiet in grief",
+    "recall": [
+     {
+      "if": "said:24:lamb",
+      "text": "You told me God would provide the lamb, {name}. He did. I hold on to that today."
+     },
+     {
+      "if": "met:24",
+      "text": "You climbed Moriah with us, {name}. I haven’t forgotten."
+     }
+    ],
+    "open": [
+     "{name}. Mother is gone. The tent feels so empty."
+    ],
+    "topics": [
+     {
+      "q": "What do you remember about her?",
+      "a": [
+       "Her laugh. She said I was named after it.",
+       "She used to say, “God made me laugh, and then He gave me you.”"
+      ]
+     },
+     {
+      "q": "How is your father?",
+      "a": [
+       "He is trying to be strong, but I hear him weeping at night.",
+       "He’s going to buy a cave so she can rest in the land God promised us."
+      ]
+     }
+    ],
+    "respond": {
+     "prompt": "Isaac sits in the doorway of his mother’s tent.",
+     "options": [
+      {
+       "id": "sit",
+       "text": "I’ll sit with you.",
+       "reply": "Thank you. I don’t need words. Just company."
+      },
+      {
+       "id": "laugh",
+       "text": "Her laughter lives on in you.",
+       "reply": "…That’s a kind thing to say. I hope so."
+      },
+      {
+       "id": "pray",
+       "text": "Can we pray?",
+       "reply": "Yes. LORD, comfort my father. Comfort me. Amen.",
+       "pray": true
+      }
+     ]
+    },
+    "keepsake": {
+     "icon": "⛺",
+     "title": "Her laugh",
+     "text": "Isaac remembered his mother’s laugh. She said God made her laugh, and then He gave her Isaac."
+    },
+    "ref": "Gen 23; 24:67"
+   },
+   {
+    "story": 26,
+    "stage": "Comforted by Rebekah"
+   },
+   {
+    "story": 27,
+    "stage": "Father of twins"
+   },
+   {
+    "story": 28,
+    "stage": "Digging the wells"
+   },
+   {
+    "story": 29,
+    "stage": "The blessing"
    }
   ]
  },

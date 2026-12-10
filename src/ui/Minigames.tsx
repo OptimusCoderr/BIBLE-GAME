@@ -15,6 +15,8 @@ export function Minigame({ step, done }: { step: Step; done: () => void }) {
   }
 }
 
+const TIMING_LOOK: Record<string, [string, string]> = { sling: ['🪨', 'Release the sling!'], wrestle: ['✊', 'Hold on!'], arrow: ['🏹', 'Loose the arrow!'], stone: ['🪨', 'Heave!'] };
+
 /** Timing challenge (sling, trumpet blast …): stop the marker inside the golden zone. */
 function Timing({ step, done }: { step: Step; done: () => void }) {
   const rounds = step.rounds ?? 1;
@@ -55,10 +57,10 @@ function Timing({ step, done }: { step: Step; done: () => void }) {
       <p>{msg}</p>
       <div className="timing-bar">
         <div className="zone" style={{ left: `${(0.5 - zone / 2) * 100}%`, width: `${zone * 100}%` }} />
-        <div className="marker" style={{ left: `${pos.current * 100}%` }}>{step.theme === 'sling' ? '🪨' : '◆'}</div>
+        <div className="marker" style={{ left: `${pos.current * 100}%` }}>{TIMING_LOOK[step.theme ?? '']?.[0] ?? '◆'}</div>
       </div>
       <div className="muted small">{hits}/{rounds}</div>
-      <button className="btn primary big" onClick={release}>{step.theme === 'sling' ? 'Release the sling!' : 'Now!'}</button>
+      <button className="btn primary big" onClick={release}>{TIMING_LOOK[step.theme ?? '']?.[1] ?? 'Now!'}</button>
     </div>
   );
 }

@@ -1,0 +1,682 @@
+{
+ "id": 22,
+ "environment": "city",
+ "timeOfDay": "dusk",
+ "mood": "tension",
+ "spawn": [
+  0,
+  26
+ ],
+ "worldRadius": 54,
+ "characters": [
+  "Lot",
+  "Lot’s wife",
+  "Lot’s daughters",
+  "Two angels"
+ ],
+ "summary": "Two angels come to Sodom at evening. Welcome them with Lot, warn his family, and run with them toward Zoar at dawn, and don’t look back.",
+ "narration": [
+  "Lot had moved closer and closer to Sodom, until he lived inside its walls and sat in its gate.",
+  "The city was full of wickedness. Abraham had prayed for it, but not even ten righteous people could be found.",
+  "Now, as the sun goes down, two strangers walk through the gate. They are angels, sent to bring Lot out."
+ ],
+ "keyVerse": {
+  "text": "Remember Lot’s wife.",
+  "ref": "Luke 17:32"
+ },
+ "lesson": "God is merciful: He pulled Lot out by the hand even while he lingered. When God calls us away from sin, we go forward with Him and don’t keep looking back at what we left.",
+ "props": [
+  {
+   "type": "gate",
+   "pos": [
+    0,
+    10
+   ]
+  },
+  {
+   "type": "wall",
+   "pos": [
+    -8,
+    10
+   ]
+  },
+  {
+   "type": "wall",
+   "pos": [
+    8,
+    10
+   ]
+  },
+  {
+   "type": "house",
+   "pos": [
+    -10,
+    0
+   ],
+   "rot": 1.2
+  },
+  {
+   "type": "house",
+   "pos": [
+    10,
+    -2
+   ],
+   "rot": -1.0
+  },
+  {
+   "type": "house",
+   "pos": [
+    -4,
+    -14
+   ]
+  },
+  {
+   "type": "house",
+   "pos": [
+    12,
+    -16
+   ],
+   "rot": -0.4
+  },
+  {
+   "type": "house",
+   "pos": [
+    -18,
+    -12
+   ],
+   "rot": 0.7
+  },
+  {
+   "type": "table",
+   "pos": [
+    -6,
+    2
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -6,
+    2
+   ],
+   "showWhen": "guests&!fed"
+  },
+  {
+   "type": "statue",
+   "pos": [
+    4,
+    -6
+   ]
+  },
+  {
+   "type": "banner",
+   "pos": [
+    -3,
+    8
+   ]
+  },
+  {
+   "type": "fireRain",
+   "pos": [
+    0,
+    -10
+   ],
+   "showWhen": "fire"
+  },
+  {
+   "type": "cloud",
+   "pos": [
+    0,
+    -12
+   ],
+   "y": 22,
+   "showWhen": "fire"
+  },
+  {
+   "type": "saltPillar",
+   "pos": [
+    2,
+    32
+   ],
+   "showWhen": "salt"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    32
+   ],
+   "showWhen": "run&!salt"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    44
+   ],
+   "showWhen": "salt&!zoar"
+  },
+  {
+   "type": "house",
+   "pos": [
+    -6,
+    50
+   ],
+   "scale": 0.7
+  },
+  {
+   "type": "house",
+   "pos": [
+    6,
+    52
+   ],
+   "scale": 0.7
+  }
+ ],
+ "npcs": [
+  {
+   "id": "lot",
+   "name": "Lot",
+   "pos": [
+    3,
+    12.5
+   ],
+   "rot": 3.1,
+   "look": {
+    "robe": "#8a9a5a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "!run"
+  },
+  {
+   "id": "angel1",
+   "name": "Angel",
+   "pos": [
+    -1,
+    14
+   ],
+   "look": {
+    "robe": "#fbf6ea",
+    "sash": "#e8d39a",
+    "hair": "#c9a15e",
+    "glow": true
+   },
+   "showWhen": "!run"
+  },
+  {
+   "id": "angel2",
+   "name": "Angel",
+   "pos": [
+    1,
+    15
+   ],
+   "look": {
+    "robe": "#fbf6ea",
+    "sash": "#e8d39a",
+    "hair": "#c9a15e",
+    "glow": true
+   },
+   "showWhen": "!run"
+  },
+  {
+   "id": "wife",
+   "name": "Lot’s wife",
+   "pos": [
+    -8,
+    4
+   ],
+   "look": {
+    "robe": "#8a6a9a",
+    "sash": "#c9a14e",
+    "hair": "#3b2a1e",
+    "head": "veil",
+    "headColor": "#d8c8e0"
+   },
+   "showWhen": "!run"
+  },
+  {
+   "id": "daughter1",
+   "name": "Lot’s daughter",
+   "pos": [
+    -12,
+    5
+   ],
+   "look": {
+    "robe": "#c97a6a",
+    "sash": "#efe3c8",
+    "hair": "#2b1d14",
+    "head": "veil",
+    "headColor": "#efe3c8",
+    "scale": 0.9
+   },
+   "showWhen": "!run"
+  },
+  {
+   "id": "sonInLaw",
+   "name": "Lot’s son-in-law",
+   "pos": [
+    12,
+    -10
+   ],
+   "look": {
+    "robe": "#a8503a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8c09a"
+   },
+   "showWhen": "!run"
+  },
+  {
+   "id": "lotRun",
+   "name": "Lot",
+   "pos": [
+    -2,
+    40
+   ],
+   "look": {
+    "robe": "#8a9a5a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   },
+   "showWhen": "zoar"
+  },
+  {
+   "id": "angelRun",
+   "name": "Angel",
+   "pos": [
+    2,
+    26
+   ],
+   "look": {
+    "robe": "#fbf6ea",
+    "sash": "#e8d39a",
+    "hair": "#c9a15e",
+    "glow": true
+   },
+   "showWhen": "run&!salt"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Strangers at the Gate",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "lot",
+     "text": "Talk to Lot at the city gate",
+     "setFlags": [
+      "guests"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And there came two angels to Sodom at even; and Lot sat in the gate of Sodom: and Lot seeing them rose up to meet them. (Genesis 19:1)"
+      },
+      {
+       "who": "Lot",
+       "text": "My lords, please, don’t stay in the street tonight. This city is not safe after dark. Come to my house."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Fetch bread for the guests",
+     "item": "bread",
+     "count": 3,
+     "spawns": [
+      [
+       -14,
+       4
+      ],
+      [
+       -12,
+       -4
+      ],
+      [
+       -16,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Set the table in Lot’s house",
+     "pos": [
+      -6,
+      2
+     ],
+     "radius": 3,
+     "setFlags": [
+      "fed"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he made them a feast, and did bake unleavened bread, and they did eat. (Genesis 19:3)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "angel1",
+     "text": "Talk to the angels",
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Outside, angry men of the city surround the house and bang on the door. But the angels pull Lot inside and strike the men at the door with blindness, so they cannot find it (Genesis 19:10-11)."
+      },
+      {
+       "who": "Scripture",
+       "text": "Hast thou here any besides? son in law, and thy sons, and thy daughters… bring them out of this place: For we will destroy this place. (Genesis 19:12-13)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "A Warning",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "sonInLaw",
+     "text": "Warn Lot’s sons-in-law",
+     "lines": [
+      {
+       "who": "Lot",
+       "text": "Up, get you out of this place; for the LORD will destroy this city!"
+      },
+      {
+       "who": "Lot’s son-in-law",
+       "text": "Ha! Destroy Sodom? Lot, you’re joking. Go to bed, old man."
+      },
+      {
+       "who": "Scripture",
+       "text": "But he seemed as one that mocked unto his sons in law. (Genesis 19:14)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "wife",
+     "text": "Talk to Lot’s wife",
+     "lines": [
+      {
+       "who": "Lot’s wife",
+       "text": "Leave? Everything we have is here. Our house, our friends, our daughters’ weddings…"
+      },
+      {
+       "who": "Lot’s wife",
+       "text": "Surely there’s time to pack. Surely we don’t have to go right now."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "angel2",
+     "text": "Talk to the angels at dawn",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And when the morning arose, then the angels hastened Lot, saying, Arise, take thy wife, and thy two daughters, which are here; lest thou be consumed. (Genesis 19:15)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two daughters; the LORD being merciful unto him. (Genesis 19:16)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Lingering",
+     "prompt": "Lot lingered, and the angels took his hand. What does that show?",
+     "options": [
+      {
+       "text": "God was merciful, pulling Lot out even when he was slow",
+       "correct": true,
+       "reply": "“The LORD being merciful unto him” (Genesis 19:16). God’s mercy took Lot by the hand."
+      },
+      {
+       "text": "God didn’t care if Lot stayed",
+       "reply": "God cared so much He sent angels to pull Lot out by the hand."
+      },
+      {
+       "text": "Lot was very brave",
+       "reply": "Lot lingered. It was God’s mercy, not Lot’s bravery, that saved him."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Don’t Look Back",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Run out through the gate!",
+     "pos": [
+      0,
+      18
+     ],
+     "radius": 4,
+     "setFlags": [
+      "run"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Escape for thy life; look not behind thee, neither stay thou in all the plain; escape to the mountain, lest thou be consumed. (Genesis 19:17)"
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Keep running toward Zoar",
+     "pos": [
+      0,
+      32
+     ],
+     "radius": 4,
+     "setFlags": [
+      "fire"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Then the LORD rained upon Sodom and upon Gomorrah brimstone and fire from the LORD out of heaven. (Genesis 19:24)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Behind you",
+     "prompt": "Behind you there is roaring and a terrible light. What do you do?",
+     "options": [
+      {
+       "text": "Keep going forward with God and don’t look back",
+       "correct": true,
+       "reply": "God had said, “Look not behind thee.” His way forward is the safe way."
+      },
+      {
+       "text": "Turn around for one last look",
+       "reply": "That is exactly what Lot’s wife did. Read on…"
+      },
+      {
+       "text": "Go back for your belongings",
+       "reply": "Nothing back there is worth your life. Keep going!"
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Lot’s wife",
+     "label": "Look",
+     "pos": [
+      2,
+      32
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "salt"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "But his wife looked back from behind him, and she became a pillar of salt. (Genesis 19:26)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Her heart was still in Sodom. She looked back at what she loved more than God’s rescue."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Reach the little city of Zoar",
+     "pos": [
+      0,
+      44
+     ],
+     "radius": 4,
+     "setFlags": [
+      "zoar"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "The sun was risen upon the earth when Lot entered into Zoar. (Genesis 19:23)"
+      },
+      {
+       "who": "Scripture",
+       "text": "God remembered Abraham, and sent Lot out of the midst of the overthrow. (Genesis 19:29)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "lotRun",
+     "text": "Talk to Lot",
+     "lines": [
+      {
+       "who": "Lot",
+       "text": "I chose that green plain because it looked like the garden of the LORD. I lost almost everything there."
+      },
+      {
+       "who": "Lot",
+       "text": "But God remembered Abraham’s prayers for me. He pulled me out by the hand. Remember that."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Remember Lot’s wife.",
+      "ref": "Luke 17:32"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who came to Sodom at evening?",
+   "options": [
+    "Two angels",
+    "Abraham",
+    "Three kings",
+    "Melchizedek"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 19:1."
+  },
+  {
+   "q": "What did the angels tell Lot’s family?",
+   "options": [
+    "Stay inside",
+    "Escape and look not behind thee",
+    "Build an ark",
+    "Go to Egypt"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 19:17."
+  },
+  {
+   "q": "What happened to Lot’s wife when she looked back?",
+   "options": [
+    "She fell asleep",
+    "She became a pillar of salt",
+    "She ran home",
+    "Nothing"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 19:26."
+  },
+  {
+   "q": "What did Lot’s sons-in-law think when he warned them?",
+   "options": [
+    "That he was mocking (joking)",
+    "That he was wise",
+    "That he was an angel",
+    "That he was rich"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 19:14."
+  },
+  {
+   "q": "When Lot lingered, what did the angels do?",
+   "options": [
+    "Left without him",
+    "Took him by the hand",
+    "Got angry",
+    "Rang a bell"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "“The LORD being merciful unto him” (Genesis 19:16)."
+  },
+  {
+   "q": "To which small city did Lot escape?",
+   "options": [
+    "Zoar",
+    "Salem",
+    "Bethel",
+    "Hebron"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "Genesis 19:22-23."
+  },
+  {
+   "q": "Why did God send Lot out of the overthrow?",
+   "options": [
+    "He remembered Abraham",
+    "Lot was perfect",
+    "Lot paid the angels",
+    "By accident"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "Genesis 19:29."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "Remember Lot’s Wife"
+ }
+}
