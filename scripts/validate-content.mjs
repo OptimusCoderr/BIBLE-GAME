@@ -44,5 +44,24 @@ for (const f of files) {
   for (const sec of s.secrets ?? []) if (byId.get(sec.discovers)?.tier !== 'hidden') err(id, `secret discovers ${sec.discovers}, which is not a hidden story`);
   if (s.unlockAfter && !new RegExp(`${id}:\\s*\\[${s.unlockAfter.join(',\\s*')}\\]`).test(contentTs)) err(id, `unlockAfter ${JSON.stringify(s.unlockAfter)} must be mirrored in unlockOverrides in src/game/content.ts`);
 }
+// key figures: every playable chapter must point at a real NPC, and talks need content
+const figures = JSON.parse(fs.readFileSync(new URL('figures.json', root)));
+const loaded = new Map(files.map((f) => { const j = JSON.parse(fs.readFileSync(new URL(f, dir))); return [j.id, j]; }));
+const recallRe = /^(met:\d+|said:\d+:[a-z]+)$/;
+for (const fg of figures) {
+  for (const c of fg.chapters) {
+    const at = `figure ${fg.id} chapter ${c.story}`;
+    if (!byId.has(c.story)) errors.push(`${at}: story not in catalog`);
+    if (!c.stage) errors.push(`${at}: missing stage`);
+    if (c.npc) {
+      const st = loaded.get(c.story);
+      if (!st) errors.push(`${at}: has a talk but the story is not playable`);
+      else if (!(st.npcs ?? []).some((n) => n.id === c.npc)) errors.push(`${at}: npc "${c.npc}" not in story`);
+      if (!c.open?.length || !c.topics?.length || !c.respond?.options?.length || !c.keepsake) errors.push(`${at}: talk needs open, topics, respond and keepsake`);
+      for (const r of c.recall ?? []) if (!recallRe.test(r.if)) errors.push(`${at}: bad recall condition ${r.if}`);
+    }
+    if (c.as && !c.keepsake) errors.push(`${at}: "as" chapter needs a keepsake`);
+  }
+}
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-console.log(`content ok: ${files.length} playable stories, ${catalog.length} in catalog`);
+console.log(`content ok: ${files.length} playable stories, ${catalog.length} in catalog, ${figures.length} key figures`);

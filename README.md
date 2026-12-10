@@ -45,6 +45,18 @@ Scripture quotations are from the King James Version (public domain). Narration 
 - **You:** jump (Space or the ⤒ button) and use emotes (wave 👋, pray 🙏, cheer 🎉 with keys 1-3 or the side buttons). Running kicks up dust and widens the camera view, wading makes splashes, and the camera pulls in when a tree is in the way.
 - **Effects:** a shared particle and emoji pool, `fx.burst()` and `fx.emoji()` in `src/three/fx.tsx`.
 
+## Walk with them: key figures across their lives
+
+The people of the Bible are characters you come back to again and again as their lives unfold (`src/content/figures.json`, `src/game/figures.ts`).
+
+- **Life paths:** 17 key figures (Adam, Eve, Noah, Abraham, Sarah, Rebekah, David, Joseph, Moses, Ruth, Samuel, Elijah, Esther, Daniel, Mary, Peter and Paul). Each has a chain of life chapters mapped to catalog stories, from youth to old age.
+- **Heart-to-hearts:** in a playable chapter, a figure shows 💛 over their head. Walk up and choose **💛 Sit with them** (or tap them) for an unhurried conversation about where they are in life. You ask questions, then say something from your heart: encourage them, stay with them, or pray together.
+- **They remember you:** your words are saved. Years later in the story they recall them. Sarah remembers you told her “God sees you”; Noah remembers the peg you hammered. People you've met before cheer and greet you by name.
+- **Bonds and journal:** each talk adds a keepsake memory to your journal and grows your friendship (Stranger → Beloved friend). Chapters where you play *as* the figure (David and Goliath) also add a memory.
+- **The 💛 Lives screen:** a timeline of each person's whole life. It shows the memories you made together and what you said, lets you replay chapters, and lists the chapters still to come.
+
+Conversations are imagined and labelled as such. They stay within the Bible text, and any words in quotation marks are KJV. To add a talk to a new story, add a chapter with `npc`, `open`, `topics`, `respond` and `keepsake` to the figure in `figures.json`. `npm run validate` checks that it points at a real NPC.
+
 ## Adding a story
 
 1. Create `src/content/stories/<id>.json` (copy a similar story). The `id` must match the catalog number.

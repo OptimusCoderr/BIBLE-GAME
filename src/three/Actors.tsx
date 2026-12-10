@@ -7,10 +7,11 @@ import { Animal } from './Animal';
 import { Label } from './Label';
 import { heightAt, type EnvKit } from './environments';
 import { world } from './world';
-import {currentStep, flagTest, openUiStep, useScene, type Item} from '../game/scene';
+import {currentStep, flagTest, openUiStep, useScene, type Item, type Near} from '../game/scene';
+import { figureForNpc, fillName, metBefore } from '../game/figures';
 import { player } from './player';
 import { useGame } from '../game/store';
-import { input } from '../game/input';
+import { input, npcCue } from '../game/input';
 import { fun, sfx } from '../game/audio';
 import { fx } from './fx';
 
@@ -40,6 +41,11 @@ function Npc({ npc, kit, highlight, phase }: { npc: NpcDef; kit: EnvKit; highlig
   const [say, setSay] = useState('');
   const sayTimer = useRef<number | undefined>(undefined);
   const pose = useMemo(() => () => ({ emote: em.current.name, emoteT: em.current.t }), []);
+  const storyId = useScene((st) => st.story?.id ?? 0);
+  const fig = useMemo(() => figureForNpc(storyId, npc.id), [storyId, npc.id]);
+  const bond = useGame((st) => (fig ? st.bonds[fig.figure.id] : undefined));
+  const talked = !!fig && !!bond?.met.includes(storyId);
+  const lastCue = useRef(npcCue.at);
   useEffect(() => () => window.clearTimeout(sayTimer.current), []);
   const speak = (text: string) => {
     setSay(text);
@@ -49,15 +55,18 @@ function Npc({ npc, kit, highlight, phase }: { npc: NpcDef; kit: EnvKit; highlig
   useFrame((_, dt) => {
     if (!g.current) return;
     g.current.position.set(npc.pos[0], gy(kit, npc.pos[0], npc.pos[1]), npc.pos[1]);
-    if (em.current.name) { em.current.t += dt; if (em.current.t > 1.8) em.current.name = ''; }
+    if (npcCue.at !== lastCue.current) { lastCue.current = npcCue.at; if (npcCue.id === npc.id && npcCue.name) em.current = { name: npcCue.name as 'wave', t: 0 }; }
+    if (em.current.name) { em.current.t += dt; if (em.current.t > (em.current.name === ('pray' as string) ? 3.5 : 1.8)) em.current.name = ''; }
     if (lying || !body.current) return;
     const dx = player.pos.x - npc.pos[0], dz = player.pos.z - npc.pos[1];
     const pd = Math.hypot(dx, dz);
     // wave hello the first time the player comes close
     if (pd < 5.5 && !greeted.current && !useScene.getState().overlay) {
       greeted.current = true;
-      em.current = { name: 'wave', t: 0 };
-      fx.emoji('👋', npc.pos[0], gy(kit, npc.pos[0], npc.pos[1]) + 2.9 * (npc.look.scale ?? 1), npc.pos[1]);
+      const known = fig && metBefore(fig.figure, storyId, useGame.getState().bonds[fig.figure.id]);
+      em.current = { name: known ? 'cheer' : 'wave', t: 0 };
+      fx.emoji(known ? '💛' : '👋', npc.pos[0], gy(kit, npc.pos[0], npc.pos[1]) + 2.9 * (npc.look.scale ?? 1), npc.pos[1]);
+      if (known) { speak(fillName(['{name}! You came back!', 'It’s you, {name}! My old friend!', '{name}! I hoped I’d see you again.'][Math.floor(Math.random() * 3)], useGame.getState().profile.name)); fun('pop', 1.2); }
     }
     if (pd > 14) greeted.current = false;
     const want = pd < 7 ? Math.atan2(dx, dz) : npc.rot ?? 0;
@@ -74,6 +83,7 @@ function Npc({ npc, kit, highlight, phase }: { npc: NpcDef; kit: EnvKit; highlig
     if (highlight && s.near) { sfx('click'); s.near.action(); return; }
     if (lying) return;
     em.current = { name: Math.random() < 0.3 ? 'cheer' : 'wave', t: 0 };
+    if (fig && !highlight && Math.hypot(player.pos.x - npc.pos[0], player.pos.z - npc.pos[1]) < 9) { s.setOverlay({ kind: 'heart', figure: fig.figure.id, story: storyId }); return; }
     speak(highlight ? 'Come closer, I have something to tell you.' : GREETINGS[Math.floor(Math.random() * GREETINGS.length)]);
     fun('pop', 0.8);
   };
@@ -83,7 +93,7 @@ function Npc({ npc, kit, highlight, phase }: { npc: NpcDef; kit: EnvKit; highlig
       <group ref={body} rotation={lying ? [-Math.PI / 2, npc.rot ?? 0, 0] : [0, npc.rot ?? 0, 0]} position-y={lying ? 0.4 * s : 0}>
         <Character look={npc.look} phase={phase} pose={pose} />
       </group>
-      {!lying && <Label text={say ? `“${say}”` : npc.name} y={2.55 * s + 0.2} size={say ? 1 : 0.9} bg={say ? 'rgba(255,250,235,0.92)' : undefined} color={say ? '#3a2614' : undefined} />}
+      {!lying && <Label text={say ? `“${say}”` : fig && !talked ? `💛 ${npc.name}` : npc.name} y={2.55 * s + 0.2} size={say ? 1 : 0.9} bg={say ? 'rgba(255,250,235,0.92)' : undefined} color={say ? '#3a2614' : undefined} />}
       {highlight && <Bubble y={2.55 * s + 0.9} />}
     </group>
   );
@@ -272,22 +282,25 @@ export function Director() {
       }
     }
 
+    let want: Near | null | undefined;
+    let settling = false;
+    const setNear = (n: Near | null) => { want = n; };
     const step = currentStep(s);
-    if (!step) return;
+    stepNear: if (step) {
     const key = `${s.questIdx}:${s.stepIdx}`;
     const r = step.radius ?? 2.2;
     // small delay after each step so the next one doesn't fire instantly
-    if (performance.now() - s.stepStartedAt < 400) return;
+    if (performance.now() - s.stepStartedAt < 400) { settling = true; break stepNear; }
     switch (step.type) {
       case 'talk': {
         const npc = s.content.npcs?.find((n) => n.id === step.npc);
-        if (npc && dist(npc.pos) < 2.8 + (npc.look.scale ?? 1)) s.setNear({ key: key + 'talk', label: `Talk to ${npc.name}`, action: () => s.trigger() });
-        else s.setNear(null);
+        if (npc && dist(npc.pos) < 2.8 + (npc.look.scale ?? 1)) setNear({ key: key + 'talk', label: `Talk to ${npc.name}`, action: () => s.trigger() });
+        else setNear(null);
         break;
       }
       case 'activate':
-        if (step.pos && dist(step.pos) < r) s.setNear({ key: key + 'act', label: step.label ?? 'Interact', action: () => s.trigger() });
-        else s.setNear(null);
+        if (step.pos && dist(step.pos) < r) setNear({ key: key + 'act', label: step.label ?? 'Interact', action: () => s.trigger() });
+        else setNear(null);
         break;
       case 'reach':
       case 'deliver':
@@ -298,10 +311,32 @@ export function Director() {
         break;
       default:
         if (step.pos) {
-          if (dist(step.pos) < r) s.setNear({ key: key + 'ui', label: step.label ?? 'Begin', action: () => openUiStep(step) });
-          else s.setNear(null);
+          if (dist(step.pos) < r) setNear({ key: key + 'ui', label: step.label ?? 'Begin', action: () => openUiStep(step) });
+          else setNear(null);
         }
     }
+    }
+    // with nothing else to do here, offer a heart-to-heart with a key figure nearby
+    const cur = s.near;
+    if (!settling && (want === null || (want === undefined && (!cur || cur.key.startsWith('heart:'))))) {
+      let best: { id: string; name: string; fig: string; pos: Vec2 } | null = null, bd = 3.4;
+      for (const n of s.content.npcs ?? []) {
+        if (n.pose === 'lying' || !flagTest(n.showWhen, s.flags)) continue;
+        if (step?.type === 'talk' && step.npc === n.id) continue; // the quest conversation comes first
+        const fc = s.story && figureForNpc(s.story.id, n.id);
+        if (!fc) continue;
+        const d = dist(n.pos);
+        if (d < bd) { bd = d; best = { id: n.id, name: n.name, fig: fc.figure.id, pos: n.pos }; }
+      }
+      if (best) {
+        const b = best;
+        want = { key: 'heart:' + b.id, label: `💛 Sit with ${b.name}`, action: () => {
+          player.yaw = Math.atan2(b.pos[0] - player.pos.x, b.pos[1] - player.pos.z);
+          useScene.getState().setOverlay({ kind: 'heart', figure: b.fig, story: s.story!.id });
+        } };
+      } else want = null;
+    }
+    if (want !== undefined) s.setNear(want);
   });
   return null;
 }

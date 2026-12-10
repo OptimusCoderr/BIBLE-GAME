@@ -26,3 +26,7 @@ export function keyAxis() {
 export const isTouch = () => typeof window !== 'undefined' && ('ontouchstart' in window || navigator.maxTouchPoints > 0);
 
 export function doEmote(name: 'wave' | 'pray' | 'cheer') { input.emote = { name, at: performance.now() }; }
+
+/** Asks an NPC to play an emote (used by heart-to-heart talks). */
+export const npcCue = { id: '', name: '' as '' | 'wave' | 'pray' | 'cheer', at: 0 };
+export function cueNpc(id: string, name: 'wave' | 'pray' | 'cheer') { npcCue.id = id; npcCue.name = name; npcCue.at = performance.now(); }

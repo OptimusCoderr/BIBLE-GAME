@@ -4,6 +4,7 @@ import { Toasts, Modal } from './common';
 import { Title } from './Title';
 import { MapScreen } from './MapScreen';
 import { Library } from './Library';
+import { Lives } from './Lives';
 import { Wardrobe } from './Wardrobe';
 import { SettingsScreen } from './Settings';
 import { byId, loadStory } from '../game/content';
@@ -12,7 +13,7 @@ import { startMusic, stopMusic, stopNarration } from '../game/audio';
 
 const Play = lazy(() => import('./Play'));
 
-export type Screen = 'title' | 'map' | 'library' | 'wardrobe' | 'settings' | 'play';
+export type Screen = 'title' | 'map' | 'library' | 'lives' | 'wardrobe' | 'settings' | 'play';
 
 export function App() {
   const [screen, setScreen] = useState<Screen>('title');
@@ -65,6 +66,7 @@ export function App() {
       {screen === 'title' && <Title onStart={() => go(created ? 'map' : 'wardrobe')} go={go} />}
       {screen === 'map' && <MapScreen go={go} play={startStory} />}
       {screen === 'library' && <Library go={go} play={startStory} />}
+      {screen === 'lives' && <Lives go={go} play={startStory} />}
       {screen === 'wardrobe' && <Wardrobe go={go} />}
       {screen === 'settings' && <SettingsScreen go={go} />}
       {screen === 'play' && (

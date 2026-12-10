@@ -1,11 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 import GameCanvas from '../three/GameCanvas';
-import {currentStep, useScene} from '../game/scene';
+import {currentStep, flagTest, useScene} from '../game/scene';
+import { figuresInStory } from '../game/figures';
 import { player } from '../three/player';
 import { objectivePos } from '../three/Actors';
 import { doEmote, input, isTouch } from '../game/input';
 import { Joystick } from './Joystick';
 import { Minigame } from './Minigames';
+import { HeartTalk } from './HeartTalk';
 import { narrate, sfx, startMusic, stopMusic, stopNarration, type Mood } from '../game/audio';
 import { eras, timeline } from '../game/content';
 import { useGame } from '../game/store';
@@ -103,6 +105,7 @@ function Overlays({ onExit, onPlay }: { onExit: () => void; onPlay: (id: number)
         </div></div>
       );
     case 'quiz': return <Quiz />;
+    case 'heart': return <HeartTalk figure={overlay.figure} story={overlay.story} />;
     case 'results': return <Results onExit={onExit} onPlay={onPlay} />;
     case 'pause':
       return (
@@ -238,8 +241,9 @@ function Results({ onExit, onPlay }: { onExit: () => void; onPlay: (id: number) 
   const story = useScene((s) => s.story)!;
   const content = useScene((s) => s.content)!;
   const found = useScene((s) => s.foundSecrets);
-  const { completed, discovered } = useGame();
+  const { completed, discovered, bonds } = useGame();
   if (overlay?.kind !== 'results') return null;
+  const waiting = figuresInStory(story.id).filter(({ figure, chapter }) => chapter.open && !bonds[figure.id]?.met.includes(story.id) && content.npcs?.some((n) => n.id === chapter.npc && flagTest(n.showWhen, useScene.getState().flags)));
   const stars = overlay.quiz === overlay.quizMax ? 3 : overlay.quiz >= overlay.quizMax / 2 ? 2 : 1;
   const next = timeline.find((s) => s.id !== story.id && storyStatus(s, completed, discovered) === 'unlocked');
   return (
@@ -249,6 +253,11 @@ function Results({ onExit, onPlay }: { onExit: () => void; onPlay: (id: number) 
       <div className="muted">Quiz {overlay.quiz}/{overlay.quizMax} · +{overlay.xp} XP{completed[story.id]?.plays > 1 ? ' (replay bonus)' : ''}</div>
       <div className="reward-card"><StoryCard s={story} status="completed" /><div><b>New scroll card:</b> {content.reward.card}<p className="lesson">💡 {content.lesson}</p></div></div>
       {overlay.gained.length > 0 && <ul className="gained">{overlay.gained.map((g) => <li key={g}>🎁 {g}</li>)}</ul>}
+      {waiting.map(({ figure, chapter }) => (
+        <button key={figure.id} className="btn choice heart-nudge" onClick={() => useScene.getState().setOverlay({ kind: 'heart', figure: figure.id, story: story.id })}>
+          💛 {figure.name} would love to talk with you before you go — <b>sit with {figure.name}</b>{chapter.stage ? <span className="muted small"> ({chapter.stage})</span> : null}
+        </button>
+      ))}
       {found.length > 0 && <div className="note">✨ You discovered {found.length} hidden stor{found.length > 1 ? 'ies' : 'y'} here!</div>}
       <div className="row center">
         <button className="btn ghost" onClick={onExit}>🗺️ Map</button>

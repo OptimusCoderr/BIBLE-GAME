@@ -4,6 +4,7 @@ import { create } from 'zustand';
 import type { CatalogEntry, Line, QuizQuestion, Step, StoryContent, Vec2 } from './types';
 import { sfx, narrate } from './audio';
 import { useGame } from './store';
+import { figuresInStory } from './figures';
 import { levelFromXp } from './progression';
 
 export interface Item { key: string; type: string; pos: Vec2; taken: boolean; follow: boolean }
@@ -16,6 +17,7 @@ export type Overlay =
   | { kind: 'quiz'; questions: QuizQuestion[] }
   | { kind: 'results'; quiz: number; quizMax: number; xp: number; gained: string[] }
   | { kind: 'pause' }
+  | { kind: 'heart'; figure: string; story: number }
   | null;
 
 export interface Near { label: string; key: string; action: () => void }
@@ -181,6 +183,7 @@ export const useScene = create<SceneState>()((set, get) => ({
     const quizXp = score * 15 + (score === max ? 25 : 0);
     const xp = s.sessionXp + quizXp + c.reward.xp;
     const gained = useGame.getState().completeStory(c.id, xp, score, max);
+    for (const { figure, chapter } of figuresInStory(c.id)) if (chapter.as) useGame.getState().grantKeepsake(figure.id, c.id);
     sfx('level');
     set({ finished: true, overlay: { kind: 'results', quiz: score, quizMax: max, xp, gained } });
   },

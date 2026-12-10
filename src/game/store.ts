@@ -4,6 +4,7 @@ import { OUTFITS, SKIN_TONES, HAIR_COLORS } from './outfits';
 import { levelFromXp } from './progression';
 import { ACHIEVEMENTS } from './achievements';
 import { byId } from './content';
+import { bondLevel, emptyBond, figureById, type Bond } from './figures';
 
 export interface Completion { at: number; quiz: number; quizMax: number; plays: number }
 
@@ -40,6 +41,11 @@ interface State {
   play: { date: string; seconds: number };
   settings: Settings;
   toasts: Toast[];
+  bonds: Record<string, Bond>;
+
+  /** Records a heart-to-heart with a figure; returns true if it was the first time in that chapter. */
+  recordTalk: (figure: string, story: number, said: string, prayed: boolean) => boolean;
+  grantKeepsake: (figure: string, story: number) => void;
 
   setProfile: (p: Partial<Profile>) => void;
   setSettings: (s: Partial<Settings>) => void;
@@ -68,6 +74,7 @@ const initial = {
   play: { date: today(), seconds: 0 },
   settings: { music: true, sfx: true, narration: false, quality: 'auto', breakEveryMin: 30, dailyLimitMin: 0, pin: '' } as Settings,
   toasts: [] as Toast[],
+  bonds: {} as Record<string, Bond>,
 };
 
 let toastId = 1;
@@ -119,6 +126,35 @@ export const useGame = create<State>()(
         const n = last === y ? count + 1 : 1;
         set({ streak: { last: t, count: n } });
         if (n > 1) get().toast({ icon: '🔥', title: `${n}-day streak!`, text: 'Welcome back, friend.' });
+      },
+      recordTalk: (fid, story, said, prayed) => {
+        const b = get().bonds[fid] ?? emptyBond();
+        const first = !b.met.includes(story);
+        const before = bondLevel(b.points).level;
+        const nb: Bond = {
+          points: b.points + (first ? 2 : 0) + (first && prayed ? 1 : 0),
+          met: first ? [...b.met, story] : b.met,
+          said: { ...b.said, [story]: said },
+          keepsakes: b.keepsakes.includes(story) ? b.keepsakes : [...b.keepsakes, story],
+        };
+        set((s) => ({ bonds: { ...s.bonds, [fid]: nb } }));
+        const f = figureById.get(fid);
+        if (first && f) {
+          const ch = f.chapters.find((c) => c.story === story);
+          get().toast({ icon: ch?.keepsake?.icon ?? '💛', title: `A memory with ${f.name}`, text: ch?.keepsake?.title });
+          const after = bondLevel(nb.points);
+          if (after.level > before) setTimeout(() => get().toast({ icon: '💛', title: `${f.name}: ${after.name}`, text: 'Your friendship has grown.' }), 1400);
+          get().addXp(20);
+        }
+        return first;
+      },
+      grantKeepsake: (fid, story) => {
+        const b = get().bonds[fid] ?? emptyBond();
+        if (b.keepsakes.includes(story)) return;
+        set((s) => ({ bonds: { ...s.bonds, [fid]: { ...b, points: b.points + 2, keepsakes: [...b.keepsakes, story] } } }));
+        const f = figureById.get(fid);
+        const ch = f?.chapters.find((c) => c.story === story);
+        if (f && ch?.keepsake) get().toast({ icon: ch.keepsake.icon, title: `A memory of ${f.name}`, text: ch.keepsake.title });
       },
       resetAll: () => set({ ...initial, toasts: [] }),
     }),
