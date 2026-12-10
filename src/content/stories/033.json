@@ -1,0 +1,518 @@
+{
+ "id": 33,
+ "environment": "plains",
+ "timeOfDay": "night",
+ "mood": "tension",
+ "spawn": [
+  0,
+  16
+ ],
+ "worldRadius": 48,
+ "characters": [
+  "Jacob",
+  "A mysterious man",
+  "Jacob’s family"
+ ],
+ "summary": "The night before he meets Esau, Jacob is alone by the river Jabbok. Someone wrestles with him until dawn, and Jacob comes away limping, blessed, and with a new name.",
+ "narration": [
+  "Jacob is almost home. But messengers have brought news: Esau is coming to meet him, with four hundred men.",
+  "Jacob is terrified. Twenty years ago Esau swore to kill him.",
+  "He has sent gifts ahead and his family across the river. Now he is alone in the dark."
+ ],
+ "keyVerse": {
+  "text": "I will not let thee go, except thou bless me.",
+  "ref": "Genesis 32:26"
+ },
+ "lesson": "Jacob had spent his life grabbing and scheming. That night God brought him to the end of his own strength, and he learned to cling to God for the blessing. God gave him a new name and a new walk.",
+ "props": [
+  {
+   "type": "river",
+   "pos": [
+    0,
+    -16
+   ],
+   "rot": 1.5708,
+   "kind": "wide"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -8
+   ],
+   "showWhen": "sent&!alone"
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    6,
+    4
+   ],
+   "showWhen": "!alone"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    10,
+    8
+   ],
+   "showWhen": "!alone"
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    -10,
+    6
+   ],
+   "showWhen": "!sent"
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    -14,
+    2
+   ],
+   "showWhen": "!sent"
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    -8,
+    -30
+   ],
+   "showWhen": "sent"
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    8,
+    -32
+   ],
+   "showWhen": "sent"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    0,
+    -34
+   ],
+   "showWhen": "sent"
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    4,
+    -30
+   ],
+   "showWhen": "sent"
+  },
+  {
+   "type": "light",
+   "pos": [
+    0,
+    -4
+   ],
+   "showWhen": "dawn"
+  },
+  {
+   "type": "rock",
+   "pos": [
+    -6,
+    -6
+   ]
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    14,
+    -4
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "jacob",
+   "name": "Jacob",
+   "pos": [
+    2,
+    8
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#5a4a3a",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   },
+   "showWhen": "!alone"
+  },
+  {
+   "id": "rachel",
+   "name": "Rachel",
+   "pos": [
+    -4,
+    8
+   ],
+   "look": {
+    "robe": "#d87a8a",
+    "sash": "#f2d16b",
+    "hair": "#2b1d14",
+    "head": "veil",
+    "headColor": "#f6e2e8",
+    "staff": true
+   },
+   "showWhen": "!sent"
+  },
+  {
+   "id": "leah",
+   "name": "Leah",
+   "pos": [
+    -7,
+    9
+   ],
+   "look": {
+    "robe": "#8a7ac0",
+    "sash": "#e8c46b",
+    "hair": "#3b2a1e",
+    "head": "veil",
+    "headColor": "#e6e0f2"
+   },
+   "showWhen": "!sent"
+  },
+  {
+   "id": "jacobAlone",
+   "name": "Jacob",
+   "pos": [
+    -2,
+    -5
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#5a4a3a",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   },
+   "showWhen": "alone"
+  },
+  {
+   "id": "stranger",
+   "name": "A mysterious man",
+   "pos": [
+    2,
+    -6
+   ],
+   "rot": -1.6,
+   "look": {
+    "robe": "#e8e4dc",
+    "sash": "#c9b48a",
+    "hair": "#4a3a2a",
+    "beard": true,
+    "glow": true
+   },
+   "showWhen": "alone&!dawn"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Afraid of Esau",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Then Jacob was greatly afraid and distressed. (Genesis 32:7)"
+      },
+      {
+       "who": "Jacob",
+       "text": "Four hundred men! He’s coming to finish what he promised twenty years ago."
+      },
+      {
+       "who": "Jacob",
+       "text": "I’ve sent him gifts: goats, sheep, camels, cattle, donkeys. Wave after wave. Maybe it will soften his heart."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Hear Jacob pray",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "I am not worthy of the least of all the mercies, and of all the truth, which thou hast shewed unto thy servant; for with my staff I passed over this Jordan; and now I am become two bands. (Genesis 32:10)"
+      },
+      {
+       "who": "Scripture",
+       "text": "Deliver me, I pray thee, from the hand of my brother, from the hand of Esau: for I fear him. (Genesis 32:11)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "rachel",
+     "text": "Help the family cross the ford",
+     "setFlags": [
+      "sent"
+     ],
+     "lines": [
+      {
+       "who": "Rachel",
+       "text": "Across the river in the dark? Hold Joseph’s hand. Careful on the stones!"
+      },
+      {
+       "who": "Narrator",
+       "text": "You help Leah, Rachel and all the children across the ford of Jabbok, with everything they own."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Return to Jacob at the ford",
+     "pos": [
+      0,
+      -8
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "alone"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Jacob was left alone; and there wrestled a man with him until the breaking of the day. (Genesis 32:24)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Until the Breaking of the Day",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "jacobAlone",
+     "text": "Stand by Jacob",
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "All night long, two shapes struggle on the riverbank. Jacob will not give up."
+      },
+      {
+       "who": "Jacob",
+       "text": "Who are you? …No. I won’t stop. I won’t!"
+      }
+     ]
+    },
+    {
+     "type": "timing",
+     "text": "Wrestle through the night",
+     "prompt": "Help Jacob hold on. Grip at just the right moment!",
+     "theme": "wrestle",
+     "rounds": 4,
+     "speed": 1.1,
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And when he saw that he prevailed not against him, he touched the hollow of his thigh; and the hollow of Jacob’s thigh was out of joint, as he wrestled with him. (Genesis 32:25)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "stranger",
+     "text": "Listen to the mysterious man",
+     "lines": [
+      {
+       "who": "A mysterious man",
+       "text": "Let me go, for the day breaketh."
+      },
+      {
+       "who": "Jacob",
+       "text": "I will not let thee go, except thou bless me."
+      },
+      {
+       "who": "A mysterious man",
+       "text": "What is thy name?"
+      },
+      {
+       "who": "Jacob",
+       "text": "Jacob."
+      },
+      {
+       "who": "Scripture",
+       "text": "Thy name shall be called no more Jacob, but Israel: for as a prince hast thou power with God and with men, and hast prevailed. (Genesis 32:28)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "A new name",
+     "prompt": "“Jacob” meant “heel-grabber.” Now God named him Israel. What changed?",
+     "options": [
+      {
+       "text": "He stopped grabbing for himself and clung to God for the blessing",
+       "correct": true,
+       "reply": "Jacob couldn’t win by his own strength any more. He held on to God, and God blessed him and gave him a new name."
+      },
+      {
+       "text": "He got stronger than God",
+       "reply": "God touched his hip and put it out of joint with one touch! Jacob prevailed by clinging, not by overpowering."
+      },
+      {
+       "text": "Nothing; it was just a dream",
+       "reply": "Jacob limped for the rest of his life. It was very real."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Peniel",
+   "steps": [
+    {
+     "type": "activate",
+     "text": "Watch the sun rise over the Jabbok",
+     "label": "Watch",
+     "pos": [
+      0,
+      -4
+     ],
+     "radius": 4,
+     "setFlags": [
+      "dawn"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Jacob called the name of the place Peniel: for I have seen God face to face, and my life is preserved. (Genesis 32:30)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And as he passed over Penuel the sun rose upon him, and he halted upon his thigh. (Genesis 32:31)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacobAlone",
+     "text": "Talk to Israel",
+     "lines": [
+      {
+       "who": "Jacob",
+       "text": "Israel. He called me Israel."
+      },
+      {
+       "who": "Jacob",
+       "text": "I’ll limp for the rest of my life. Every step will remind me: I can’t make it on my own strength. Only by holding on to Him."
+      },
+      {
+       "who": "Jacob",
+       "text": "Now, let’s go meet my brother."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "I will not let thee go, except thou bless me.",
+      "ref": "Genesis 32:26"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why was Jacob afraid?",
+   "options": [
+    "Esau was coming with 400 men",
+    "He was lost",
+    "A lion was near",
+    "He had no food"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 32:6-7."
+  },
+  {
+   "q": "How long did Jacob wrestle?",
+   "options": [
+    "An hour",
+    "Until the breaking of the day",
+    "Three days",
+    "A few minutes"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 32:24."
+  },
+  {
+   "q": "What new name did Jacob receive?",
+   "options": [
+    "Abraham",
+    "Israel",
+    "Peter",
+    "Joseph"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 32:28."
+  },
+  {
+   "q": "What did Jacob say he wouldn’t do until he was blessed?",
+   "options": [
+    "Eat",
+    "Let go",
+    "Cross the river",
+    "Sleep"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "“I will not let thee go, except thou bless me” (Genesis 32:26)."
+  },
+  {
+   "q": "What did Jacob name the place, and why?",
+   "options": [
+    "Bethel: house of God",
+    "Peniel: I have seen God face to face",
+    "Rehoboth: room",
+    "Zoar: little"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 32:30."
+  },
+  {
+   "q": "What happened to Jacob’s hip?",
+   "options": [
+    "Nothing",
+    "It was put out of joint, and he limped",
+    "It was healed",
+    "He hurt it falling"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 32:25, 31."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "Israel"
+ }
+}

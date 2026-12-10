@@ -1,0 +1,548 @@
+{
+ "id": 34,
+ "environment": "plains",
+ "timeOfDay": "dawn",
+ "spawn": [
+  0,
+  18
+ ],
+ "worldRadius": 50,
+ "characters": [
+  "Jacob (Israel)",
+  "Esau",
+  "Rachel",
+  "Leah",
+  "Joseph"
+ ],
+ "summary": "Limping from the night before, Jacob walks out to meet the brother he cheated twenty years ago. What Esau does next is the last thing Jacob expected.",
+ "narration": [
+  "The sun is up. Jacob, now called Israel, limps ahead of his family.",
+  "On the horizon, a cloud of dust: Esau and his four hundred men.",
+  "Jacob bows to the ground as he walks: once, twice, seven times."
+ ],
+ "keyVerse": {
+  "text": "And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept.",
+  "ref": "Genesis 33:4"
+ },
+ "lesson": "God had been working in both brothers’ hearts. Humility, gifts and prayer opened the door, and forgiveness walked through it. When we forgive, we show others the face of God.",
+ "props": [
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    4
+   ],
+   "showWhen": "!bowed"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -10
+   ],
+   "showWhen": "bowed&!met"
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    -10,
+    -18
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -12,
+    -14
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    12,
+    -18
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    14,
+    -14
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    8,
+    -22
+   ]
+  },
+  {
+   "type": "banner",
+   "pos": [
+    -8,
+    -30
+   ]
+  },
+  {
+   "type": "banner",
+   "pos": [
+    8,
+    -30
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -10,
+    20
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -18,
+    14
+   ],
+   "rot": 0.5
+  },
+  {
+   "type": "stoneAltar",
+   "pos": [
+    18,
+    18
+   ],
+   "showWhen": "!altar"
+  },
+  {
+   "type": "stoneAltar",
+   "kind": "lit",
+   "pos": [
+    18,
+    18
+   ],
+   "showWhen": "altar"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    18,
+    18
+   ],
+   "showWhen": "met&!altar"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "jacob",
+   "name": "Jacob",
+   "pos": [
+    -2,
+    8
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#5a4a3a",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   }
+  },
+  {
+   "id": "rachel",
+   "name": "Rachel",
+   "pos": [
+    -8,
+    14
+   ],
+   "look": {
+    "robe": "#d87a8a",
+    "sash": "#f2d16b",
+    "hair": "#2b1d14",
+    "head": "veil",
+    "headColor": "#f6e2e8",
+    "staff": true
+   }
+  },
+  {
+   "id": "leah",
+   "name": "Leah",
+   "pos": [
+    -4,
+    15
+   ],
+   "look": {
+    "robe": "#8a7ac0",
+    "sash": "#e8c46b",
+    "hair": "#3b2a1e",
+    "head": "veil",
+    "headColor": "#e6e0f2"
+   }
+  },
+  {
+   "id": "joseph",
+   "name": "Young Joseph",
+   "pos": [
+    -10,
+    15
+   ],
+   "look": {
+    "robe": "#e8c46b",
+    "sash": "#4a7a9a",
+    "hair": "#2b1d14",
+    "scale": 0.65
+   }
+  },
+  {
+   "id": "esau",
+   "name": "Esau",
+   "pos": [
+    0,
+    -22
+   ],
+   "rot": 3.1,
+   "look": {
+    "robe": "#8a4a2a",
+    "sash": "#3a2a1a",
+    "hair": "#8a4a2a",
+    "beard": true,
+    "skin": "#b8784e",
+    "head": "wrap",
+    "headColor": "#a8603a"
+   },
+   "showWhen": "!met"
+  },
+  {
+   "id": "esauMet",
+   "name": "Esau",
+   "pos": [
+    1.5,
+    -9
+   ],
+   "rot": 2.8,
+   "look": {
+    "robe": "#8a4a2a",
+    "sash": "#3a2a1a",
+    "hair": "#8a4a2a",
+    "beard": true,
+    "skin": "#b8784e",
+    "head": "wrap",
+    "headColor": "#a8603a"
+   },
+   "showWhen": "met"
+  },
+  {
+   "id": "rider1",
+   "name": "One of Esau’s men",
+   "pos": [
+    -6,
+    -26
+   ],
+   "rot": 3.1,
+   "look": {
+    "robe": "#8a4a2a",
+    "sash": "#3a2a1a",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "helmet",
+    "headColor": "#8a7a5a"
+   }
+  },
+  {
+   "id": "rider2",
+   "name": "One of Esau’s men",
+   "pos": [
+    6,
+    -26
+   ],
+   "rot": 3.1,
+   "look": {
+    "robe": "#6a5a3a",
+    "sash": "#3a2a1a",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "helmet",
+    "headColor": "#8a7a5a"
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Seven Bows",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob",
+     "lines": [
+      {
+       "who": "Jacob",
+       "text": "There he is. Four hundred men. I sent wave after wave of gifts: two hundred she goats, twenty he goats, two hundred ewes, camels, cattle, donkeys."
+      },
+      {
+       "who": "Jacob",
+       "text": "And I wrestled with God all night. Whatever happens now, I go humbly."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "leah",
+     "text": "Talk to Leah",
+     "lines": [
+      {
+       "who": "Leah",
+       "text": "He’s put the maids and their children first, then me and mine, then Rachel and Joseph at the back."
+      },
+      {
+       "who": "Leah",
+       "text": "I know what that means. But I have learned to praise the LORD anyway."
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Bow seven times as you approach",
+     "prompt": "Jacob bows to the ground seven times as he walks toward his brother. Tap each bow.",
+     "theme": "dust",
+     "count": 7,
+     "pos": [
+      0,
+      4
+     ],
+     "radius": 4,
+     "setFlags": [
+      "bowed"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he passed over before them, and bowed himself to the ground seven times, until he came near to his brother. (Genesis 33:3)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Esau Ran",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Walk out to meet Esau",
+     "pos": [
+      0,
+      -10
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "met"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Esau jumps down and starts to run, straight at Jacob."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept. (Genesis 33:4)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "esauMet",
+     "text": "Talk to Esau",
+     "lines": [
+      {
+       "who": "Esau",
+       "text": "Who are all these with thee?"
+      },
+      {
+       "who": "Jacob",
+       "text": "The children which God hath graciously given thy servant."
+      },
+      {
+       "who": "Esau",
+       "text": "And all those flocks I met on the road? Brother, I have enough. Keep that thou hast unto thyself."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Hear Jacob’s reply",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Nay, I pray thee, if now I have found grace in thy sight, then receive my present at my hand: for therefore I have seen thy face, as though I had seen the face of God, and thou wast pleased with me. (Genesis 33:10)"
+      },
+      {
+       "who": "Narrator",
+       "text": "The night before, Jacob saw God’s face at Peniel. This morning, in his forgiving brother, he saw God’s grace again."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Forgiveness",
+     "prompt": "Esau had every reason to be angry. Why do you think he ran to hug Jacob instead?",
+     "options": [
+      {
+       "text": "God had been softening his heart, and he chose to forgive",
+       "correct": true,
+       "reply": "Jacob prayed “Deliver me… from the hand of Esau” (Genesis 32:11), and God answered in Esau’s heart. Forgiveness is always God’s work."
+      },
+      {
+       "text": "He forgot what happened",
+       "reply": "Twenty years doesn’t make you forget. Esau chose to forgive."
+      },
+      {
+       "text": "He only wanted the gifts",
+       "reply": "He told Jacob to keep them! It wasn’t about the gifts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Home at Last",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to young Joseph",
+     "lines": [
+      {
+       "who": "Young Joseph",
+       "text": "Uncle Esau hugged Father and they both cried! Grown-ups are confusing."
+      },
+      {
+       "who": "Young Joseph",
+       "text": "Father says when someone forgives you, you get to see a little bit of God’s face. I want to remember that."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather stones for an altar",
+     "item": "stone",
+     "count": 4,
+     "scatter": {
+      "center": [
+       22,
+       12
+      ],
+      "radius": 6,
+      "seed": 341
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Build Jacob’s altar at Shechem",
+     "pos": [
+      18,
+      18
+     ],
+     "radius": 3,
+     "setFlags": [
+      "altar"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he erected there an altar, and called it Elelohe-Israel. (Genesis 33:20)"
+      },
+      {
+       "who": "Narrator",
+       "text": "“God, the God of Israel.” The God of Abraham and Isaac is now, personally, Jacob’s God too, just as he vowed at Bethel."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ’s sake hath forgiven you.",
+      "ref": "Ephesians 4:32"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How many times did Jacob bow as he approached Esau?",
+   "options": [
+    "Once",
+    "Three",
+    "Seven",
+    "Twelve"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "Genesis 33:3."
+  },
+  {
+   "q": "What did Esau do when he saw Jacob?",
+   "options": [
+    "Attacked him",
+    "Ran, embraced him and wept",
+    "Ignored him",
+    "Took his flocks"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 33:4."
+  },
+  {
+   "q": "What did Jacob say seeing Esau’s face was like?",
+   "options": [
+    "Seeing an angel",
+    "Seeing the face of God",
+    "Seeing a lion",
+    "Seeing his father"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 33:10."
+  },
+  {
+   "q": "What did Esau say about Jacob’s gifts at first?",
+   "options": [
+    "“I have enough”",
+    "“I want more”",
+    "“Too small”",
+    "Nothing"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 33:9."
+  },
+  {
+   "q": "What did Jacob name the altar he built?",
+   "options": [
+    "Jehovah-jireh",
+    "El-elohe-Israel",
+    "Bethel",
+    "Peniel"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 33:20."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "The Face of God"
+ }
+}

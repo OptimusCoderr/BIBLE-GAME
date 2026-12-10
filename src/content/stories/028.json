@@ -1,0 +1,534 @@
+{
+ "id": 28,
+ "environment": "desert",
+ "spawn": [
+  0,
+  6
+ ],
+ "worldRadius": 50,
+ "characters": [
+  "Isaac",
+  "Isaac’s servants",
+  "The herdmen of Gerar",
+  "Abimelech"
+ ],
+ "summary": "In the dry valley of Gerar, Isaac re-digs his father’s wells. Every time the herdmen quarrel, he moves on, until God makes room.",
+ "narration": [
+  "A famine came, and Isaac went to Gerar, land of the Philistines. God blessed him there, and his crops gave back a hundredfold.",
+  "The Philistines grew jealous. They filled up all the wells Abraham had dug with dirt.",
+  "Isaac doesn’t pick a fight. He picks up a shovel."
+ ],
+ "keyVerse": {
+  "text": "For now the LORD hath made room for us, and we shall be fruitful in the land.",
+  "ref": "Genesis 26:22"
+ },
+ "lesson": "Isaac chose peace again and again, even when it cost him. God saw, made room for him, and even his enemies saw that the LORD was with him.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    -6,
+    12
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    4,
+    14
+   ],
+   "rot": -0.4
+  },
+  {
+   "type": "pit",
+   "pos": [
+    -16,
+    -10
+   ],
+   "showWhen": "!dug1"
+  },
+  {
+   "type": "well",
+   "pos": [
+    -16,
+    -10
+   ],
+   "showWhen": "dug1"
+  },
+  {
+   "type": "pit",
+   "pos": [
+    14,
+    -18
+   ],
+   "showWhen": "!dug2"
+  },
+  {
+   "type": "well",
+   "pos": [
+    14,
+    -18
+   ],
+   "showWhen": "dug2"
+  },
+  {
+   "type": "pit",
+   "pos": [
+    0,
+    22
+   ],
+   "showWhen": "!dug3"
+  },
+  {
+   "type": "well",
+   "pos": [
+    0,
+    22
+   ],
+   "showWhen": "dug3"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -16,
+    -10
+   ],
+   "showWhen": "start&!dug1"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    14,
+    -18
+   ],
+   "showWhen": "moved1&!dug2"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    22
+   ],
+   "showWhen": "moved2&!dug3"
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    3,
+    24
+   ],
+   "showWhen": "dug3"
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -4,
+    26
+   ],
+   "showWhen": "dug3"
+  },
+  {
+   "type": "stoneAltar",
+   "kind": "lit",
+   "pos": [
+    -20,
+    20
+   ],
+   "showWhen": "altar"
+  },
+  {
+   "type": "table",
+   "kind": "feast",
+   "pos": [
+    -12,
+    22
+   ],
+   "showWhen": "peace"
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    -12,
+    8
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    10,
+    6
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    6,
+    2
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "isaac",
+   "name": "Isaac",
+   "pos": [
+    -2,
+    10
+   ],
+   "look": {
+    "robe": "#e8d39a",
+    "sash": "#5d7fb0",
+    "hair": "#6a5a4a",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8"
+   }
+  },
+  {
+   "id": "herd1",
+   "name": "A herdman of Gerar",
+   "pos": [
+    -12,
+    -14
+   ],
+   "look": {
+    "robe": "#8a6a4a",
+    "sash": "#3a2a1a",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "helmet",
+    "headColor": "#c9a14e"
+   },
+   "showWhen": "dug1&!moved1"
+  },
+  {
+   "id": "herd2",
+   "name": "A herdman of Gerar",
+   "pos": [
+    17,
+    -14
+   ],
+   "look": {
+    "robe": "#6a6a8a",
+    "sash": "#3a2a1a",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "helmet",
+    "headColor": "#c9a14e"
+   },
+   "showWhen": "dug2&!moved2"
+  },
+  {
+   "id": "abimelech",
+   "name": "Abimelech",
+   "pos": [
+    -16,
+    26
+   ],
+   "rot": 0.4,
+   "look": {
+    "robe": "#6a3a8a",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "crown",
+    "headColor": "#e8c46b"
+   },
+   "showWhen": "altar"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Esek: Contention",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "isaac",
+     "text": "Talk to Isaac",
+     "setFlags": [
+      "start"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Isaac digged again the wells of water, which they had digged in the days of Abraham his father; for the Philistines had stopped them. (Genesis 26:18)"
+      },
+      {
+       "who": "Isaac",
+       "text": "My father dug these wells. The Philistines filled them with dirt. Let’s open them again."
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Dig out the first well",
+     "prompt": "Dig! Tap each shovelful of stones out of the old well.",
+     "theme": "stones",
+     "count": 8,
+     "pos": [
+      -16,
+      -10
+     ],
+     "radius": 3,
+     "setFlags": [
+      "dug1"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Clear water bubbles up from deep in the ground!"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "herd1",
+     "text": "Talk to the herdman of Gerar",
+     "lines": [
+      {
+       "who": "A herdman of Gerar",
+       "text": "That’s OUR water! This valley belongs to Gerar. Clear off!"
+      },
+      {
+       "who": "Scripture",
+       "text": "And the herdmen of Gerar did strive with Isaac’s herdmen, saying, The water is ours: and he called the name of the well Esek; because they strove with him. (Genesis 26:20)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Fight or move on?",
+     "prompt": "Isaac dug this well himself. What does he do?",
+     "options": [
+      {
+       "text": "Let them have it, and move on to dig another",
+       "correct": true,
+       "reply": "Isaac didn’t fight. “If it be possible, as much as lieth in you, live peaceably with all men” (Romans 12:18)."
+      },
+      {
+       "text": "Fight for the well; it’s his",
+       "reply": "Isaac could have argued, but he chose peace and trusted God to provide."
+      },
+      {
+       "text": "Fill it back up so no one can use it",
+       "reply": "That’s what the Philistines did. Isaac chose to be different."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Move on to the next old well",
+     "pos": [
+      14,
+      -18
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "moved1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Sitnah: Hatred",
+   "steps": [
+    {
+     "type": "tapCount",
+     "text": "Dig out the second well",
+     "prompt": "Dig again! Tap each shovelful.",
+     "theme": "stones",
+     "count": 8,
+     "pos": [
+      14,
+      -18
+     ],
+     "radius": 3,
+     "setFlags": [
+      "dug2"
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "herd2",
+     "text": "Talk to the herdman",
+     "lines": [
+      {
+       "who": "A herdman of Gerar",
+       "text": "This one’s ours too! Every drop in this valley!"
+      },
+      {
+       "who": "Scripture",
+       "text": "And they digged another well, and strove for that also: and he called the name of it Sitnah. (Genesis 26:21)"
+      },
+      {
+       "who": "Isaac",
+       "text": "Sitnah. Hatred. Very well. We will go a little further."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Travel on to open country",
+     "pos": [
+      0,
+      22
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "moved2"
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Dig a new well",
+     "prompt": "One more time: tap each shovelful.",
+     "theme": "stones",
+     "count": 8,
+     "pos": [
+      0,
+      22
+     ],
+     "radius": 3,
+     "setFlags": [
+      "dug3"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he removed from thence, and digged another well; and for that they strove not: and he called the name of it Rehoboth; and he said, For now the LORD hath made room for us, and we shall be fruitful in the land. (Genesis 26:22)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Rehoboth: Room",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "isaac",
+     "text": "Talk to Isaac",
+     "setFlags": [
+      "altar"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "That night at Beersheba, the LORD appeared to Isaac."
+      },
+      {
+       "who": "Scripture",
+       "text": "I am the God of Abraham thy father: fear not, for I am with thee, and will bless thee. (Genesis 26:24)"
+      },
+      {
+       "who": "Isaac",
+       "text": "He saw every well we gave up. He was with us the whole time. Let us build an altar here."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "abimelech",
+     "text": "Meet King Abimelech",
+     "setFlags": [
+      "peace"
+     ],
+     "lines": [
+      {
+       "who": "Abimelech",
+       "text": "Isaac, we have come in peace."
+      },
+      {
+       "who": "Scripture",
+       "text": "We saw certainly that the LORD was with thee… let there be now an oath betwixt us. (Genesis 26:28)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Isaac made them a feast, and they ate together and parted in peace. The very people who fought him now asked for his friendship."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "For now the LORD hath made room for us, and we shall be fruitful in the land.",
+      "ref": "Genesis 26:22"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What had the Philistines done to Abraham’s wells?",
+   "options": [
+    "Poisoned them",
+    "Filled them with earth",
+    "Sold them",
+    "Nothing"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 26:15."
+  },
+  {
+   "q": "What did Isaac do when the herdmen fought over a well?",
+   "options": [
+    "Fought back",
+    "Moved on and dug another",
+    "Went home to Canaan",
+    "Called an army"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 26:20-22."
+  },
+  {
+   "q": "What did Isaac name the well where no one fought?",
+   "options": [
+    "Esek",
+    "Sitnah",
+    "Rehoboth",
+    "Bethel"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "Rehoboth means “room” (Genesis 26:22)."
+  },
+  {
+   "q": "What did the LORD say to Isaac at Beersheba?",
+   "options": [
+    "“Fear not, for I am with thee”",
+    "“Go to Egypt”",
+    "“Fight for your wells”",
+    "“Build a tower”"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 26:24."
+  },
+  {
+   "q": "Why did Abimelech want a peace treaty with Isaac?",
+   "options": [
+    "He saw the LORD was with Isaac",
+    "Isaac had a big army",
+    "He wanted Isaac’s wells",
+    "Isaac paid him"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "Genesis 26:28."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "The LORD Made Room"
+ }
+}

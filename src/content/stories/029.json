@@ -1,0 +1,491 @@
+{
+ "id": 29,
+ "environment": "village",
+ "timeOfDay": "dusk",
+ "mood": "tension",
+ "spawn": [
+  0,
+  18
+ ],
+ "worldRadius": 48,
+ "characters": [
+  "Isaac",
+  "Rebekah",
+  "Jacob",
+  "Esau"
+ ],
+ "summary": "Old, blind Isaac plans to bless Esau. Rebekah and Jacob plan a deception. Go hunting with Esau, and see the heartbreak that lies and favorites bring to a family.",
+ "narration": [
+  "Isaac had grown old, and his eyes were so dim he could not see.",
+  "He called Esau, his favorite, and asked him to hunt venison and make a meal, so that he could give him the blessing before he died.",
+  "But Rebekah was listening outside the tent, and she had a plan of her own."
+ ],
+ "keyVerse": {
+  "text": "Lying lips are abomination to the LORD: but they that deal truly are his delight.",
+  "ref": "Proverbs 12:22"
+ },
+ "lesson": "God had already promised the blessing to Jacob. He didn’t need lies to keep His word. Deceit and favoritism tore this family apart, but God would keep working, even through their mistakes.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    -6,
+    0
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -16,
+    4
+   ],
+   "rot": 0.5
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -2,
+    6
+   ]
+  },
+  {
+   "type": "pot",
+   "pos": [
+    -12,
+    -2
+   ]
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -20,
+    12
+   ],
+   "scale": 1.4
+  },
+  {
+   "type": "well",
+   "pos": [
+    8,
+    10
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    -18,
+    -10
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    -20,
+    -8
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    30,
+    -26
+   ],
+   "showWhen": "hunt&!caught"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "isaac",
+   "name": "Isaac",
+   "pos": [
+    -6,
+    3.5
+   ],
+   "pose": "lying",
+   "look": {
+    "robe": "#e8d39a",
+    "sash": "#5d7fb0",
+    "hair": "#efe8dc",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   }
+  },
+  {
+   "id": "rebekah",
+   "name": "Rebekah",
+   "pos": [
+    -11,
+    1
+   ],
+   "look": {
+    "robe": "#c96a5a",
+    "sash": "#f2d16b",
+    "hair": "#8a7a6a",
+    "head": "veil",
+    "headColor": "#f2e6cf"
+   }
+  },
+  {
+   "id": "jacob",
+   "name": "Jacob",
+   "pos": [
+    -13,
+    -4
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8"
+   },
+   "showWhen": "!blessed"
+  },
+  {
+   "id": "jacobGo",
+   "name": "Jacob",
+   "pos": [
+    12,
+    16
+   ],
+   "rot": 2,
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   },
+   "showWhen": "flee"
+  },
+  {
+   "id": "esau",
+   "name": "Esau",
+   "pos": [
+    4,
+    12
+   ],
+   "look": {
+    "robe": "#8a4a2a",
+    "sash": "#3a2a1a",
+    "hair": "#b0502a",
+    "beard": true,
+    "skin": "#b8784e"
+   },
+   "showWhen": "!hunt"
+  },
+  {
+   "id": "esauField",
+   "name": "Esau",
+   "pos": [
+    26,
+    -22
+   ],
+   "look": {
+    "robe": "#8a4a2a",
+    "sash": "#3a2a1a",
+    "hair": "#b0502a",
+    "beard": true,
+    "skin": "#b8784e",
+    "staff": true
+   },
+   "showWhen": "hunt&!caught"
+  },
+  {
+   "id": "esauBack",
+   "name": "Esau",
+   "pos": [
+    -2,
+    2
+   ],
+   "rot": 2.4,
+   "look": {
+    "robe": "#8a4a2a",
+    "sash": "#3a2a1a",
+    "hair": "#b0502a",
+    "beard": true,
+    "skin": "#b8784e"
+   },
+   "showWhen": "caught"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "The Plan",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "isaac",
+     "text": "Talk to old Isaac",
+     "lines": [
+      {
+       "who": "Isaac",
+       "text": "Is someone there? My eyes are so dim now…"
+      },
+      {
+       "who": "Scripture",
+       "text": "Now therefore take, I pray thee, thy weapons, thy quiver and thy bow, and go out to the field, and take me some venison; And make me savoury meat, such as I love… that my soul may bless thee before I die. (Genesis 27:3-4)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "rebekah",
+     "text": "Talk to Rebekah",
+     "lines": [
+      {
+       "who": "Rebekah",
+       "text": "Did you hear? He’s going to bless Esau! But God told me the elder would serve the younger."
+      },
+      {
+       "who": "Rebekah",
+       "text": "Jacob must get that blessing. I’ll cook goat the way Isaac likes it, and Jacob will wear Esau’s clothes and goatskins on his arms…"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "What should Jacob do?",
+     "prompt": "Rebekah wants Jacob to trick his blind father. What would have been right?",
+     "options": [
+      {
+       "text": "Tell the truth and trust God to keep His own promise",
+       "correct": true,
+       "reply": "God had already said the elder would serve the younger. He didn’t need a lie to keep His word. “They that deal truly are his delight” (Proverbs 12:22)."
+      },
+      {
+       "text": "Go along with it; the ends justify the means",
+       "reply": "Doing wrong to get something God promised still does harm, as this family is about to find out."
+      },
+      {
+       "text": "Tell no one and do nothing",
+       "reply": "Better than lying, but the bravest choice was speaking up honestly."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob",
+     "setFlags": [
+      "hunt"
+     ],
+     "lines": [
+      {
+       "who": "Jacob",
+       "text": "My father will feel my smooth hands and know I’m not Esau. I’ll bring a curse on myself, not a blessing!"
+      },
+      {
+       "who": "Rebekah",
+       "text": "Upon me be thy curse, my son: only obey my voice."
+      },
+      {
+       "who": "Narrator",
+       "text": "Jacob goes along with the plan. Meanwhile, Esau has gone out to the field. Go and find him."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Too Late",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "esauField",
+     "text": "Find Esau hunting in the field",
+     "lines": [
+      {
+       "who": "Esau",
+       "text": "Shh! Deer tracks. Father wants venison, and I’m going to bring him the best he’s ever tasted."
+      }
+     ]
+    },
+    {
+     "type": "timing",
+     "text": "Help Esau take his shot",
+     "prompt": "Wait for the moment, then loose the arrow!",
+     "theme": "arrow",
+     "rounds": 3,
+     "speed": 1,
+     "setFlags": [
+      "caught"
+     ],
+     "lines": [
+      {
+       "who": "Esau",
+       "text": "Got it! Come on, back to Father before dark!"
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Hurry back to Isaac’s tent",
+     "pos": [
+      -3,
+      4
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "blessed"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "While you were in the field, Jacob went in wearing Esau’s clothes. Isaac said, “The voice is Jacob’s voice, but the hands are the hands of Esau” (Genesis 27:22), and blessed him."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "esauBack",
+     "text": "Watch Esau go in to his father",
+     "lines": [
+      {
+       "who": "Esau",
+       "text": "Let my father arise, and eat of his son’s venison!"
+      },
+      {
+       "who": "Isaac",
+       "text": "Who art thou?… Who? where is he that hath taken venison, and brought it me… and have blessed him? yea, and he shall be blessed."
+      },
+      {
+       "who": "Scripture",
+       "text": "And when Esau heard the words of his father, he cried with a great and exceeding bitter cry, and said unto his father, Bless me, even me also, O my father. (Genesis 27:34)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "A Family Torn",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "rebekah",
+     "text": "Talk to Rebekah",
+     "setFlags": [
+      "flee"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Esau hated Jacob because of the blessing wherewith his father blessed him. (Genesis 27:41)"
+      },
+      {
+       "who": "Rebekah",
+       "text": "Esau says he will kill his brother. I got what I wanted… and now I have to send my son away."
+      },
+      {
+       "who": "Rebekah",
+       "text": "Jacob must flee to my brother Laban in Haran, just for a few days, until Esau’s anger cools."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacobGo",
+     "text": "Say goodbye to Jacob",
+     "lines": [
+      {
+       "who": "Jacob",
+       "text": "I have the blessing. So why do I feel like I lost everything?"
+      },
+      {
+       "who": "Jacob",
+       "text": "My brother hates me. My father is heartbroken. And I’m running away alone."
+      },
+      {
+       "who": "Narrator",
+       "text": "Rebekah thought it would be “a few days.” She never saw Jacob again. But God was not finished with Jacob, not by a long way."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Lying lips are abomination to the LORD: but they that deal truly are his delight.",
+      "ref": "Proverbs 12:22"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why couldn’t Isaac tell which son was in front of him?",
+   "options": [
+    "It was dark",
+    "His eyes were dim; he could not see",
+    "He was asleep",
+    "They looked the same"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 27:1."
+  },
+  {
+   "q": "What did Isaac ask Esau to bring?",
+   "options": [
+    "Bread",
+    "Venison (deer meat)",
+    "Water",
+    "Fish"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 27:3."
+  },
+  {
+   "q": "What did Jacob wear on his hands to trick his father?",
+   "options": [
+    "Gloves",
+    "Goatskins",
+    "Bandages",
+    "Nothing"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 27:16."
+  },
+  {
+   "q": "What did Isaac say about the voice and the hands?",
+   "options": [
+    "“The voice is Jacob’s voice, but the hands are the hands of Esau”",
+    "“Both are Esau’s”",
+    "“Both are Jacob’s”",
+    "“I can’t hear you”"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 27:22."
+  },
+  {
+   "q": "Where did Rebekah send Jacob to escape Esau’s anger?",
+   "options": [
+    "Egypt",
+    "To Laban in Haran",
+    "Sodom",
+    "Mount Moriah"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 27:43."
+  }
+ ],
+ "reward": {
+  "xp": 110,
+  "card": "The Stolen Blessing"
+ }
+}

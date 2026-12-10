@@ -1,0 +1,464 @@
+{
+ "id": 30,
+ "environment": "mountain",
+ "timeOfDay": "night",
+ "mood": "night",
+ "spawn": [
+  0,
+  16
+ ],
+ "worldRadius": 46,
+ "characters": [
+  "Jacob",
+  "Angels of God",
+  "The LORD"
+ ],
+ "summary": "Running from his brother, Jacob sleeps alone on a hillside with a stone for a pillow, and God shows him a stairway to heaven and a promise he never expected.",
+ "narration": [
+  "Jacob has walked all day, alone, away from home and away from his brother’s anger.",
+  "He has the blessing, but he has lost his family. The sun is going down near a place called Luz.",
+  "He has no tent, no fire, no friends. Only stones, and the stars."
+ ],
+ "keyVerse": {
+  "text": "And, behold, I am with thee, and will keep thee in all places whither thou goest.",
+  "ref": "Genesis 28:15"
+ },
+ "lesson": "God met Jacob at his lowest, not because Jacob deserved it, but because God is gracious. Wherever we run, God is already there, and He keeps His promises.",
+ "props": [
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -4
+   ],
+   "showWhen": "pillow&!dream"
+  },
+  {
+   "type": "pillarStone",
+   "pos": [
+    0,
+    -5.5
+   ],
+   "showWhen": "pillow&!pillar"
+  },
+  {
+   "type": "pillarStone",
+   "kind": "oiled",
+   "pos": [
+    0,
+    -5.5
+   ],
+   "showWhen": "pillar"
+  },
+  {
+   "type": "ladder",
+   "pos": [
+    0,
+    -16
+   ],
+   "showWhen": "dream"
+  },
+  {
+   "type": "light",
+   "pos": [
+    0,
+    -16
+   ],
+   "showWhen": "dream&!woke"
+  },
+  {
+   "type": "rock",
+   "pos": [
+    -8,
+    -8
+   ]
+  },
+  {
+   "type": "rock",
+   "pos": [
+    7,
+    -10
+   ]
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    -14,
+    -18
+   ]
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    14,
+    -20
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -12
+   ],
+   "showWhen": "dream&!heard"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -6
+   ],
+   "showWhen": "oil&!pillar"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "jacob",
+   "name": "Jacob",
+   "pos": [
+    2,
+    12
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   },
+   "showWhen": "!dream"
+  },
+  {
+   "id": "jacobWake",
+   "name": "Jacob",
+   "pos": [
+    2,
+    -3
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   },
+   "showWhen": "woke"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "A Stone for a Pillow",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob",
+     "lines": [
+      {
+       "who": "Jacob",
+       "text": "Oh. I didn’t think anyone else was out here. I’m… I’m traveling to my uncle in Haran."
+      },
+      {
+       "who": "Jacob",
+       "text": "I can’t go any further tonight. Help me find a flat stone to rest my head on?"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Find a smooth stone for a pillow",
+     "item": "smoothStone",
+     "count": 1,
+     "spawns": [
+      [
+       -6,
+       -6
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Bring it to Jacob’s resting place",
+     "pos": [
+      0,
+      -4
+     ],
+     "radius": 3,
+     "setFlags": [
+      "pillow"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he lighted upon a certain place, and tarried there all night, because the sun was set; and he took of the stones of that place, and put them for his pillows, and lay down in that place to sleep. (Genesis 28:11)"
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Count the stars as Jacob falls asleep",
+     "prompt": "Tap the stars, one by one, as Jacob drifts off.",
+     "theme": "stars",
+     "count": 12,
+     "setFlags": [
+      "dream"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Jacob’s eyes close… and he dreams."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "The Stairway",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Walk toward the stairway of light",
+     "pos": [
+      0,
+      -12
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "heard"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he dreamed, and behold a ladder set up on the earth, and the top of it reached to heaven: and behold the angels of God ascending and descending on it. (Genesis 28:12)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And, behold, the LORD stood above it, and said, I am the LORD God of Abraham thy father, and the God of Isaac: the land whereon thou liest, to thee will I give it, and to thy seed. (Genesis 28:13)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And in thee and in thy seed shall all the families of the earth be blessed. (Genesis 28:14)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And, behold, I am with thee, and will keep thee in all places whither thou goest, and will bring thee again into this land; for I will not leave thee, until I have done that which I have spoken to thee of. (Genesis 28:15)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Why would God promise this?",
+     "prompt": "Jacob had lied to his father and run away. Why does God make him such a promise?",
+     "options": [
+      {
+       "text": "Because God is gracious: His love isn’t earned",
+       "correct": true,
+       "reply": "Jacob didn’t deserve it. That’s what grace is. God chose to keep His promise to Abraham and Isaac through Jacob."
+      },
+      {
+       "text": "Because Jacob had been very good",
+       "reply": "Jacob had just deceived his father! This promise was pure grace."
+      },
+      {
+       "text": "Because Jacob asked for it",
+       "reply": "Jacob was asleep! God came to him first."
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "text": "Remember God’s promises to Jacob",
+     "prompt": "Match each part of God’s promise.",
+     "pairs": [
+      [
+       "The land",
+       "“To thee will I give it”"
+      ],
+      [
+       "Thy seed",
+       "“As the dust of the earth”"
+      ],
+      [
+       "All families of the earth",
+       "“Shall be blessed”"
+      ],
+      [
+       "Wherever you go",
+       "“I am with thee”"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Bethel",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "jacobWake",
+     "text": "Wake with Jacob",
+     "setFlags": [
+      "woke",
+      "oil"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Jacob awaked out of his sleep, and he said, Surely the LORD is in this place; and I knew it not. (Genesis 28:16)"
+      },
+      {
+       "who": "Scripture",
+       "text": "How dreadful is this place! this is none other but the house of God, and this is the gate of heaven. (Genesis 28:17)"
+      },
+      {
+       "who": "Jacob",
+       "text": "I thought I was alone. He was here all along. Help me set up my pillow stone as a pillar, so I never forget."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Fetch Jacob’s flask of oil",
+     "item": "oil",
+     "count": 1,
+     "spawns": [
+      [
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Pour oil on the pillar stone",
+     "pos": [
+      0,
+      -6
+     ],
+     "radius": 3,
+     "setFlags": [
+      "pillar"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Jacob rose up early in the morning, and took the stone that he had put for his pillows, and set it up for a pillar, and poured oil upon the top of it. And he called the name of that place Bethel. (Genesis 28:18-19)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Bethel means “house of God.”"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacobWake",
+     "text": "Hear Jacob’s vow",
+     "lines": [
+      {
+       "who": "Jacob",
+       "text": "If God will be with me, and keep me in this way that I go, and give me bread to eat, and raiment to put on… then shall the LORD be my God."
+      },
+      {
+       "who": "Jacob",
+       "text": "And of all that He gives me, I will surely give the tenth back to Him."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "And, behold, I am with thee, and will keep thee in all places whither thou goest.",
+      "ref": "Genesis 28:15"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Jacob use for a pillow?",
+   "options": [
+    "A sack",
+    "Stones",
+    "His coat",
+    "Grass"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 28:11."
+  },
+  {
+   "q": "What did Jacob see in his dream?",
+   "options": [
+    "A burning bush",
+    "A ladder reaching to heaven with angels",
+    "Seven cows",
+    "A rainbow"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 28:12."
+  },
+  {
+   "q": "What did God promise Jacob?",
+   "options": [
+    "“I am with thee, and will keep thee”",
+    "“You will be king of Egypt”",
+    "“You will never be sad”",
+    "“You will be rich tomorrow”"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 28:15."
+  },
+  {
+   "q": "What did Jacob name the place?",
+   "options": [
+    "Bethel",
+    "Beersheba",
+    "Hebron",
+    "Peniel"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Bethel means “house of God” (Genesis 28:19)."
+  },
+  {
+   "q": "What did Jacob say when he woke up?",
+   "options": [
+    "“What a strange dream”",
+    "“Surely the LORD is in this place; and I knew it not”",
+    "“I must go home”",
+    "“I am hungry”"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 28:16."
+  },
+  {
+   "q": "What did Jacob pour on the stone pillar?",
+   "options": [
+    "Water",
+    "Oil",
+    "Wine",
+    "Milk"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 28:18."
+  }
+ ],
+ "reward": {
+  "xp": 200,
+  "card": "The Gate of Heaven"
+ }
+}

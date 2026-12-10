@@ -1,0 +1,495 @@
+{
+ "id": 27,
+ "environment": "wildernessCamp",
+ "spawn": [
+  0,
+  16
+ ],
+ "worldRadius": 50,
+ "characters": [
+  "Isaac",
+  "Rebekah",
+  "Esau",
+  "Jacob"
+ ],
+ "summary": "Isaac and Rebekah’s twin sons could not be more different. Help Jacob cook a pot of red stew, and watch Esau trade something priceless for one hungry moment.",
+ "narration": [
+  "For twenty years Isaac and Rebekah had no children. Isaac prayed, and the LORD answered: twins!",
+  "Even before they were born they struggled. God told Rebekah, “The elder shall serve the younger.”",
+  "Esau came out first, red and hairy, and grew into a hunter of the open field. Jacob came out holding his brother’s heel, and grew into a quiet man who stayed by the tents."
+ ],
+ "keyVerse": {
+  "text": "Thus Esau despised his birthright.",
+  "ref": "Genesis 25:34"
+ },
+ "lesson": "Esau traded God’s promise for a bowl of stew because he was hungry right now. Don’t let what you want this minute make you give up what God says is precious.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    -10,
+    4
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -16,
+    -4
+   ],
+   "rot": 0.5
+  },
+  {
+   "type": "tent",
+   "pos": [
+    8,
+    8
+   ],
+   "rot": -0.4
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -4,
+    -2
+   ]
+  },
+  {
+   "type": "pot",
+   "pos": [
+    -4,
+    -1
+   ],
+   "showWhen": "stew"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -4,
+    -2
+   ],
+   "showWhen": "jacob&!stew"
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -22,
+    10
+   ],
+   "scale": 1.3
+  },
+  {
+   "type": "palm",
+   "pos": [
+    18,
+    -10
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -20,
+    16
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    -24,
+    12
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    16,
+    14
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "deer",
+   "pos": [
+    34,
+    -24
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    30,
+    -22
+   ],
+   "showWhen": "stew&!esau"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "rebekah",
+   "name": "Rebekah",
+   "pos": [
+    -8,
+    7
+   ],
+   "look": {
+    "robe": "#c96a5a",
+    "sash": "#f2d16b",
+    "hair": "#2b1d14",
+    "head": "veil",
+    "headColor": "#f2e6cf"
+   }
+  },
+  {
+   "id": "isaac",
+   "name": "Isaac",
+   "pos": [
+    -13,
+    7
+   ],
+   "rot": 0.6,
+   "look": {
+    "robe": "#e8d39a",
+    "sash": "#5d7fb0",
+    "hair": "#6a5a4a",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8"
+   }
+  },
+  {
+   "id": "jacob",
+   "name": "Jacob",
+   "pos": [
+    -2,
+    1
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8"
+   }
+  },
+  {
+   "id": "esau",
+   "name": "Esau",
+   "pos": [
+    28,
+    -20
+   ],
+   "rot": -2.2,
+   "look": {
+    "robe": "#8a4a2a",
+    "sash": "#3a2a1a",
+    "hair": "#b0502a",
+    "beard": true,
+    "skin": "#b8784e"
+   },
+   "showWhen": "!home"
+  },
+  {
+   "id": "esauHome",
+   "name": "Esau",
+   "pos": [
+    0,
+    -4
+   ],
+   "rot": 2.6,
+   "look": {
+    "robe": "#8a4a2a",
+    "sash": "#3a2a1a",
+    "hair": "#b0502a",
+    "beard": true,
+    "skin": "#b8784e"
+   },
+   "showWhen": "home"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Two Brothers",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "rebekah",
+     "text": "Talk to Rebekah",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD said unto her, Two nations are in thy womb… and the elder shall serve the younger. (Genesis 25:23)"
+      },
+      {
+       "who": "Rebekah",
+       "text": "My twins! They wrestled before they were born, and they haven’t stopped since."
+      },
+      {
+       "who": "Scripture",
+       "text": "And the boys grew: and Esau was a cunning hunter, a man of the field; and Jacob was a plain man, dwelling in tents. (Genesis 25:27)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "isaac",
+     "text": "Talk to Isaac",
+     "lines": [
+      {
+       "who": "Isaac",
+       "text": "Esau is out hunting again. Ah, nothing tastes like the venison he brings home!"
+      },
+      {
+       "who": "Scripture",
+       "text": "And Isaac loved Esau, because he did eat of his venison: but Rebekah loved Jacob. (Genesis 25:28)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Each parent had a favorite. That would cause trouble for years to come."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob",
+     "setFlags": [
+      "jacob"
+     ],
+     "lines": [
+      {
+       "who": "Jacob",
+       "text": "Hello! I’m making red lentil stew. My brother laughs at me for cooking, but just wait until he smells it."
+      },
+      {
+       "who": "Jacob",
+       "text": "Can you gather lentils from the sacks and some sticks for the fire?"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather lentils",
+     "item": "seed",
+     "count": 5,
+     "scatter": {
+      "center": [
+       -14,
+       -8
+      ],
+      "radius": 5,
+      "seed": 271
+     }
+    },
+    {
+     "type": "collect",
+     "text": "Gather firewood",
+     "item": "wood",
+     "count": 3,
+     "scatter": {
+      "center": [
+       -22,
+       4
+      ],
+      "radius": 6,
+      "seed": 272
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Bring everything to Jacob’s fire",
+     "pos": [
+      -4,
+      -2
+     ],
+     "radius": 3,
+     "setFlags": [
+      "stew"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "The lentils bubble into a thick red stew. It smells wonderful."
+      },
+      {
+       "who": "Jacob",
+       "text": "Perfect. Now… let’s see who comes home hungry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "A Bowl of Red Stew",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "esau",
+     "text": "Find Esau out in the field",
+     "setFlags": [
+      "home"
+     ],
+     "lines": [
+      {
+       "who": "Esau",
+       "text": "Nothing. A whole day hunting and NOTHING. I’m so hungry I could faint."
+      },
+      {
+       "who": "Esau",
+       "text": "What’s that smell? Is Jacob cooking? Out of my way!"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "esauHome",
+     "text": "Follow Esau back to camp",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Feed me, I pray thee, with that same red pottage; for I am faint. (Genesis 25:30)"
+      },
+      {
+       "who": "Jacob",
+       "text": "Sell me this day thy birthright."
+      },
+      {
+       "who": "Esau",
+       "text": "Behold, I am at the point to die: and what profit shall this birthright do to me?"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "What is a birthright?",
+     "prompt": "The birthright meant leading the family and carrying God’s promise to Abraham. Esau is about to trade it for stew. What is Esau doing?",
+     "options": [
+      {
+       "text": "Giving up something precious for one hungry moment",
+       "correct": true,
+       "reply": "Hebrews 12:16 warns us not to be like Esau, “who for one morsel of meat sold his birthright.”"
+      },
+      {
+       "text": "Making a smart deal; he was starving",
+       "reply": "Esau wasn’t really dying. He was hungry after a hunt. He traded forever for five minutes."
+      },
+      {
+       "text": "It doesn’t matter; it’s only a promise",
+       "reply": "God’s promises are the most precious thing there is. Esau treated them as worth less than lunch."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Watch what happens",
+     "lines": [
+      {
+       "who": "Jacob",
+       "text": "Swear to me this day."
+      },
+      {
+       "who": "Scripture",
+       "text": "And he sware unto him: and he sold his birthright unto Jacob. Then Jacob gave Esau bread and pottage of lentiles; and he did eat and drink, and rose up, and went his way: thus Esau despised his birthright. (Genesis 25:33-34)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Jacob got what he wanted, but by bargaining with a hungry brother, not by trusting God. The struggle between the twins had only begun."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.",
+      "ref": "Matthew 6:33"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who were Isaac and Rebekah’s twin sons?",
+   "options": [
+    "Cain and Abel",
+    "Esau and Jacob",
+    "Joseph and Benjamin",
+    "Isaac and Ishmael"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 25:25-26."
+  },
+  {
+   "q": "Which twin was a hunter?",
+   "options": [
+    "Jacob",
+    "Esau",
+    "Both",
+    "Neither"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 25:27."
+  },
+  {
+   "q": "What did Jacob cook?",
+   "options": [
+    "Bread and honey",
+    "Red lentil stew (pottage)",
+    "Roast lamb",
+    "Fish"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 25:30, 34."
+  },
+  {
+   "q": "What did Esau trade for the stew?",
+   "options": [
+    "His bow",
+    "His birthright",
+    "His camels",
+    "His coat"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 25:33."
+  },
+  {
+   "q": "What did God tell Rebekah before the twins were born?",
+   "options": [
+    "“The elder shall serve the younger”",
+    "“They will be kings”",
+    "“They will be fishermen”",
+    "“They will never fight”"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 25:23."
+  },
+  {
+   "q": "What was Jacob holding when he was born?",
+   "options": [
+    "Nothing",
+    "Esau’s heel",
+    "A lamb",
+    "His mother’s hand"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 25:26."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "Despised Birthright"
+ }
+}

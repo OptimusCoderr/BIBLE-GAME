@@ -1,0 +1,505 @@
+{
+ "id": 32,
+ "environment": "plains",
+ "spawn": [
+  0,
+  16
+ ],
+ "worldRadius": 50,
+ "characters": [
+  "Jacob",
+  "Laban",
+  "Rachel",
+  "Young Joseph"
+ ],
+ "summary": "Twenty years in Haran, and Laban keeps changing the deal. Help Jacob gather the speckled and spotted flocks, and see how God watched over him the whole time.",
+ "narration": [
+  "Jacob worked for Laban for twenty years: fourteen for his wives, and six more for flocks of his own.",
+  "Laban promised Jacob all the speckled, spotted and brown animals as his wages, then quietly hid them away.",
+  "But God saw everything Laban did. And now God is telling Jacob it is time to go home."
+ ],
+ "keyVerse": {
+  "text": "Return unto the land of thy fathers, and to thy kindred; and I will be with thee.",
+  "ref": "Genesis 31:3"
+ },
+ "lesson": "When people treat us unfairly, God sees. Jacob worked honestly and trusted God to provide, and God did, abundantly.",
+ "props": [
+  {
+   "type": "fence",
+   "pos": [
+    -16,
+    -6
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    -16,
+    -6
+   ],
+   "showWhen": "deal&!fold"
+  },
+  {
+   "type": "fence",
+   "pos": [
+    18,
+    -10
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    18,
+    -12
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    20,
+    -8
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    16,
+    -6
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    -14,
+    -8
+   ],
+   "showWhen": "fold"
+  },
+  {
+   "type": "animal",
+   "kind": "zebra",
+   "pos": [
+    -18,
+    -4
+   ],
+   "showWhen": "fold"
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -12,
+    -2
+   ],
+   "showWhen": "grown"
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    -20,
+    -10
+   ],
+   "showWhen": "grown"
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -22,
+    0
+   ],
+   "showWhen": "grown"
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    -26,
+    8
+   ],
+   "showWhen": "grown"
+  },
+  {
+   "type": "animal",
+   "kind": "donkey",
+   "pos": [
+    -28,
+    4
+   ],
+   "showWhen": "grown"
+  },
+  {
+   "type": "trough",
+   "pos": [
+    -10,
+    -10
+   ]
+  },
+  {
+   "type": "stream",
+   "pos": [
+    6,
+    -20
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -6,
+    12
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -14,
+    16
+   ],
+   "rot": 0.4
+  },
+  {
+   "type": "house",
+   "pos": [
+    22,
+    12
+   ],
+   "rot": -0.5
+  },
+  {
+   "type": "cart",
+   "pos": [
+    -4,
+    4
+   ],
+   "showWhen": "pack"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "jacob",
+   "name": "Jacob",
+   "pos": [
+    -2,
+    10
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#5a4a3a",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   }
+  },
+  {
+   "id": "laban",
+   "name": "Laban",
+   "pos": [
+    16,
+    4
+   ],
+   "rot": -1,
+   "look": {
+    "robe": "#a8703a",
+    "sash": "#3a2a1a",
+    "hair": "#d8d0c4",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8c09a"
+   }
+  },
+  {
+   "id": "rachel",
+   "name": "Rachel",
+   "pos": [
+    -9,
+    14
+   ],
+   "look": {
+    "robe": "#d87a8a",
+    "sash": "#f2d16b",
+    "hair": "#2b1d14",
+    "head": "veil",
+    "headColor": "#f6e2e8",
+    "staff": true
+   }
+  },
+  {
+   "id": "joseph",
+   "name": "Young Joseph",
+   "pos": [
+    -7,
+    15
+   ],
+   "look": {
+    "robe": "#e8c46b",
+    "sash": "#4a7a9a",
+    "hair": "#2b1d14",
+    "scale": 0.65
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Speckled and Spotted",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob",
+     "lines": [
+      {
+       "who": "Jacob",
+       "text": "Now that Rachel has given me Joseph, I want to go home to my own land. But first I need a flock of my own to feed my family."
+      },
+      {
+       "who": "Jacob",
+       "text": "I told Laban: give me only the speckled, spotted and brown animals. The plain ones stay his."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "laban",
+     "text": "Talk to Laban",
+     "setFlags": [
+      "deal"
+     ],
+     "lines": [
+      {
+       "who": "Laban",
+       "text": "Behold, I would it might be according to thy word."
+      },
+      {
+       "who": "Narrator",
+       "text": "That very day Laban secretly removed every speckled and spotted animal and sent them three days’ journey away with his sons (Genesis 30:35-36)."
+      },
+      {
+       "who": "Laban",
+       "text": "Ha! Let’s see how many spotted goats Jacob finds now."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Find the spotted goats God brings to Jacob",
+     "item": "animal:goat",
+     "count": 2,
+     "follow": true,
+     "spawns": [
+      [
+       30,
+       20
+      ],
+      [
+       -34,
+       26
+      ]
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Find the striped one too",
+     "item": "animal:zebra",
+     "count": 1,
+     "follow": true,
+     "spawns": [
+      [
+       34,
+       -30
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Lead them into Jacob’s fold",
+     "pos": [
+      -16,
+      -6
+     ],
+     "radius": 4,
+     "setFlags": [
+      "fold"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Spotted, speckled, striped: Jacob’s flock keeps growing, no matter what Laban does."
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Watch the flock multiply",
+     "prompt": "Season after season, tap each new lamb and kid born into Jacob’s flock!",
+     "theme": "sheep",
+     "count": 12,
+     "setFlags": [
+      "grown"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the man increased exceedingly, and had much cattle, and maidservants, and menservants, and camels, and asses. (Genesis 30:43)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "God Saw It All",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "rachel",
+     "text": "Talk to Rachel",
+     "lines": [
+      {
+       "who": "Rachel",
+       "text": "Father has changed Jacob’s wages ten times. He treats us like strangers."
+      },
+      {
+       "who": "Scripture",
+       "text": "And your father hath deceived me, and changed my wages ten times; but God suffered him not to hurt me. (Genesis 31:7)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Unfair treatment",
+     "prompt": "Laban cheated Jacob again and again. Where did Jacob’s growing flocks really come from?",
+     "options": [
+      {
+       "text": "From God, who saw Laban’s unfairness and provided",
+       "correct": true,
+       "reply": "Jacob said, “God hath taken away the cattle of your father, and given them to me” (Genesis 31:9). God sees when we are treated unfairly."
+      },
+      {
+       "text": "From Jacob’s clever tricks alone",
+       "reply": "Jacob tried his own methods, but he admitted it was God who blessed him (Genesis 31:9)."
+      },
+      {
+       "text": "From luck",
+       "reply": "God was watching over Jacob, just as He promised at Bethel."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "joseph",
+     "text": "Talk to young Joseph",
+     "lines": [
+      {
+       "who": "Young Joseph",
+       "text": "Father says we’re going to a land called Canaan, where Grandfather Isaac lives! Is it far? Will there be camels?"
+      },
+      {
+       "who": "Narrator",
+       "text": "Little Joseph had no idea how important he would be in God’s plan one day."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob",
+     "setFlags": [
+      "pack"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD said unto Jacob, Return unto the land of thy fathers, and to thy kindred; and I will be with thee. (Genesis 31:3)"
+      },
+      {
+       "who": "Jacob",
+       "text": "Twenty years. God has kept every word He spoke at Bethel. It’s time to go home… and to face my brother."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Return unto the land of thy fathers, and to thy kindred; and I will be with thee.",
+      "ref": "Genesis 31:3"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What kind of animals did Jacob ask for as his wages?",
+   "options": [
+    "Only white ones",
+    "Speckled, spotted and brown ones",
+    "Only camels",
+    "The biggest ones"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 30:32."
+  },
+  {
+   "q": "How many times did Laban change Jacob’s wages?",
+   "options": [
+    "Once",
+    "Three times",
+    "Ten times",
+    "Never"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "Genesis 31:7."
+  },
+  {
+   "q": "Who did Jacob say really gave him the cattle?",
+   "options": [
+    "Laban",
+    "God",
+    "Rachel",
+    "Esau"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 31:9."
+  },
+  {
+   "q": "What did the LORD tell Jacob to do?",
+   "options": [
+    "Stay in Haran forever",
+    "Return to the land of his fathers",
+    "Go to Egypt",
+    "Build a city"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 31:3."
+  },
+  {
+   "q": "How many years did Jacob serve Laban in all?",
+   "options": [
+    "7",
+    "14",
+    "20",
+    "40"
+   ],
+   "answer": 2,
+   "d": 3,
+   "explain": "Genesis 31:41."
+  }
+ ],
+ "reward": {
+  "xp": 90,
+  "card": "God Saw It All"
+ }
+}

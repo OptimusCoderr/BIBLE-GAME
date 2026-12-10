@@ -1,0 +1,593 @@
+{
+ "id": 31,
+ "environment": "village",
+ "spawn": [
+  0,
+  18
+ ],
+ "worldRadius": 50,
+ "characters": [
+  "Jacob",
+  "Rachel",
+  "Leah",
+  "Laban"
+ ],
+ "summary": "Far from home in Haran, Jacob meets Rachel at a well, works seven years that feel like days, and then the deceiver is deceived. Watch how God sees Leah, the one who felt unloved.",
+ "narration": [
+  "Jacob walked hundreds of miles from Bethel to Haran, the land of his mother’s family.",
+  "He came to a well in a field, with three flocks of sheep lying beside it, and a great stone covering its mouth.",
+  "He had no idea that the next person to walk up to that well would change his life."
+ ],
+ "keyVerse": {
+  "text": "And Jacob served seven years for Rachel; and they seemed unto him but a few days, for the love he had to her.",
+  "ref": "Genesis 29:20"
+ },
+ "lesson": "Jacob reaped what he had sown: the deceiver was deceived. Yet God was still at work, and He saw Leah when she felt unseen. Her heart turned from wanting people’s love to praising the LORD.",
+ "props": [
+  {
+   "type": "well",
+   "pos": [
+    0,
+    -6
+   ]
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    1.6,
+    -6
+   ],
+   "scale": 0.5,
+   "showWhen": "!rolled"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -6
+   ],
+   "showWhen": "rachel&!rolled"
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    6,
+    -10
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -6,
+    -12
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    8,
+    -2
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -4,
+    -16
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    10,
+    -14
+   ]
+  },
+  {
+   "type": "house",
+   "pos": [
+    -18,
+    10
+   ],
+   "rot": 0.6
+  },
+  {
+   "type": "house",
+   "pos": [
+    -24,
+    -2
+   ],
+   "rot": 1.2
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -14,
+    18
+   ]
+  },
+  {
+   "type": "table",
+   "kind": "feast",
+   "pos": [
+    -12,
+    4
+   ],
+   "showWhen": "wedding"
+  },
+  {
+   "type": "banner",
+   "pos": [
+    -8,
+    8
+   ],
+   "showWhen": "wedding"
+  },
+  {
+   "type": "fence",
+   "pos": [
+    18,
+    10
+   ]
+  },
+  {
+   "type": "oak",
+   "pos": [
+    26,
+    -24
+   ],
+   "scale": 1.5
+  },
+  {
+   "type": "rock",
+   "pos": [
+    -34,
+    -30
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "shepherd",
+   "name": "A shepherd of Haran",
+   "pos": [
+    4,
+    -2
+   ],
+   "look": {
+    "robe": "#8a7a5a",
+    "sash": "#5a3c22",
+    "hair": "#2b1d14",
+    "beard": true,
+    "staff": true
+   }
+  },
+  {
+   "id": "jacob",
+   "name": "Jacob",
+   "pos": [
+    -3,
+    -2
+   ],
+   "look": {
+    "robe": "#4a7a9a",
+    "sash": "#e8c46b",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8e0e8",
+    "staff": true
+   }
+  },
+  {
+   "id": "rachel",
+   "name": "Rachel",
+   "pos": [
+    -8,
+    -14
+   ],
+   "look": {
+    "robe": "#d87a8a",
+    "sash": "#f2d16b",
+    "hair": "#2b1d14",
+    "head": "veil",
+    "headColor": "#f6e2e8",
+    "staff": true
+   },
+   "showWhen": "!rachel"
+  },
+  {
+   "id": "rachelWell",
+   "name": "Rachel",
+   "pos": [
+    -2,
+    -9
+   ],
+   "look": {
+    "robe": "#d87a8a",
+    "sash": "#f2d16b",
+    "hair": "#2b1d14",
+    "head": "veil",
+    "headColor": "#f6e2e8",
+    "staff": true
+   },
+   "showWhen": "rachel"
+  },
+  {
+   "id": "laban",
+   "name": "Laban",
+   "pos": [
+    -14,
+    8
+   ],
+   "look": {
+    "robe": "#a8703a",
+    "sash": "#3a2a1a",
+    "hair": "#a09080",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#d8c09a"
+   }
+  },
+  {
+   "id": "leah",
+   "name": "Leah",
+   "pos": [
+    -17,
+    6
+   ],
+   "look": {
+    "robe": "#8a7ac0",
+    "sash": "#e8c46b",
+    "hair": "#3b2a1e",
+    "head": "veil",
+    "headColor": "#e6e0f2"
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "A Stranger at the Well",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "shepherd",
+     "text": "Talk to the shepherds at the well",
+     "lines": [
+      {
+       "who": "Jacob",
+       "text": "My brethren, whence be ye?"
+      },
+      {
+       "who": "A shepherd of Haran",
+       "text": "Of Haran are we."
+      },
+      {
+       "who": "Jacob",
+       "text": "Know ye Laban the son of Nahor?"
+      },
+      {
+       "who": "A shepherd of Haran",
+       "text": "We know him. And see, Rachel his daughter cometh with the sheep."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "rachel",
+     "text": "Meet Rachel",
+     "setFlags": [
+      "rachel"
+     ],
+     "lines": [
+      {
+       "who": "Rachel",
+       "text": "Hello! You’re a stranger here. These are my father’s sheep. I keep them myself."
+      },
+      {
+       "who": "Narrator",
+       "text": "Jacob can hardly speak. This is his own cousin, the daughter of his mother’s brother."
+      }
+     ]
+    },
+    {
+     "type": "timing",
+     "text": "Help Jacob roll the great stone away",
+     "prompt": "That stone usually takes several shepherds! Heave at just the right moment.",
+     "theme": "stone",
+     "rounds": 3,
+     "speed": 0.9,
+     "pos": [
+      0,
+      -6
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "rolled"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Jacob went near, and rolled the stone from the well’s mouth, and watered the flock of Laban his mother’s brother. (Genesis 29:10)"
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Water Laban’s flock",
+     "prompt": "Give each sheep a drink.",
+     "theme": "sheep",
+     "count": 10
+    },
+    {
+     "type": "talk",
+     "npc": "rachelWell",
+     "text": "Talk to Rachel",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Jacob kissed Rachel, and lifted up his voice, and wept. And Jacob told Rachel that he was her father’s brother, and that he was Rebekah’s son. (Genesis 29:11-12)"
+      },
+      {
+       "who": "Rachel",
+       "text": "Rebekah’s son? My aunt? I must run and tell my father!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Seven Years",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "laban",
+     "text": "Talk to Laban",
+     "lines": [
+      {
+       "who": "Laban",
+       "text": "Surely thou art my bone and my flesh! Stay with us. But tell me, what shall thy wages be?"
+      },
+      {
+       "who": "Jacob",
+       "text": "I will serve thee seven years for Rachel thy younger daughter."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Jacob served seven years for Rachel; and they seemed unto him but a few days, for the love he had to her. (Genesis 29:20)"
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Seven years of work",
+     "prompt": "Tap each year as Jacob works for Rachel.",
+     "theme": "days",
+     "count": 7,
+     "setFlags": [
+      "wedding"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Seven years pass like seven days. At last Laban throws a great wedding feast."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "jacob",
+     "text": "Talk to Jacob the morning after the wedding",
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "The bride was veiled all evening. In the morning, Jacob saw her face. It was not Rachel. It was her older sister, Leah."
+      },
+      {
+       "who": "Jacob",
+       "text": "What is this thou hast done unto me? Did not I serve with thee for Rachel? Wherefore then hast thou beguiled me?"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "laban",
+     "text": "Hear Laban’s answer",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "It must not be so done in our country, to give the younger before the firstborn. (Genesis 29:26)"
+      },
+      {
+       "who": "Laban",
+       "text": "Finish her week, and you shall have Rachel too, for another seven years of service."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "The deceiver deceived",
+     "prompt": "Jacob tricked his blind father by pretending to be the older brother. Now he was tricked with the older sister. What does this show?",
+     "options": [
+      {
+       "text": "We reap what we sow, and God was teaching Jacob",
+       "correct": true,
+       "reply": "“Whatsoever a man soweth, that shall he also reap” (Galatians 6:7). Jacob now knew how it felt to be deceived."
+      },
+      {
+       "text": "Laban was just being fair",
+       "reply": "Laban was deceitful too. But Jacob was tasting the bitter fruit of his own earlier trick."
+      },
+      {
+       "text": "It was all a funny accident",
+       "reply": "It wasn’t an accident, and it caused years of sorrow in Jacob’s family."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "The LORD Saw Leah",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "leah",
+     "text": "Talk to Leah",
+     "lines": [
+      {
+       "who": "Leah",
+       "text": "Everyone knows Jacob loves Rachel, not me. I’m the one he didn’t choose."
+      },
+      {
+       "who": "Scripture",
+       "text": "And when the LORD saw that Leah was hated, he opened her womb. (Genesis 29:31)"
+      },
+      {
+       "who": "Leah",
+       "text": "I named my first son Reuben: “Surely now my husband will love me.” But he still didn’t."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Leah’s heart",
+     "prompt": "Leah kept hoping that having sons would make Jacob love her. Where could she find the love she longed for?",
+     "options": [
+      {
+       "text": "In the LORD, who saw her all along",
+       "correct": true,
+       "reply": "With her fourth son she said, “Now will I praise the LORD” and named him Judah (Genesis 29:35). From Judah would come King David, and Jesus!"
+      },
+      {
+       "text": "Only if Jacob changed his mind",
+       "reply": "People’s love can let us down. Leah found her joy in God."
+      },
+      {
+       "text": "Nowhere; she was forgotten",
+       "reply": "God never forgot Leah. He saw her."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "leah",
+     "text": "Talk to Leah again",
+     "lines": [
+      {
+       "who": "Leah",
+       "text": "I have a fourth son now. I’m not naming him after my sadness this time."
+      },
+      {
+       "who": "Scripture",
+       "text": "And she conceived again, and bare a son: and she said, Now will I praise the LORD: therefore she called his name Judah. (Genesis 29:35)"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "And Jacob served seven years for Rachel; and they seemed unto him but a few days, for the love he had to her.",
+      "ref": "Genesis 29:20"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where did Jacob meet Rachel?",
+   "options": [
+    "At a well",
+    "In a tent",
+    "In the market",
+    "At a wedding"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 29:9-10."
+  },
+  {
+   "q": "How many years did Jacob first work for Rachel?",
+   "options": [
+    "Three",
+    "Seven",
+    "Ten",
+    "Twenty"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 29:20."
+  },
+  {
+   "q": "Who did Laban give Jacob instead of Rachel?",
+   "options": [
+    "Rebekah",
+    "Leah",
+    "Dinah",
+    "Zilpah"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 29:23-25."
+  },
+  {
+   "q": "How did the seven years seem to Jacob?",
+   "options": [
+    "Like forever",
+    "But a few days",
+    "Very hard",
+    "Boring"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "“For the love he had to her” (Genesis 29:20)."
+  },
+  {
+   "q": "What did Leah say when Judah was born?",
+   "options": [
+    "“Now will I praise the LORD”",
+    "“Now my husband will love me”",
+    "“God has heard me”",
+    "“I am rich”"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 29:35."
+  },
+  {
+   "q": "What did Jacob do when he first saw Rachel?",
+   "options": [
+    "Ran away",
+    "Rolled the stone from the well and watered her sheep",
+    "Sang a song",
+    "Asked for food"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 29:10."
+  }
+ ],
+ "secrets": [
+  {
+   "pos": [
+    26,
+    -24
+   ],
+   "discovers": 32,
+   "hint": "Under the great oak, the shepherds whisper about Jacob’s strange spotted flocks."
+  }
+ ],
+ "reward": {
+  "xp": 110,
+  "card": "Seven Years Like Days"
+ }
+}
