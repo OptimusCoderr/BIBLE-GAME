@@ -1,0 +1,586 @@
+{
+ "id": 1,
+ "environment": "creation",
+ "mood": "wonder",
+ "spawn": [
+  0,
+  12
+ ],
+ "worldRadius": 44,
+ "characters": [
+  "God (unseen)",
+  "Adam",
+  "Eve"
+ ],
+ "summary": "Walk through the six days of creation as God speaks light, sky, land, stars, creatures and people into being — then rest on the seventh day.",
+ "narration": [
+  "Before there were mountains or oceans, before the first sunrise, there was God.",
+  "The earth was empty and dark, and deep waters covered everything. But the Spirit of God was moving over the waters.",
+  "Then God spoke — and everything began to change. Walk through the days of creation and watch what God makes!"
+ ],
+ "keyVerse": {
+  "text": "In the beginning God created the heaven and the earth.",
+  "ref": "Genesis 1:1"
+ },
+ "lesson": "God made everything there is, and everything He made was very good — including you!",
+ "props": [
+  {
+   "type": "light",
+   "pos": [
+    0,
+    -34
+   ],
+   "showWhen": "day1&!day4"
+  },
+  {
+   "type": "sun",
+   "pos": [
+    -90,
+    -170
+   ],
+   "y": 80,
+   "showWhen": "day4"
+  },
+  {
+   "type": "moon",
+   "pos": [
+    110,
+    -150
+   ],
+   "y": 55,
+   "showWhen": "day4"
+  },
+  {
+   "type": "cloud",
+   "pos": [
+    -30,
+    -60
+   ],
+   "y": 26,
+   "showWhen": "day2"
+  },
+  {
+   "type": "cloud",
+   "pos": [
+    40,
+    -50
+   ],
+   "y": 30,
+   "showWhen": "day2"
+  },
+  {
+   "type": "cloud",
+   "pos": [
+    10,
+    60
+   ],
+   "y": 28,
+   "showWhen": "day2"
+  },
+  {
+   "type": "flock",
+   "pos": [
+    0,
+    -12
+   ],
+   "y": 10,
+   "kind": "bird",
+   "showWhen": "day5"
+  },
+  {
+   "type": "flock",
+   "pos": [
+    -20,
+    10
+   ],
+   "y": 14,
+   "kind": "dove",
+   "showWhen": "day5"
+  },
+  {
+   "type": "fish",
+   "pos": [
+    0,
+    -50
+   ],
+   "y": 0.1,
+   "showWhen": "day5"
+  },
+  {
+   "type": "fish",
+   "pos": [
+    45,
+    -10
+   ],
+   "y": 0.1,
+   "showWhen": "day5"
+  },
+  {
+   "type": "animal",
+   "kind": "lion",
+   "pos": [
+    -14,
+    -22
+   ],
+   "showWhen": "day6"
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -10,
+    -26
+   ],
+   "showWhen": "day6"
+  },
+  {
+   "type": "animal",
+   "kind": "elephant",
+   "pos": [
+    18,
+    -24
+   ],
+   "showWhen": "day6"
+  },
+  {
+   "type": "animal",
+   "kind": "giraffe",
+   "pos": [
+    22,
+    -14
+   ],
+   "showWhen": "day6"
+  },
+  {
+   "type": "animal",
+   "kind": "deer",
+   "pos": [
+    -22,
+    -6
+   ],
+   "showWhen": "day6"
+  },
+  {
+   "type": "animal",
+   "kind": "rabbit",
+   "pos": [
+    -6,
+    -16
+   ],
+   "showWhen": "day6"
+  },
+  {
+   "type": "animal",
+   "kind": "horse",
+   "pos": [
+    14,
+    4
+   ],
+   "showWhen": "day6"
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    -18,
+    8
+   ],
+   "showWhen": "day6"
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    0,
+    -32
+   ],
+   "showWhen": "day3"
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    -4,
+    -30
+   ],
+   "showWhen": "day3"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "adam",
+   "name": "Adam",
+   "pos": [
+    -3,
+    -26
+   ],
+   "look": {
+    "robe": "#d8c9a0",
+    "sash": "#7a9a4a",
+    "hair": "#4a3020",
+    "skin": "#c68a5f",
+    "beard": true
+   },
+   "showWhen": "day6"
+  },
+  {
+   "id": "eve",
+   "name": "Eve",
+   "pos": [
+    -1,
+    -27
+   ],
+   "look": {
+    "robe": "#e8d7b0",
+    "sash": "#c97a6a",
+    "hair": "#2b1d14",
+    "skin": "#c68a5f"
+   },
+   "showWhen": "day6"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "In the Beginning",
+   "steps": [
+    {
+     "type": "activate",
+     "text": "Day 1: Walk to the glowing place and listen",
+     "pos": [
+      0,
+      0
+     ],
+     "label": "Listen",
+     "setFlags": [
+      "day1"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters. (Genesis 1:2)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And God said, Let there be light: and there was light. (Genesis 1:3)"
+      },
+      {
+       "who": "Narrator",
+       "text": "God saw that the light was good. He called the light Day, and the darkness Night. That was the first day."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Day 2: Look up as God makes the sky",
+     "pos": [
+      9,
+      -8
+     ],
+     "label": "Look up",
+     "setFlags": [
+      "day2"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And God said, Let there be a firmament in the midst of the waters, and let it divide the waters from the waters. (Genesis 1:6)"
+      },
+      {
+       "who": "Narrator",
+       "text": "God stretched out the sky, with waters below and clouds above. He called it Heaven. That was the second day."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Day 3: Watch the dry land appear",
+     "pos": [
+      -9,
+      -12
+     ],
+     "label": "Watch",
+     "setFlags": [
+      "day3"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And God said, Let the waters under the heaven be gathered together unto one place, and let the dry land appear: and it was so. (Genesis 1:9)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And God said, Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itself, upon the earth: and it was so. (Genesis 1:11)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Hills rose, seas gathered, and green things burst up everywhere — grass, flowers and trees full of fruit. That was the third day."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Lights, Fins and Feathers",
+   "steps": [
+    {
+     "type": "activate",
+     "text": "Day 4: Climb the rise and look to the heavens",
+     "pos": [
+      0,
+      -20
+     ],
+     "label": "Look to the sky",
+     "setFlags": [
+      "day4"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also. (Genesis 1:16)"
+      },
+      {
+       "who": "Narrator",
+       "text": "The sun, the moon and countless stars — God set them in the sky to mark days, seasons and years. That was the fourth day."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Day 5: Visit the water's edge",
+     "pos": [
+      0,
+      -38
+     ],
+     "label": "Watch the waters",
+     "setFlags": [
+      "day5"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And God said, Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth in the open firmament of heaven. (Genesis 1:20)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Fish flashed through the seas and birds swooped through the sky! God blessed them and told them to fill the earth. That was the fifth day."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Very Good",
+   "steps": [
+    {
+     "type": "activate",
+     "text": "Day 6: Return to the meadow",
+     "pos": [
+      -6,
+      -24
+     ],
+     "label": "Watch",
+     "setFlags": [
+      "day6"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "On the sixth day God made animals of every kind — cattle, creeping things and wild beasts."
+      },
+      {
+       "who": "Scripture",
+       "text": "So God created man in his own image, in the image of God created he him; male and female created he them. (Genesis 1:27)"
+      },
+      {
+       "who": "Narrator",
+       "text": "God made the first man and woman, Adam and Eve, and gave them a wonderful job: to care for His world."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "adam",
+     "text": "Greet Adam",
+     "lines": [
+      {
+       "who": "Adam",
+       "text": "Welcome, friend! Look at everything God has made — every creature, every tree, every star."
+      },
+      {
+       "who": "Eve",
+       "text": "And He made us to know Him and to take care of it all."
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "text": "Remember the days",
+     "prompt": "Match each day to what God made on it.",
+     "pairs": [
+      [
+       "Day 1",
+       "Light"
+      ],
+      [
+       "Day 2",
+       "Sky"
+      ],
+      [
+       "Day 3",
+       "Land & plants"
+      ],
+      [
+       "Day 4",
+       "Sun, moon & stars"
+      ],
+      [
+       "Day 5",
+       "Fish & birds"
+      ],
+      [
+       "Day 6",
+       "Animals & people"
+      ]
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Day 7: Rest on the quiet hill",
+     "pos": [
+      12,
+      8
+     ],
+     "label": "Rest",
+     "setFlags": [
+      "day7"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day. (Genesis 1:31)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And God blessed the seventh day, and sanctified it: because that in it he had rested from all his work which God created and made. (Genesis 2:3)"
+      },
+      {
+       "who": "Narrator",
+       "text": "God wasn't tired — He rested to enjoy His finished work and to give us a day of rest, too."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "In the beginning God created the heaven and the earth.",
+      "ref": "Genesis 1:1"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did God create first, on Day 1?",
+   "options": [
+    "Light",
+    "Animals",
+    "The sun",
+    "People"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "God said, “Let there be light” (Genesis 1:3)."
+  },
+  {
+   "q": "What did God do on the seventh day?",
+   "options": [
+    "Made the oceans",
+    "Rested and blessed the day",
+    "Made people",
+    "Planted a garden"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "God rested and blessed the seventh day (Genesis 2:3)."
+  },
+  {
+   "q": "In whose image did God create people?",
+   "options": [
+    "The angels’",
+    "The animals’",
+    "His own image",
+    "Nobody’s"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "“So God created man in his own image” (Genesis 1:27)."
+  },
+  {
+   "q": "What did God say about everything He had made?",
+   "options": [
+    "It was very good",
+    "It was almost done",
+    "It was too big",
+    "It needed fixing"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "“Behold, it was very good” (Genesis 1:31)."
+  },
+  {
+   "q": "On which day did God make the sun, moon and stars?",
+   "options": [
+    "Day 2",
+    "Day 4",
+    "Day 6",
+    "Day 7"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "The great lights were made on the fourth day (Genesis 1:14-19)."
+  },
+  {
+   "q": "Which creatures were made on Day 5?",
+   "options": [
+    "Lions and lambs",
+    "Fish and birds",
+    "Trees and flowers",
+    "Adam and Eve"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Sea creatures and birds came on the fifth day (Genesis 1:20-23)."
+  },
+  {
+   "q": "According to Genesis 1:2, what moved upon the face of the waters?",
+   "options": [
+    "A great wind",
+    "The Spirit of God",
+    "A whale",
+    "The moon"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "“The Spirit of God moved upon the face of the waters” (Genesis 1:2)."
+  },
+  {
+   "q": "What names did God give the light and the darkness?",
+   "options": [
+    "Day and Night",
+    "Sun and Moon",
+    "Morning and Evening",
+    "Heaven and Earth"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "“God called the light Day, and the darkness he called Night” (Genesis 1:5)."
+  }
+ ],
+ "reward": {
+  "xp": 150,
+  "card": "Let There Be Light"
+ }
+}

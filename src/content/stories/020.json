@@ -1,0 +1,402 @@
+{
+ "id": 20,
+ "environment": "wildernessCamp",
+ "spawn": [
+  0,
+  14
+ ],
+ "worldRadius": 44,
+ "characters": [
+  "Abraham",
+  "Sarah",
+  "Three visitors"
+ ],
+ "summary": "In the heat of the day, three mysterious visitors come to Abraham’s tent. Help Abraham welcome them — and hear an amazing promise.",
+ "narration": [
+  "Abraham (God had given Abram a new name) was sitting in his tent door in the heat of the day, by the oaks of Mamre.",
+  "He looked up and saw three men standing nearby.",
+  "Abraham ran to welcome them. He didn’t know it yet, but these visitors brought a message from the LORD."
+ ],
+ "keyVerse": {
+  "text": "Is any thing too hard for the LORD?",
+  "ref": "Genesis 18:14"
+ },
+ "lesson": "Nothing is too hard for God. And welcoming others with kindness honors Him (Hebrews 13:2).",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    2,
+    -2
+   ],
+   "color": "#d9c3a0"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -6,
+    2
+   ],
+   "color": "#c9a87a"
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -10,
+    -14
+   ],
+   "scale": 1.4
+  },
+  {
+   "type": "oak",
+   "pos": [
+    -16,
+    -10
+   ],
+   "scale": 1.2
+  },
+  {
+   "type": "well",
+   "pos": [
+    16,
+    8
+   ]
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -6,
+    7
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "cow",
+   "pos": [
+    14,
+    -10
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    18,
+    -4
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    -20,
+    8
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "abraham",
+   "name": "Abraham",
+   "pos": [
+    4,
+    2
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#cfc6b8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   }
+  },
+  {
+   "id": "sarah",
+   "name": "Sarah",
+   "pos": [
+    -4,
+    5
+   ],
+   "look": {
+    "robe": "#b0566a",
+    "sash": "#e8c46b",
+    "hair": "#a09080",
+    "head": "veil",
+    "headColor": "#e9d9c0"
+   }
+  },
+  {
+   "id": "v1",
+   "name": "Visitor",
+   "pos": [
+    -9,
+    -10
+   ],
+   "look": {
+    "robe": "#fbf6ea",
+    "sash": "#e8d39a",
+    "hair": "#c9a15e",
+    "glow": true
+   }
+  },
+  {
+   "id": "v2",
+   "name": "Visitor",
+   "pos": [
+    -7,
+    -12
+   ],
+   "look": {
+    "robe": "#fbf6ea",
+    "sash": "#e8d39a",
+    "hair": "#c9a15e",
+    "glow": true
+   }
+  },
+  {
+   "id": "v3",
+   "name": "Visitor",
+   "pos": [
+    -11,
+    -11
+   ],
+   "look": {
+    "robe": "#fbf6ea",
+    "sash": "#e8d39a",
+    "hair": "#c9a15e",
+    "glow": true
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Welcome Strangers",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abraham",
+     "text": "Talk to Abraham",
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Abraham ran from the tent door to meet the visitors and bowed low to the ground."
+      },
+      {
+       "who": "Abraham",
+       "text": "Let a little water, I pray you, be fetched, and wash your feet, and rest yourselves under the tree. (Genesis 18:4) — Quick, friend, please bring water from the well!"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Fetch water from the well",
+     "item": "water",
+     "count": 2,
+     "spawns": [
+      [
+       14,
+       6
+      ],
+      [
+       18,
+       10
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Bring the water to the visitors under the oak",
+     "pos": [
+      -8,
+      -8
+     ],
+     "radius": 3.5
+    },
+    {
+     "type": "talk",
+     "npc": "sarah",
+     "text": "Help Sarah prepare bread",
+     "lines": [
+      {
+       "who": "Abraham",
+       "text": "Make ready quickly three measures of fine meal, knead it, and make cakes upon the hearth. (Genesis 18:6)"
+      },
+      {
+       "who": "Sarah",
+       "text": "The loaves are cooling by the fire. Will you carry them to our guests?"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Collect the fresh loaves",
+     "item": "bread",
+     "count": 3,
+     "spawns": [
+      [
+       -7,
+       9
+      ],
+      [
+       -5,
+       9.5
+      ],
+      [
+       -8,
+       7
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Serve the bread to the visitors",
+     "pos": [
+      -8,
+      -8
+     ],
+     "radius": 3.5,
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Abraham stood by them under the tree while they ate (Genesis 18:8)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Is Anything Too Hard?",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "v1",
+     "text": "Listen to the visitor",
+     "lines": [
+      {
+       "who": "Visitor",
+       "text": "Where is Sarah thy wife? … Sarah thy wife shall have a son. (Genesis 18:9-10)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Sarah was listening at the tent door. She and Abraham were very old — so Sarah laughed to herself."
+      },
+      {
+       "who": "Scripture",
+       "text": "Is any thing too hard for the LORD? At the time appointed I will return unto thee, according to the time of life, and Sarah shall have a son. (Genesis 18:14)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Answer the question",
+     "prompt": "“Is any thing too hard for the LORD?”",
+     "options": [
+      {
+       "text": "No — nothing is too hard for God!",
+       "correct": true,
+       "reply": "Exactly! A year later Sarah had a baby boy named Isaac, which means “laughter.” Sarah said, “God hath made me to laugh” (Genesis 21:6)."
+      },
+      {
+       "text": "Some things are too hard",
+       "reply": "It looked impossible to Sarah too — but listen again to the question in Genesis 18:14."
+      },
+      {
+       "text": "Only if we’re young enough",
+       "reply": "Abraham was about 100 and Sarah about 90! Age is no problem for God."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Is any thing too hard for the LORD?",
+      "ref": "Genesis 18:14"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where was Abraham sitting when the visitors came?",
+   "options": [
+    "On a mountain",
+    "In his tent door",
+    "By the sea",
+    "In a palace"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 18:1."
+  },
+  {
+   "q": "How many visitors came to Abraham?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Twelve"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "Three men stood by him (Genesis 18:2)."
+  },
+  {
+   "q": "What did Sarah do when she heard she would have a son?",
+   "options": [
+    "Cried",
+    "Laughed",
+    "Sang",
+    "Left"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Sarah laughed within herself (Genesis 18:12)."
+  },
+  {
+   "q": "What was the name of the son God promised?",
+   "options": [
+    "Isaac",
+    "Ishmael",
+    "Jacob",
+    "Joseph"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Isaac was born just as God said (Genesis 21:1-3)."
+  },
+  {
+   "q": "What did Abraham offer the visitors to wash?",
+   "options": [
+    "Their hands",
+    "Their feet",
+    "Their cloaks",
+    "Their camels"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "“Wash your feet, and rest yourselves under the tree” (Genesis 18:4)."
+  },
+  {
+   "q": "Near what place did this happen?",
+   "options": [
+    "The oaks (plains) of Mamre",
+    "Mount Sinai",
+    "Babel",
+    "Egypt"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "Genesis 18:1."
+  }
+ ],
+ "reward": {
+  "xp": 110,
+  "card": "Nothing Too Hard"
+ }
+}

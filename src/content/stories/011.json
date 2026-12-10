@@ -1,0 +1,324 @@
+{
+ "id": 11,
+ "environment": "mountain",
+ "spawn": [
+  0,
+  6
+ ],
+ "worldRadius": 30,
+ "characters": [
+  "Noah",
+  "Noah’s family"
+ ],
+ "summary": "The ark rests on the mountains of Ararat. Help Noah send out the raven and the dove, and wait for a sign of new life.",
+ "narration": [
+  "The rain had stopped, and slowly the waters began to go down.",
+  "The ark came to rest on the mountains of Ararat (Genesis 8:4). But was the land dry yet?",
+  "Noah had a plan — he would send out birds to find out."
+ ],
+ "keyVerse": {
+  "text": "And the dove came in to him in the evening; and, lo, in her mouth was an olive leaf pluckt off: so Noah knew that the waters were abated from off the earth.",
+  "ref": "Genesis 8:11"
+ },
+ "lesson": "Noah waited patiently for God’s timing. God always brings new life and hope after the storm.",
+ "props": [
+  {
+   "type": "ark",
+   "kind": "full",
+   "pos": [
+    0,
+    -12
+   ],
+   "rot": -1.5708
+  },
+  {
+   "type": "flock",
+   "pos": [
+    0,
+    -12
+   ],
+   "y": 12,
+   "kind": "raven",
+   "showWhen": "raven&!olive"
+  },
+  {
+   "type": "flock",
+   "pos": [
+    0,
+    -12
+   ],
+   "y": 10,
+   "kind": "dove",
+   "showWhen": "dove3"
+  },
+  {
+   "type": "cloud",
+   "pos": [
+    -30,
+    -40
+   ],
+   "y": 25
+  },
+  {
+   "type": "cloud",
+   "pos": [
+    35,
+    -20
+   ],
+   "y": 28
+  },
+  {
+   "type": "rock",
+   "pos": [
+    8,
+    4
+   ]
+  },
+  {
+   "type": "rock",
+   "pos": [
+    -9,
+    2
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "noah",
+   "name": "Noah",
+   "pos": [
+    5,
+    -6
+   ],
+   "look": {
+    "robe": "#8c6a4a",
+    "sash": "#3d2b1a",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#d9c8a8"
+   }
+  },
+  {
+   "id": "wife",
+   "name": "Noah’s wife",
+   "pos": [
+    -6,
+    -5
+   ],
+   "look": {
+    "robe": "#9a6a8a",
+    "sash": "#e8c46b",
+    "hair": "#d9d2c5",
+    "head": "veil",
+    "headColor": "#c9b8d8"
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Is the Land Dry?",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "noah",
+     "text": "Talk to Noah",
+     "lines": [
+      {
+       "who": "Noah",
+       "text": "We have waited many days. Let’s open the window and see whether the land is dry."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Send out the raven",
+     "pos": [
+      -3,
+      -8
+     ],
+     "label": "Release the raven",
+     "setFlags": [
+      "raven"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he sent forth a raven, which went forth to and fro, until the waters were dried up from off the earth. (Genesis 8:7)"
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Send out the dove",
+     "pos": [
+      -3,
+      -8
+     ],
+     "label": "Release the dove",
+     "setFlags": [
+      "dove1"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "But the dove found no rest for the sole of her foot, and she returned unto him into the ark, for the waters were on the face of the whole earth. (Genesis 8:9)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Noah gently reached out his hand and brought the dove back inside."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Seven More Days",
+   "steps": [
+    {
+     "type": "tapCount",
+     "text": "Wait seven more days",
+     "prompt": "Noah “stayed yet other seven days” (Genesis 8:10). Tap each day as it passes.",
+     "theme": "days",
+     "count": 7
+    },
+    {
+     "type": "activate",
+     "text": "Send out the dove again",
+     "pos": [
+      -3,
+      -8
+     ],
+     "label": "Release the dove",
+     "setFlags": [
+      "olive"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the dove came in to him in the evening; and, lo, in her mouth was an olive leaf pluckt off: so Noah knew that the waters were abated from off the earth. (Genesis 8:11)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "noah",
+     "text": "Show Noah the olive leaf",
+     "lines": [
+      {
+       "who": "Noah",
+       "text": "An olive leaf! Trees are growing again. God has not forgotten us!"
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Send the dove out one last time",
+     "pos": [
+      -3,
+      -8
+     ],
+     "label": "Release the dove",
+     "setFlags": [
+      "dove3"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Noah waited another seven days and sent the dove out once more. This time she did not come back — she had found a home in the new, clean world (Genesis 8:12)."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "What does it mean?",
+     "prompt": "What did the olive leaf tell Noah?",
+     "options": [
+      {
+       "text": "The waters were going down and new life was growing",
+       "correct": true,
+       "reply": "Yes! After the storm, God was bringing new life. The dove with an olive leaf is still a picture of peace and hope today."
+      },
+      {
+       "text": "It was time for lunch",
+       "reply": "Ha! Noah wasn’t hungry for leaves. Read Genesis 8:11 again."
+      },
+      {
+       "text": "The flood was just beginning",
+       "reply": "No — the flood was ending! Think about what a growing leaf means."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the dove bring back in her mouth?",
+   "options": [
+    "A fish",
+    "An olive leaf",
+    "A flower",
+    "A stone"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 8:11."
+  },
+  {
+   "q": "Which bird did Noah send out first?",
+   "options": [
+    "A dove",
+    "An eagle",
+    "A raven",
+    "A sparrow"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "He sent forth a raven first (Genesis 8:7)."
+  },
+  {
+   "q": "Why did the dove return the first time?",
+   "options": [
+    "She was hungry",
+    "She found no rest for her foot",
+    "She was scared of the raven",
+    "Noah called her"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "The waters still covered the earth (Genesis 8:9)."
+  },
+  {
+   "q": "How many days did Noah wait before sending the dove again?",
+   "options": [
+    "Three",
+    "Seven",
+    "Forty",
+    "One"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "“He stayed yet other seven days” (Genesis 8:10)."
+  },
+  {
+   "q": "On which mountains did the ark rest?",
+   "options": [
+    "Sinai",
+    "Ararat",
+    "Carmel",
+    "Zion"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "The mountains of Ararat (Genesis 8:4)."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "The Olive Leaf"
+ }
+}

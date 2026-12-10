@@ -1,0 +1,708 @@
+{
+ "id": 9,
+ "environment": "plains",
+ "spawn": [
+  0,
+  16
+ ],
+ "worldRadius": 54,
+ "characters": [
+  "Noah",
+  "Noah’s wife",
+  "Shem",
+  "Ham",
+  "Japheth"
+ ],
+ "summary": "Help Noah and his family build the great ark, gather food, and lead the animals in two by two before the rain begins.",
+ "narration": [
+  "Many years after Eden, the world had become full of violence, and people had turned away from God.",
+  "But one man still walked with God. “Noah found grace in the eyes of the LORD.” (Genesis 6:8)",
+  "God told Noah that a great flood was coming, and gave him a giant task: build an ark to keep his family and the animals safe. Noah will need your help!"
+ ],
+ "keyVerse": {
+  "text": "Thus did Noah; according to all that God commanded him, so did he.",
+  "ref": "Genesis 6:22"
+ },
+ "lesson": "Noah trusted and obeyed God even when it seemed strange to others. Faith means doing what God says before we see the result.",
+ "props": [
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -12
+   ],
+   "showWhen": "!ark1"
+  },
+  {
+   "type": "logPile",
+   "pos": [
+    6,
+    -6
+   ],
+   "showWhen": "!ark3"
+  },
+  {
+   "type": "ark",
+   "kind": "frame",
+   "pos": [
+    0,
+    -14
+   ],
+   "rot": -1.5708,
+   "showWhen": "ark1&!ark2"
+  },
+  {
+   "type": "ark",
+   "kind": "hull",
+   "pos": [
+    0,
+    -14
+   ],
+   "rot": -1.5708,
+   "showWhen": "ark2&!ark3"
+  },
+  {
+   "type": "ark",
+   "kind": "full",
+   "pos": [
+    0,
+    -14
+   ],
+   "rot": -1.5708,
+   "showWhen": "ark3"
+  },
+  {
+   "type": "house",
+   "pos": [
+    -16,
+    8
+   ],
+   "rot": 0.4
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -22,
+    2
+   ]
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    -12,
+    14
+   ]
+  },
+  {
+   "type": "fence",
+   "pos": [
+    18,
+    18
+   ]
+  },
+  {
+   "type": "rain",
+   "pos": [
+    0,
+    0
+   ],
+   "showWhen": "rain"
+  },
+  {
+   "type": "cloud",
+   "pos": [
+    -20,
+    -30
+   ],
+   "y": 22,
+   "showWhen": "rain"
+  },
+  {
+   "type": "cloud",
+   "pos": [
+    20,
+    -20
+   ],
+   "y": 24,
+   "showWhen": "rain"
+  },
+  {
+   "type": "cloud",
+   "pos": [
+    0,
+    20
+   ],
+   "y": 22,
+   "showWhen": "rain"
+  },
+  {
+   "type": "tree",
+   "pos": [
+    -40,
+    -40
+   ],
+   "scale": 1.8
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    40,
+    34
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "noah",
+   "name": "Noah",
+   "pos": [
+    4,
+    -2
+   ],
+   "look": {
+    "robe": "#8c6a4a",
+    "sash": "#3d2b1a",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#d9c8a8"
+   }
+  },
+  {
+   "id": "wife",
+   "name": "Noah’s wife",
+   "pos": [
+    -12,
+    10
+   ],
+   "look": {
+    "robe": "#9a6a8a",
+    "sash": "#e8c46b",
+    "hair": "#d9d2c5",
+    "head": "veil",
+    "headColor": "#c9b8d8"
+   }
+  },
+  {
+   "id": "shem",
+   "name": "Shem",
+   "pos": [
+    10,
+    2
+   ],
+   "look": {
+    "robe": "#6a8ab0",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true
+   }
+  },
+  {
+   "id": "ham",
+   "name": "Ham",
+   "pos": [
+    -6,
+    4
+   ],
+   "look": {
+    "robe": "#b07a4a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true
+   }
+  },
+  {
+   "id": "japheth",
+   "name": "Japheth",
+   "pos": [
+    8,
+    8
+   ],
+   "look": {
+    "robe": "#7aa06a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Build the Ark",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "noah",
+     "text": "Talk to Noah",
+     "lines": [
+      {
+       "who": "Noah",
+       "text": "Friend, God has spoken to me. A flood is coming, and He has told me exactly what to build."
+      },
+      {
+       "who": "Scripture",
+       "text": "Make thee an ark of gopher wood; rooms shalt thou make in the ark, and shalt pitch it within and without with pitch. (Genesis 6:14)"
+      },
+      {
+       "who": "Noah",
+       "text": "It must be 300 cubits long — longer than a football field! Will you help us gather wood from the forest?"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather gopher wood in the western forest",
+     "item": "log",
+     "count": 8,
+     "scatter": {
+      "center": [
+       -26,
+       -24
+      ],
+      "radius": 10,
+      "seed": 91
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Bring the wood to the building site",
+     "pos": [
+      0,
+      -7
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "ark1"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Noah and his sons raise the great frame — keel and ribs as tall as trees!"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather more wood in the eastern forest",
+     "item": "log",
+     "count": 8,
+     "scatter": {
+      "center": [
+       26,
+       -26
+      ],
+      "radius": 10,
+      "seed": 92
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Bring the wood to build the walls",
+     "pos": [
+      0,
+      -7
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "ark2"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Plank by plank, the walls go up. Three decks, just as God said (Genesis 6:16)."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Find pots of pitch to seal the ark",
+     "item": "pitch",
+     "count": 4,
+     "scatter": {
+      "center": [
+       -28,
+       14
+      ],
+      "radius": 8,
+      "seed": 93
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Seal the ark with pitch",
+     "pos": [
+      0,
+      -7
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "ark3"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "The ark is finished — with a roof, a window and a great door in its side."
+      },
+      {
+       "who": "Scripture",
+       "text": "Thus did Noah; according to all that God commanded him, so did he. (Genesis 6:22)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Food for the Journey",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "wife",
+     "text": "Talk to Noah’s wife",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And take thou unto thee of all food that is eaten, and thou shalt gather it to thee; and it shall be for food for thee, and for them. (Genesis 6:21)"
+      },
+      {
+       "who": "Noah’s wife",
+       "text": "So many mouths to feed! Please gather the baskets of food from the fields to the east."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather baskets of food",
+     "item": "basket",
+     "count": 6,
+     "scatter": {
+      "center": [
+       24,
+       14
+      ],
+      "radius": 9,
+      "seed": 94
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Carry the food to the ark’s door",
+     "pos": [
+      -4,
+      -9.5
+     ],
+     "radius": 3,
+     "setFlags": [
+      "food"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Two by Two",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "shem",
+     "text": "Talk to Shem",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And of every living thing of all flesh, two of every sort shalt thou bring into the ark, to keep them alive with thee; they shall be male and female. (Genesis 6:19)"
+      },
+      {
+       "who": "Shem",
+       "text": "The animals are coming! Find each pair and lead them to the ark. They’ll follow you."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Find the elephants and lead them",
+     "item": "animal:elephant",
+     "count": 1,
+     "follow": true,
+     "spawns": [
+      [
+       -34,
+       -4
+      ]
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Find the giraffes",
+     "item": "animal:giraffe",
+     "count": 1,
+     "follow": true,
+     "spawns": [
+      [
+       34,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Find the lions",
+     "item": "animal:lion",
+     "count": 1,
+     "follow": true,
+     "spawns": [
+      [
+       -26,
+       30
+      ]
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Find the sheep",
+     "item": "animal:sheep",
+     "count": 1,
+     "follow": true,
+     "spawns": [
+      [
+       22,
+       32
+      ]
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Find the camels",
+     "item": "animal:camel",
+     "count": 1,
+     "follow": true,
+     "spawns": [
+      [
+       38,
+       -30
+      ]
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Find the zebras",
+     "item": "animal:zebra",
+     "count": 1,
+     "follow": true,
+     "spawns": [
+      [
+       -38,
+       -30
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Lead the animals into the ark",
+     "pos": [
+      -4,
+      -9.5
+     ],
+     "radius": 3,
+     "setFlags": [
+      "animals"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Two by two the animals walk up into the ark — big and small, fast and slow. God brought them, and Noah welcomed them in."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "title": "Into the Ark",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "noah",
+     "text": "Talk to Noah",
+     "lines": [
+      {
+       "who": "Noah",
+       "text": "Everything is ready. God has told us it is time to go into the ark."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "A choice of faith",
+     "prompt": "The sky is still clear and the neighbors are laughing. What will you do?",
+     "options": [
+      {
+       "text": "Trust God and go in with Noah",
+       "correct": true,
+       "reply": "Hebrews 11:7 says Noah was “warned of God of things not seen as yet” — and by faith he obeyed. Faith trusts God before we can see!"
+      },
+      {
+       "text": "Wait outside until the rain starts",
+       "reply": "Noah didn’t wait to see the rain — he trusted God’s word. Think again!"
+      },
+      {
+       "text": "Go home with the laughing neighbors",
+       "reply": "The neighbors didn’t believe God’s warning. Noah chose to trust God. What will you choose?"
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Enter the ark",
+     "pos": [
+      -4,
+      -9.5
+     ],
+     "radius": 2.5,
+     "setFlags": [
+      "rain"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And they that went in, went in male and female of all flesh, as God had commanded him: and the LORD shut him in. (Genesis 7:16)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Then the rain began — forty days and forty nights. But inside the ark, Noah’s family and the animals were safe in God’s care."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "Thus did Noah; according to all that God commanded him, so did he.",
+      "ref": "Genesis 6:22"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did Noah build the ark?",
+   "options": [
+    "He liked boats",
+    "God told him to",
+    "His neighbors asked him",
+    "To go fishing"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "God gave Noah the instructions (Genesis 6:13-14)."
+  },
+  {
+   "q": "How many of each kind of animal did Noah bring (Genesis 6:19)?",
+   "options": [
+    "One",
+    "Two",
+    "Ten",
+    "A hundred"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "“Two of every sort” (Genesis 6:19)."
+  },
+  {
+   "q": "Who “found grace in the eyes of the LORD”?",
+   "options": [
+    "Noah",
+    "Adam",
+    "Abraham",
+    "Cain"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 6:8."
+  },
+  {
+   "q": "What kind of wood was the ark made from?",
+   "options": [
+    "Cedar",
+    "Oak",
+    "Gopher wood",
+    "Bamboo"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "“Make thee an ark of gopher wood” (Genesis 6:14)."
+  },
+  {
+   "q": "Who shut the door of the ark?",
+   "options": [
+    "Noah",
+    "Shem",
+    "The LORD",
+    "The wind"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "“And the LORD shut him in” (Genesis 7:16)."
+  },
+  {
+   "q": "How long did the rain fall?",
+   "options": [
+    "7 days",
+    "40 days and 40 nights",
+    "1 year",
+    "3 days"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 7:12."
+  },
+  {
+   "q": "What were the names of Noah’s three sons?",
+   "options": [
+    "Shem, Ham and Japheth",
+    "Cain, Abel and Seth",
+    "Isaac, Jacob and Esau",
+    "Peter, James and John"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "Genesis 6:10."
+  },
+  {
+   "q": "What did Noah seal the ark with, inside and out?",
+   "options": [
+    "Paint",
+    "Pitch",
+    "Mud",
+    "Wax"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "“Pitch it within and without with pitch” (Genesis 6:14)."
+  }
+ ],
+ "secrets": [
+  {
+   "pos": [
+    -40,
+    -40
+   ],
+   "discovers": 8,
+   "hint": "Under an ancient tree lies the story of the oldest man who ever lived."
+  },
+  {
+   "pos": [
+    40,
+    34
+   ],
+   "discovers": 7,
+   "hint": "By a quiet boulder: the man who walked with God."
+  }
+ ],
+ "reward": {
+  "xp": 200,
+  "card": "The Ark Builder"
+ }
+}

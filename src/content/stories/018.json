@@ -1,0 +1,250 @@
+{
+ "id": 18,
+ "environment": "desert",
+ "timeOfDay": "night",
+ "mood": "night",
+ "spawn": [
+  0,
+  12
+ ],
+ "worldRadius": 40,
+ "characters": [
+  "Abram"
+ ],
+ "summary": "Under a sky full of stars, God makes a covenant promise to Abram — and Abram believes Him.",
+ "narration": [
+  "Years passed. Abram had seen God do great things, but one promise still hadn’t come true.",
+  "God had promised Abram a great family — but Abram and Sarai still had no children.",
+  "One night God spoke to Abram again, and took him outside to look up."
+ ],
+ "keyVerse": {
+  "text": "And he believed in the LORD; and he counted it to him for righteousness.",
+  "ref": "Genesis 15:6"
+ },
+ "lesson": "When God’s promises seem slow, we can still trust Him. Believing God is what pleases Him.",
+ "props": [
+  {
+   "type": "tent",
+   "pos": [
+    0,
+    -4
+   ],
+   "color": "#c9b28a"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -10,
+    -2
+   ],
+   "color": "#b9a080"
+  },
+  {
+   "type": "campfire",
+   "pos": [
+    4,
+    4
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    -14,
+    8
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    12,
+    6
+   ]
+  },
+  {
+   "type": "rock",
+   "pos": [
+    -3,
+    -24
+   ]
+  },
+  {
+   "type": "rock",
+   "pos": [
+    4,
+    -26
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "abram",
+   "name": "Abram",
+   "pos": [
+    5,
+    1
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#cfc6b8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "A Worried Heart",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abram",
+     "text": "Sit with Abram by the fire",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "After these things the word of the LORD came unto Abram in a vision, saying, Fear not, Abram: I am thy shield, and thy exceeding great reward. (Genesis 15:1)"
+      },
+      {
+       "who": "Abram",
+       "text": "Lord, what will You give me, since I have no child? My servant will inherit everything (Genesis 15:2-3)."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Step outside and climb the hill",
+     "pos": [
+      0,
+      -22
+     ],
+     "radius": 4,
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "God brought Abram outside under the open night sky."
+      }
+     ]
+    },
+    {
+     "type": "tapCount",
+     "text": "Count the stars",
+     "prompt": "Look toward heaven and count the stars — if you can!",
+     "theme": "stars",
+     "count": 25,
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And he brought him forth abroad, and said, Look now toward heaven, and tell the stars, if thou be able to number them: and he said unto him, So shall thy seed be. (Genesis 15:5)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Believing God",
+   "steps": [
+    {
+     "type": "choice",
+     "text": "Abram’s response",
+     "prompt": "Abram was old and had no children. How could God’s promise come true? What did Abram do?",
+     "options": [
+      {
+       "text": "He believed the LORD",
+       "correct": true,
+       "reply": "“And he believed in the LORD; and he counted it to him for righteousness” (Genesis 15:6). God was pleased that Abram trusted Him!"
+      },
+      {
+       "text": "He decided it was impossible",
+       "reply": "It looked impossible — but Abram trusted God anyway. Look at Genesis 15:6."
+      },
+      {
+       "text": "He tried to count every star first",
+       "reply": "Nobody can count them all! That was God’s point. What did Abram do with the promise?"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "And he believed in the LORD; and he counted it to him for righteousness.",
+      "ref": "Genesis 15:6"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did God tell Abram to count?",
+   "options": [
+    "Sheep",
+    "Stars",
+    "Grains of sand",
+    "Camels"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 15:5."
+  },
+  {
+   "q": "What did Abram do when God made the promise?",
+   "options": [
+    "Laughed",
+    "Believed the LORD",
+    "Ran away",
+    "Argued"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 15:6."
+  },
+  {
+   "q": "What was Abram worried about?",
+   "options": [
+    "Having no child",
+    "Having no food",
+    "Wild animals",
+    "The weather"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 15:2-3."
+  },
+  {
+   "q": "God said, “Fear not, Abram: I am thy…”",
+   "options": [
+    "King",
+    "Shield",
+    "Shepherd",
+    "Friend"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 15:1."
+  },
+  {
+   "q": "What did God count Abram’s belief as?",
+   "options": [
+    "Wisdom",
+    "Righteousness",
+    "Strength",
+    "Riches"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 15:6 — quoted again in Romans 4:3."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "Count the Stars"
+ }
+}

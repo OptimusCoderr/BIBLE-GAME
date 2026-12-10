@@ -1,0 +1,639 @@
+{
+ "id": 162,
+ "environment": "battlefield",
+ "mood": "tension",
+ "spawn": [
+  -4,
+  40
+ ],
+ "worldRadius": 52,
+ "characters": [
+  "David",
+  "Jesse",
+  "Eliab",
+  "King Saul",
+  "Goliath"
+ ],
+ "summary": "Walk in young David’s sandals: carry food to your brothers, face the giant’s challenge, refuse the king’s armor, and trust God with five smooth stones.",
+ "narration": [
+  "The Philistine army camped on one hill, and the army of Israel on the other, with the valley of Elah between them.",
+  "Every day a giant named Goliath stepped out and shouted a challenge. Every soldier in Israel was afraid.",
+  "Back in Bethlehem, a young shepherd named David was caring for his father’s sheep. In this realm, you’ll walk in David’s sandals."
+ ],
+ "keyVerse": {
+  "text": "Then said David to the Philistine, Thou comest to me with a sword, and with a spear, and with a shield: but I come to thee in the name of the LORD of hosts, the God of the armies of Israel, whom thou hast defied.",
+  "ref": "1 Samuel 17:45"
+ },
+ "lesson": "Our courage comes from God, not from our size or strength. The battle belongs to the LORD.",
+ "unlockAfter": [
+  9
+ ],
+ "previewNote": "Preview realm from the Kings era — unlocked early (after Noah’s Ark) so you can try a boss challenge. In the full timeline it follows 1 Samuel 16.",
+ "props": [
+  {
+   "type": "house",
+   "pos": [
+    -12,
+    44
+   ],
+   "rot": 0.2
+  },
+  {
+   "type": "well",
+   "pos": [
+    -18,
+    40
+   ]
+  },
+  {
+   "type": "fence",
+   "pos": [
+    8,
+    46
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    8,
+    40
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    11,
+    38
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    6,
+    37
+   ]
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -14,
+    20
+   ],
+   "color": "#d9c3a0"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    0,
+    23
+   ],
+   "color": "#d9c3a0"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    14,
+    20
+   ],
+   "color": "#d9c3a0"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -24,
+    15
+   ],
+   "color": "#d9c3a0"
+  },
+  {
+   "type": "banner",
+   "pos": [
+    -6,
+    18
+   ],
+   "color": "#3a5fa0"
+  },
+  {
+   "type": "banner",
+   "pos": [
+    8,
+    18
+   ],
+   "color": "#3a5fa0"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -14,
+    -28
+   ],
+   "color": "#b9a070"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    0,
+    -32
+   ],
+   "color": "#b9a070"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    14,
+    -28
+   ],
+   "color": "#b9a070"
+  },
+  {
+   "type": "banner",
+   "pos": [
+    -6,
+    -24
+   ],
+   "color": "#a33b2b"
+  },
+  {
+   "type": "banner",
+   "pos": [
+    6,
+    -24
+   ],
+   "color": "#a33b2b"
+  },
+  {
+   "type": "stream",
+   "pos": [
+    0,
+    4
+   ],
+   "rot": 1.5708
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    32,
+    -8
+   ]
+  },
+  {
+   "type": "boulder",
+   "pos": [
+    -30,
+    2
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "jesse",
+   "name": "Jesse",
+   "pos": [
+    -8,
+    38
+   ],
+   "look": {
+    "robe": "#9a8a6a",
+    "sash": "#5a3c22",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#e9dcc0",
+    "staff": true
+   }
+  },
+  {
+   "id": "eliab",
+   "name": "Eliab",
+   "pos": [
+    6,
+    16
+   ],
+   "look": {
+    "robe": "#8a5a3a",
+    "sash": "#3a5fa0",
+    "hair": "#3b2a1e",
+    "beard": true,
+    "head": "helmet"
+   }
+  },
+  {
+   "id": "saul",
+   "name": "King Saul",
+   "pos": [
+    -5,
+    15
+   ],
+   "look": {
+    "robe": "#6a3a7a",
+    "sash": "#e8c14f",
+    "hair": "#3b2a1e",
+    "beard": true,
+    "head": "crown",
+    "scale": 1.12
+   }
+  },
+  {
+   "id": "soldier",
+   "name": "Israelite soldier",
+   "pos": [
+    12,
+    13
+   ],
+   "look": {
+    "robe": "#7a6a4a",
+    "sash": "#3a5fa0",
+    "hair": "#2b1d14",
+    "head": "helmet"
+   }
+  },
+  {
+   "id": "goliath",
+   "name": "Goliath",
+   "pos": [
+    0,
+    -9
+   ],
+   "look": {
+    "robe": "#8a7a5a",
+    "sash": "#5a4a2a",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "helmet",
+    "scale": 2.4,
+    "skin": "#c68a5f"
+   },
+   "showWhen": "!goliathDown"
+  },
+  {
+   "id": "goliath-fallen",
+   "name": "Goliath",
+   "pos": [
+    0,
+    -9
+   ],
+   "pose": "lying",
+   "rot": 3.14,
+   "look": {
+    "robe": "#8a7a5a",
+    "sash": "#5a4a2a",
+    "hair": "#2b1d14",
+    "beard": true,
+    "head": "helmet",
+    "scale": 2.4,
+    "skin": "#c68a5f"
+   },
+   "showWhen": "goliathDown"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "A Shepherd’s Errand",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "jesse",
+     "text": "Talk to your father, Jesse",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And Jesse said unto David his son, Take now for thy brethren an ephah of this parched corn, and these ten loaves, and run to the camp to thy brethren; (1 Samuel 17:17)"
+      },
+      {
+       "who": "Jesse",
+       "text": "Your brothers are with King Saul in the valley of Elah. See how they are doing, and bring me word."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather the loaves and grain",
+     "item": "bread",
+     "count": 5,
+     "scatter": {
+      "center": [
+       -10,
+       36
+      ],
+      "radius": 5,
+      "seed": 162
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Run to the camp of Israel",
+     "pos": [
+      2,
+      19
+     ],
+     "radius": 4,
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "David left the sheep with a keeper and ran to the army’s camp."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Go to the battle line",
+     "pos": [
+      0,
+      9
+     ],
+     "radius": 3.5,
+     "lines": [
+      {
+       "who": "Goliath",
+       "text": "I defy the armies of Israel this day; give me a man, that we may fight together. (1 Samuel 17:10)"
+      },
+      {
+       "who": "Narrator",
+       "text": "Goliath was over nine feet tall, with bronze armor and a spear like a weaver’s beam. For forty days he had shouted this challenge, and all the soldiers ran away afraid."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Courage in the Camp",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "eliab",
+     "text": "Talk to your brother Eliab",
+     "lines": [
+      {
+       "who": "Eliab",
+       "text": "Why did you come down here? Who’s watching those few sheep? You just came to see the battle! (1 Samuel 17:28)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And David said, What have I now done? Is there not a cause? (1 Samuel 17:29)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "saul",
+     "text": "Speak with King Saul",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Let no man’s heart fail because of him; thy servant will go and fight with this Philistine. (1 Samuel 17:32)"
+      },
+      {
+       "who": "King Saul",
+       "text": "You can’t fight him — you’re only a youth, and he has been a warrior since his youth (1 Samuel 17:33)."
+      },
+      {
+       "who": "Scripture",
+       "text": "The LORD that delivered me out of the paw of the lion, and out of the paw of the bear, he will deliver me out of the hand of this Philistine. (1 Samuel 17:37)"
+      },
+      {
+       "who": "King Saul",
+       "text": "Go, and the LORD be with thee. Here — take my armor and my sword."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "The king’s armor",
+     "prompt": "Saul’s bronze helmet and heavy armor are far too big for you. What will you do?",
+     "options": [
+      {
+       "text": "Take it off and go as a shepherd, trusting God",
+       "correct": true,
+       "reply": "David said, “I cannot go with these; for I have not proved them.” And David put them off him (1 Samuel 17:39). He trusted God — and the tools God had already trained him to use."
+      },
+      {
+       "text": "Wear the heavy armor anyway",
+       "reply": "David tried — but he could barely walk! He knew his strength wasn’t in armor. Try again."
+      },
+      {
+       "text": "Ask for even bigger armor",
+       "reply": "Bigger armor wouldn’t help. David’s confidence was in the LORD. What did he do?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Five Smooth Stones",
+   "steps": [
+    {
+     "type": "collect",
+     "text": "Choose five smooth stones from the brook",
+     "item": "smoothStone",
+     "count": 5,
+     "spawns": [
+      [
+       -12,
+       4.5
+      ],
+      [
+       -5,
+       3.5
+      ],
+      [
+       3,
+       4.5
+      ],
+      [
+       9,
+       3.6
+      ],
+      [
+       15,
+       4.4
+      ]
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "David chose five smooth stones out of the brook and put them in his shepherd’s bag. His sling was in his hand (1 Samuel 17:40)."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Walk out to face the giant",
+     "pos": [
+      0,
+      -1
+     ],
+     "radius": 3,
+     "lines": [
+      {
+       "who": "Goliath",
+       "text": "Am I a dog, that you come at me with sticks? (1 Samuel 17:43)"
+      },
+      {
+       "who": "Scripture",
+       "text": "Then said David to the Philistine, Thou comest to me with a sword, and with a spear, and with a shield: but I come to thee in the name of the LORD of hosts, the God of the armies of Israel, whom thou hast defied. (1 Samuel 17:45)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And all this assembly shall know that the LORD saveth not with sword and spear: for the battle is the LORD’s, and he will give you into our hands. (1 Samuel 17:47)"
+      }
+     ]
+    },
+    {
+     "type": "timing",
+     "text": "Swing the sling — trust God!",
+     "prompt": "Swing… swing… release when the stone is in the golden zone!",
+     "theme": "sling",
+     "rounds": 1,
+     "speed": 1.0,
+     "setFlags": [
+      "goliathDown"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "David ran toward the giant, put his hand in his bag, took a stone and slung it. The stone struck Goliath on the forehead, and he fell on his face to the ground (1 Samuel 17:49)."
+      },
+      {
+       "who": "Narrator",
+       "text": "When the Philistines saw their champion had fallen, they ran away — and Israel was saved. Not by sword or spear, but by the LORD."
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "for the battle is the LORD’s, and he will give you into our hands.",
+      "ref": "1 Samuel 17:47"
+     }
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did David use to defeat Goliath?",
+   "options": [
+    "A sword",
+    "A sling and a stone",
+    "A bow and arrow",
+    "Saul’s spear"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "1 Samuel 17:49-50."
+  },
+  {
+   "q": "How many stones did David choose from the brook?",
+   "options": [
+    "One",
+    "Three",
+    "Five",
+    "Twelve"
+   ],
+   "answer": 2,
+   "d": 1,
+   "explain": "“Five smooth stones” (1 Samuel 17:40)."
+  },
+  {
+   "q": "Who was king of Israel at that time?",
+   "options": [
+    "Solomon",
+    "Saul",
+    "David",
+    "Pharaoh"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "King Saul led Israel’s army."
+  },
+  {
+   "q": "According to David, to whom does the battle belong?",
+   "options": [
+    "The strongest army",
+    "The LORD",
+    "King Saul",
+    "Goliath"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "“The battle is the LORD’s” (1 Samuel 17:47)."
+  },
+  {
+   "q": "Who sent David to the camp with food?",
+   "options": [
+    "Samuel",
+    "His father Jesse",
+    "Eliab",
+    "King Saul"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "1 Samuel 17:17."
+  },
+  {
+   "q": "Which two animals had David rescued his sheep from?",
+   "options": [
+    "A wolf and a fox",
+    "A lion and a bear",
+    "A snake and a scorpion",
+    "An eagle and a hawk"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "1 Samuel 17:34-37."
+  },
+  {
+   "q": "Why did David take off Saul’s armor?",
+   "options": [
+    "It was the wrong color",
+    "He had not tested (proved) it",
+    "Saul wanted it back",
+    "It was broken"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "“I cannot go with these; for I have not proved them” (1 Samuel 17:39)."
+  },
+  {
+   "q": "Which city was Goliath from?",
+   "options": [
+    "Gath",
+    "Jericho",
+    "Bethlehem",
+    "Nineveh"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "“Goliath, of Gath” (1 Samuel 17:4)."
+  }
+ ],
+ "secrets": [
+  {
+   "pos": [
+    -22,
+    42
+   ],
+   "discovers": 188,
+   "hint": "By Bethlehem’s well: a drink of water too precious to drink."
+  },
+  {
+   "pos": [
+    32,
+    -12
+   ],
+   "discovers": 158,
+   "hint": "Behind the eastern crag: a prince and his brave armor-bearer."
+  }
+ ],
+ "reward": {
+  "xp": 250,
+  "card": "Faith Bigger Than Giants"
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "id": 12,
+ "environment": "mountain",
+ "spawn": [
+  0,
+  8
+ ],
+ "worldRadius": 34,
+ "characters": [
+  "Noah",
+  "Noah’s family"
+ ],
+ "summary": "Noah’s family steps out into a fresh new world, gives thanks to God, and sees the first rainbow — the sign of God’s promise.",
+ "narration": [
+  "At last the earth was dry. God said to Noah, “Go forth of the ark.”",
+  "Noah, his family and every animal stepped out into a clean, new world.",
+  "The first thing Noah did was to thank God. And God answered with a promise you can still see in the sky today."
+ ],
+ "keyVerse": {
+  "text": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.",
+  "ref": "Genesis 9:13"
+ },
+ "lesson": "God keeps His promises. Every rainbow is a reminder of His faithfulness.",
+ "props": [
+  {
+   "type": "ark",
+   "kind": "full",
+   "pos": [
+    -12,
+    -22
+   ],
+   "rot": -0.8
+  },
+  {
+   "type": "stoneAltar",
+   "kind": "lit",
+   "pos": [
+    4,
+    -10
+   ],
+   "showWhen": "altar"
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    4,
+    -10
+   ],
+   "showWhen": "!altar"
+  },
+  {
+   "type": "rainbow",
+   "pos": [
+    0,
+    -140
+   ],
+   "y": -6,
+   "showWhen": "rainbow"
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    14,
+    6
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "deer",
+   "pos": [
+    -16,
+    4
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "elephant",
+   "pos": [
+    -20,
+    -6
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "giraffe",
+   "pos": [
+    18,
+    -12
+   ]
+  },
+  {
+   "type": "flock",
+   "pos": [
+    0,
+    -6
+   ],
+   "y": 9,
+   "kind": "dove"
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    8,
+    2
+   ]
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    -6,
+    0
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "noah",
+   "name": "Noah",
+   "pos": [
+    0,
+    -4
+   ],
+   "look": {
+    "robe": "#8c6a4a",
+    "sash": "#3d2b1a",
+    "hair": "#e8e2d8",
+    "beard": true,
+    "staff": true,
+    "head": "wrap",
+    "headColor": "#d9c8a8"
+   }
+  },
+  {
+   "id": "wife",
+   "name": "Noah’s wife",
+   "pos": [
+    -4,
+    -6
+   ],
+   "look": {
+    "robe": "#9a6a8a",
+    "sash": "#e8c46b",
+    "hair": "#d9d2c5",
+    "head": "veil",
+    "headColor": "#c9b8d8"
+   }
+  },
+  {
+   "id": "japheth",
+   "name": "Japheth",
+   "pos": [
+    8,
+    -4
+   ],
+   "look": {
+    "robe": "#7aa06a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "A Thankful Heart",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "noah",
+     "text": "Talk to Noah",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Go forth of the ark, thou, and thy wife, and thy sons, and thy sons’ wives with thee. (Genesis 8:16)"
+      },
+      {
+       "who": "Noah",
+       "text": "God has kept us safe through it all. Before anything else, let’s build an altar and thank Him!"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather stones for an altar",
+     "item": "stone",
+     "count": 6,
+     "scatter": {
+      "center": [
+       12,
+       2
+      ],
+      "radius": 9,
+      "seed": 121
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Build the altar",
+     "pos": [
+      4,
+      -10
+     ],
+     "radius": 3,
+     "setFlags": [
+      "altar"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Noah built an altar unto the LORD and worshiped Him with thankful offerings (Genesis 8:20)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "The Sign in the Clouds",
+   "steps": [
+    {
+     "type": "activate",
+     "text": "Give thanks at the altar",
+     "pos": [
+      4,
+      -10
+     ],
+     "label": "Give thanks",
+     "setFlags": [
+      "rainbow"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "God was pleased with Noah’s thankful heart, and made a promise to Noah — and to every living creature."
+      },
+      {
+       "who": "Scripture",
+       "text": "And I will establish my covenant with you; neither shall all flesh be cut off any more by the waters of a flood; neither shall there any more be a flood to destroy the earth. (Genesis 9:11)"
+      },
+      {
+       "who": "Scripture",
+       "text": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth. (Genesis 9:13)"
+      }
+     ]
+    },
+    {
+     "type": "memory",
+     "text": "Scripture memory",
+     "verse": {
+      "text": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.",
+      "ref": "Genesis 9:13"
+     }
+    },
+    {
+     "type": "choice",
+     "text": "Look at the rainbow",
+     "prompt": "What does the rainbow remind us of?",
+     "options": [
+      {
+       "text": "That God keeps His promises",
+       "correct": true,
+       "reply": "Yes! God said, “I will look upon it, that I may remember the everlasting covenant” (Genesis 9:16). Every rainbow points to God’s faithfulness."
+      },
+      {
+       "text": "That it’s going to rain forever",
+       "reply": "Just the opposite! The rainbow is God’s promise never again to flood the whole earth."
+      },
+      {
+       "text": "Nothing — it’s just pretty colors",
+       "reply": "It is beautiful — but God gave it a special meaning. What did He promise?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Noah build first when he left the ark?",
+   "options": [
+    "A house",
+    "An altar to the LORD",
+    "A boat",
+    "A tower"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Noah builded an altar unto the LORD (Genesis 8:20)."
+  },
+  {
+   "q": "What sign did God set in the clouds?",
+   "options": [
+    "A star",
+    "A rainbow (bow)",
+    "A dove",
+    "Lightning"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 9:13."
+  },
+  {
+   "q": "What did God promise?",
+   "options": [
+    "Never again to flood the whole earth",
+    "No more rain ever",
+    "Noah would be king",
+    "A bigger ark"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "Genesis 9:11."
+  },
+  {
+   "q": "What is a covenant?",
+   "options": [
+    "A kind of boat",
+    "A solemn promise or agreement",
+    "A song",
+    "A type of cloud"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "God made a covenant — an unbreakable promise — with Noah and every creature."
+  },
+  {
+   "q": "With whom did God make the rainbow covenant?",
+   "options": [
+    "Only Noah",
+    "Noah’s family and every living creature",
+    "Only the animals",
+    "Only the birds"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "“Between me and you and every living creature” (Genesis 9:12)."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "The Covenant Bow"
+ }
+}

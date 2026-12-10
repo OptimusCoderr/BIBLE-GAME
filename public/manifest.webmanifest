@@ -1,0 +1,14 @@
+{
+  "name": "Scrolls of Light",
+  "short_name": "Scrolls",
+  "description": "Walk through the stories of the Bible in a warm, low-poly 3D world.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#2b1d4a",
+  "theme_color": "#2b1d4a",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

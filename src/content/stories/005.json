@@ -1,0 +1,343 @@
+{
+ "id": 5,
+ "environment": "garden",
+ "timeOfDay": "dusk",
+ "spawn": [
+  0,
+  14
+ ],
+ "worldRadius": 48,
+ "characters": [
+  "Adam",
+  "Eve",
+  "The serpent"
+ ],
+ "summary": "The serpent twists God’s words, and Adam and Eve disobey. Sin brings sadness — but God seeks them out, cares for them, and promises a Rescuer.",
+ "narration": [
+  "Adam and Eve lived happily in the garden, walking with God.",
+  "But a crafty serpent came to Eve with a question meant to make her doubt God’s goodness.",
+  "This is a sad part of the story — but listen closely, because even here God gives a promise of hope."
+ ],
+ "keyVerse": {
+  "text": "And the LORD God called unto Adam, and said unto him, Where art thou?",
+  "ref": "Genesis 3:9"
+ },
+ "lesson": "Disobeying God brings sadness and separation, but God still seeks us and promised a Rescuer — Jesus.",
+ "props": [
+  {
+   "type": "treeKnowledge",
+   "pos": [
+    0,
+    -18
+   ]
+  },
+  {
+   "type": "serpent",
+   "pos": [
+    0,
+    -18
+   ],
+   "showWhen": "!sought"
+  },
+  {
+   "type": "bush",
+   "pos": [
+    -14,
+    -4
+   ]
+  },
+  {
+   "type": "bush",
+   "pos": [
+    -16,
+    -7
+   ]
+  },
+  {
+   "type": "bush",
+   "pos": [
+    -12,
+    -9
+   ]
+  },
+  {
+   "type": "gate",
+   "pos": [
+    0,
+    -38
+   ],
+   "showWhen": "promise"
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    6,
+    2
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "eve",
+   "name": "Eve",
+   "pos": [
+    3,
+    -12
+   ],
+   "look": {
+    "robe": "#e8d7b0",
+    "sash": "#c97a6a",
+    "hair": "#2b1d14",
+    "skin": "#c68a5f"
+   }
+  },
+  {
+   "id": "adam",
+   "name": "Adam",
+   "pos": [
+    -3,
+    -11
+   ],
+   "look": {
+    "robe": "#d8c9a0",
+    "sash": "#7a9a4a",
+    "hair": "#4a3020",
+    "skin": "#c68a5f",
+    "beard": true
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "A Twisted Question",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "eve",
+     "text": "Go to Eve by the tree",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Now the serpent was more subtil than any beast of the field which the LORD God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden? (Genesis 3:1)"
+      },
+      {
+       "who": "Eve",
+       "text": "We may eat from the trees of the garden… but God said not to eat from the tree in the middle, or we will die."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Know what God really said",
+     "prompt": "The serpent made God sound unkind. What had God really said?",
+     "options": [
+      {
+       "text": "Eat freely from every tree — except the tree of the knowledge of good and evil",
+       "correct": true,
+       "reply": "Exactly. God had been generous! The serpent twisted God’s words. Knowing what God really says helps us stand against lies."
+      },
+      {
+       "text": "Don’t eat from any tree at all",
+       "reply": "That’s the serpent’s twist! God gave them every tree but one (Genesis 2:16-17)."
+      },
+      {
+       "text": "Eat whatever you like",
+       "reply": "Not quite — God gave one loving instruction. What was it?"
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Watch what happens",
+     "pos": [
+      0,
+      -13
+     ],
+     "label": "Watch",
+     "setFlags": [
+      "fallen"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Sadly, Eve listened to the serpent instead of God. She ate the fruit, and gave some to Adam, and he ate too."
+      },
+      {
+       "who": "Narrator",
+       "text": "Right away everything felt different. They felt ashamed and afraid, and they hid."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Where Are You?",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Find where Adam and Eve hid",
+     "pos": [
+      -14,
+      -7
+     ],
+     "radius": 3.5,
+     "setFlags": [
+      "sought"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "In the cool of the day, Adam and Eve heard the LORD God walking in the garden, and they hid among the trees."
+      },
+      {
+       "who": "Scripture",
+       "text": "And the LORD God called unto Adam, and said unto him, Where art thou? (Genesis 3:9)"
+      },
+      {
+       "who": "Narrator",
+       "text": "God already knew where they were. He was calling them to come out — because He still loved them."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "adam",
+     "text": "Talk to Adam",
+     "lines": [
+      {
+       "who": "Adam",
+       "text": "I heard God in the garden and I was afraid, so I hid."
+      },
+      {
+       "who": "Narrator",
+       "text": "Adam blamed Eve, and Eve blamed the serpent. But each of them had chosen to disobey."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "A Promise of Hope",
+   "steps": [
+    {
+     "type": "activate",
+     "text": "Hear God’s promise",
+     "pos": [
+      0,
+      -6
+     ],
+     "label": "Listen",
+     "setFlags": [
+      "promise"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Sin brought sorrow, hard work and death into God’s good world. But God did not stop loving Adam and Eve."
+      },
+      {
+       "who": "Scripture",
+       "text": "And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Genesis 3:15)"
+      },
+      {
+       "who": "Narrator",
+       "text": "This is the very first promise of the Rescuer! One day a child of Eve would defeat the serpent. Christians see this fulfilled in Jesus."
+      },
+      {
+       "who": "Scripture",
+       "text": "Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Genesis 3:21)"
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Walk with Adam and Eve to the garden’s gate",
+     "pos": [
+      0,
+      -33
+     ],
+     "radius": 3.5,
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Adam and Eve had to leave the garden. God placed cherubim and a flaming sword to guard the way to the tree of life (Genesis 3:24)."
+      },
+      {
+       "who": "Narrator",
+       "text": "But the story doesn’t end here. God’s plan to bring His people home had already begun."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who tempted Eve?",
+   "options": [
+    "A lion",
+    "The serpent",
+    "Adam",
+    "A raven"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "The serpent spoke to the woman (Genesis 3:1)."
+  },
+  {
+   "q": "What did God call out to Adam?",
+   "options": [
+    "“Come and eat”",
+    "“Where art thou?”",
+    "“Go away”",
+    "“Name the animals”"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 3:9."
+  },
+  {
+   "q": "What did Adam and Eve do after they disobeyed?",
+   "options": [
+    "They hid",
+    "They had a party",
+    "They built a tower",
+    "They went fishing"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "They hid among the trees of the garden (Genesis 3:8)."
+  },
+  {
+   "q": "What did God make for Adam and Eve before they left the garden?",
+   "options": [
+    "A house",
+    "Coats of skins",
+    "A boat",
+    "A crown"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "God made coats of skins and clothed them (Genesis 3:21)."
+  },
+  {
+   "q": "What guarded the way to the tree of life?",
+   "options": [
+    "Two lions",
+    "Cherubim and a flaming sword",
+    "A high wall",
+    "A deep river"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Genesis 3:24."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "The First Promise"
+ }
+}

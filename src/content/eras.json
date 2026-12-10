@@ -1,0 +1,12 @@
+[
+  { "id": "beginnings", "name": "Beginnings", "hub": "Eden's Edge", "range": "Genesis 1–11", "color": "#7fc8a9", "icon": "🌅" },
+  { "id": "patriarchs", "name": "Patriarchs", "hub": "Ur of the Chaldees", "range": "Genesis 12–50, Job", "color": "#e7b562", "icon": "⛺" },
+  { "id": "exodus", "name": "Exodus & Wilderness", "hub": "The Camp at Sinai", "range": "Exodus – Deuteronomy", "color": "#e08a5f", "icon": "🔥" },
+  { "id": "conquest", "name": "Conquest & Judges", "hub": "Shiloh", "range": "Joshua, Judges, Ruth", "color": "#c9a46b", "icon": "🎺" },
+  { "id": "kings", "name": "Kings", "hub": "Jerusalem", "range": "Samuel, Kings, Chronicles, Psalms", "color": "#b98ad6", "icon": "👑" },
+  { "id": "prophets", "name": "Prophets", "hub": "Anathoth", "range": "Isaiah – Zephaniah", "color": "#6fa3d8", "icon": "📜" },
+  { "id": "exile", "name": "Exile & Return", "hub": "Babylon", "range": "Daniel, Ezekiel, Ezra, Nehemiah, Esther", "color": "#d6866f", "icon": "🏛️" },
+  { "id": "jesus", "name": "The Life of Jesus", "hub": "Galilee", "range": "Matthew – John", "color": "#f2d16b", "icon": "⭐" },
+  { "id": "church", "name": "The Early Church", "hub": "Antioch", "range": "Acts & the Letters", "color": "#ef8f8f", "icon": "🕊️" },
+  { "id": "revelation", "name": "Revelation", "hub": "The New Jerusalem", "range": "Revelation", "color": "#9fd8e8", "icon": "👑" }
+]

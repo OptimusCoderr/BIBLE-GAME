@@ -1,0 +1,446 @@
+{
+ "id": 26,
+ "environment": "village",
+ "timeOfDay": "dusk",
+ "spawn": [
+  0,
+  18
+ ],
+ "worldRadius": 46,
+ "characters": [
+  "Abraham’s servant",
+  "Rebekah"
+ ],
+ "summary": "Abraham’s servant prays for a sign to find a wife for Isaac. Rebekah’s kindness at the well answers his prayer.",
+ "narration": [
+  "Abraham was old, and he wanted a wife for his son Isaac from among his own relatives.",
+  "He sent his trusted servant on a long journey with ten camels to the city of Nahor.",
+  "In the evening, when women came to draw water, the servant stopped at the well — and prayed."
+ ],
+ "keyVerse": {
+  "text": "And when she had done giving him drink, she said, I will draw water for thy camels also, until they have done drinking.",
+  "ref": "Genesis 24:19"
+ },
+ "lesson": "God guides those who pray and trust Him. Kindness that goes beyond what’s asked shines brightly.",
+ "props": [
+  {
+   "type": "well",
+   "pos": [
+    0,
+    -8
+   ]
+  },
+  {
+   "type": "trough",
+   "pos": [
+    7,
+    -12
+   ],
+   "rot": 0.3
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    11,
+    -6
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    13,
+    -10
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    12,
+    -15
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    9,
+    -18
+   ]
+  },
+  {
+   "type": "house",
+   "pos": [
+    -14,
+    -18
+   ],
+   "rot": 0.4
+  },
+  {
+   "type": "house",
+   "pos": [
+    -18,
+    -6
+   ],
+   "rot": 1.2
+  },
+  {
+   "type": "house",
+   "pos": [
+    14,
+    -30
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    -6,
+    -16
+   ]
+  },
+  {
+   "type": "palm",
+   "pos": [
+    6,
+    0
+   ]
+  },
+  {
+   "type": "well",
+   "pos": [
+    32,
+    26
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "servant",
+   "name": "Abraham’s Servant",
+   "pos": [
+    6,
+    4
+   ],
+   "look": {
+    "robe": "#7a6a9a",
+    "sash": "#e8c46b",
+    "hair": "#8a7a6a",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#e9dcc0"
+   }
+  },
+  {
+   "id": "rebekah",
+   "name": "Rebekah",
+   "pos": [
+    -3,
+    -6
+   ],
+   "look": {
+    "robe": "#c96a5a",
+    "sash": "#f2d16b",
+    "hair": "#2b1d14",
+    "head": "veil",
+    "headColor": "#f2e6cf"
+   },
+   "showWhen": "rebekah"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "A Servant’s Prayer",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "servant",
+     "text": "Talk to Abraham’s servant",
+     "lines": [
+      {
+       "who": "Abraham’s Servant",
+       "text": "My master Abraham sent me to find a wife for his son Isaac. How will I know who God has chosen? I will pray."
+      },
+      {
+       "who": "Scripture",
+       "text": "O LORD God of my master Abraham, I pray thee, send me good speed this day, and shew kindness unto my master Abraham. (Genesis 24:12)"
+      },
+      {
+       "who": "Abraham’s Servant",
+       "text": "If I ask a young woman for a drink, and she offers to water my camels too — let her be the one (Genesis 24:14)."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Wait by the well",
+     "pos": [
+      2,
+      -4
+     ],
+     "radius": 3,
+     "setFlags": [
+      "rebekah"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Before the servant had even finished praying, Rebekah came out with her water jar on her shoulder (Genesis 24:15)."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "rebekah",
+     "text": "Ask Rebekah for a drink",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And she said, Drink, my lord: and she hasted, and let down her pitcher upon her hand, and gave him drink. (Genesis 24:18)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And when she had done giving him drink, she said, I will draw water for thy camels also, until they have done drinking. (Genesis 24:19)"
+      },
+      {
+       "who": "Rebekah",
+       "text": "Come, help me carry the water — ten thirsty camels drink a lot!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Water for Ten Camels",
+   "steps": [
+    {
+     "type": "collect",
+     "text": "Draw water jars at the well",
+     "item": "water",
+     "count": 5,
+     "spawns": [
+      [
+       -2,
+       -10.5
+      ],
+      [
+       2,
+       -10.5
+      ],
+      [
+       -2.5,
+       -6
+      ],
+      [
+       2.5,
+       -5.5
+      ],
+      [
+       0,
+       -11.5
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Pour the water into the trough",
+     "pos": [
+      6,
+      -10
+     ],
+     "radius": 3
+    },
+    {
+     "type": "collect",
+     "text": "Draw more water",
+     "item": "water",
+     "count": 5,
+     "spawns": [
+      [
+       -2,
+       -10.5
+      ],
+      [
+       2,
+       -10.5
+      ],
+      [
+       -2.5,
+       -6
+      ],
+      [
+       2.5,
+       -5.5
+      ],
+      [
+       0,
+       -11.5
+      ]
+     ]
+    },
+    {
+     "type": "deliver",
+     "text": "Pour it out — the camels are almost done!",
+     "pos": [
+      6,
+      -10
+     ],
+     "radius": 3,
+     "setFlags": [
+      "watered"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "A thirsty camel can drink many gallons! Rebekah worked hard — far more than the servant had asked."
+      },
+      {
+       "who": "Rebekah",
+       "text": "There! They’ve all had enough."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "“I Will Go”",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "servant",
+     "text": "Talk to the servant",
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "The servant bowed his head and worshiped the LORD."
+      },
+      {
+       "who": "Scripture",
+       "text": "Blessed be the LORD God of my master Abraham, who hath not left destitute my master of his mercy and his truth: I being in the way, the LORD led me to the house of my master’s brethren. (Genesis 24:27)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Rebekah’s answer",
+     "prompt": "Rebekah’s family asked her, “Wilt thou go with this man?” (Genesis 24:58). What did she say?",
+     "options": [
+      {
+       "text": "“I will go.”",
+       "correct": true,
+       "reply": "Rebekah traveled to Canaan and became Isaac’s wife, and he loved her (Genesis 24:67). Like Abraham, she stepped out in faith!"
+      },
+      {
+       "text": "“Maybe next year.”",
+       "reply": "Her family suggested waiting ten days, but Rebekah answered right away. What did she say?"
+      },
+      {
+       "text": "“Only if Isaac comes here.”",
+       "reply": "Read Genesis 24:58 — Rebekah’s answer was short and brave."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the servant do before Rebekah arrived?",
+   "options": [
+    "Fell asleep",
+    "Prayed",
+    "Ate dinner",
+    "Went home"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "He prayed for God to guide him (Genesis 24:12-14)."
+  },
+  {
+   "q": "What did Rebekah offer to do besides giving the servant a drink?",
+   "options": [
+    "Cook dinner",
+    "Water his camels",
+    "Sing a song",
+    "Carry his bags"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 24:19."
+  },
+  {
+   "q": "Whom did Rebekah marry?",
+   "options": [
+    "Jacob",
+    "Isaac",
+    "Esau",
+    "Lot"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 24:67."
+  },
+  {
+   "q": "How many camels did the servant bring?",
+   "options": [
+    "Two",
+    "Five",
+    "Ten",
+    "Forty"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "“The servant took ten camels” (Genesis 24:10)."
+  },
+  {
+   "q": "What did Rebekah say when asked if she would go?",
+   "options": [
+    "“I will go”",
+    "“Not yet”",
+    "“Never”",
+    "“Let me think”"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "Genesis 24:58."
+  },
+  {
+   "q": "Who was Rebekah’s brother?",
+   "options": [
+    "Laban",
+    "Lot",
+    "Esau",
+    "Nahor"
+   ],
+   "answer": 0,
+   "d": 3,
+   "explain": "“Rebekah had a brother, and his name was Laban” (Genesis 24:29)."
+  }
+ ],
+ "secrets": [
+  {
+   "pos": [
+    -34,
+    22
+   ],
+   "discovers": 25,
+   "hint": "Past the western houses: a cave bought for a beloved wife."
+  },
+  {
+   "pos": [
+    32,
+    22
+   ],
+   "discovers": 28,
+   "hint": "Beside the far well: Isaac the well-digger."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "Kindness at the Well"
+ }
+}

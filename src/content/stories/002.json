@@ -1,0 +1,361 @@
+{
+ "id": 2,
+ "environment": "garden",
+ "spawn": [
+  0,
+  14
+ ],
+ "worldRadius": 48,
+ "characters": [
+  "Adam",
+  "Eve"
+ ],
+ "summary": "God forms the first man from the dust and breathes life into him, then makes Eve so Adam is not alone.",
+ "narration": [
+  "God planted a beautiful garden, full of good things to see and to eat.",
+  "Then God did something special. He formed a man from the dust of the ground and breathed life into him.",
+  "Walk with the first man, Adam — and discover why God said, “It is not good that the man should be alone.”"
+ ],
+ "keyVerse": {
+  "text": "And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.",
+  "ref": "Genesis 2:7"
+ },
+ "lesson": "God made people with great care and made us for friendship — with Him and with each other.",
+ "props": [
+  {
+   "type": "treeOfLife",
+   "pos": [
+    0,
+    -30
+   ]
+  },
+  {
+   "type": "stream",
+   "pos": [
+    22,
+    -6
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "lion",
+   "pos": [
+    -16,
+    -12
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "deer",
+   "pos": [
+    -12,
+    -18
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "elephant",
+   "pos": [
+    -20,
+    -22
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "rabbit",
+   "pos": [
+    -9,
+    -10
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "giraffe",
+   "pos": [
+    -24,
+    -8
+   ]
+  },
+  {
+   "type": "flock",
+   "pos": [
+    0,
+    0
+   ],
+   "y": 9,
+   "kind": "bird"
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    10,
+    -14
+   ]
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    12,
+    -17
+   ]
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    7,
+    -18
+   ]
+  },
+  {
+   "type": "glowRing",
+   "pos": [
+    0,
+    -4
+   ],
+   "showWhen": "!adam"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "adam",
+   "name": "Adam",
+   "pos": [
+    0,
+    -4
+   ],
+   "look": {
+    "robe": "#d8c9a0",
+    "sash": "#7a9a4a",
+    "hair": "#4a3020",
+    "skin": "#c68a5f",
+    "beard": true
+   },
+   "showWhen": "adam"
+  },
+  {
+   "id": "eve",
+   "name": "Eve",
+   "pos": [
+    3,
+    -7
+   ],
+   "look": {
+    "robe": "#e8d7b0",
+    "sash": "#c97a6a",
+    "hair": "#2b1d14",
+    "skin": "#c68a5f"
+   },
+   "showWhen": "eve"
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "The Breath of Life",
+   "steps": [
+    {
+     "type": "activate",
+     "text": "Go to the glowing ring and watch",
+     "pos": [
+      0,
+      -4
+     ],
+     "label": "Watch",
+     "setFlags": [
+      "adam"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul. (Genesis 2:7)"
+      },
+      {
+       "who": "Narrator",
+       "text": "The first man opened his eyes. His name was Adam."
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "adam",
+     "text": "Say hello to Adam",
+     "lines": [
+      {
+       "who": "Adam",
+       "text": "Hello! Everything is so new. God has given me this whole garden to take care of!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Not Good to Be Alone",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "adam",
+     "text": "Listen to Adam",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD God said, It is not good that the man should be alone; I will make him an help meet for him. (Genesis 2:18)"
+      },
+      {
+       "who": "Adam",
+       "text": "God brought every animal to me — but none of them was a partner just right for me."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Walk among the animals",
+     "pos": [
+      -13,
+      -14
+     ],
+     "radius": 4,
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Lions, deer, elephants and rabbits — wonderful creatures! But for Adam there was not yet a partner like him (Genesis 2:20)."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather flowers for a welcome garland",
+     "item": "flower",
+     "count": 5,
+     "scatter": {
+      "center": [
+       10,
+       -15
+      ],
+      "radius": 6,
+      "seed": 21
+     }
+    },
+    {
+     "type": "activate",
+     "text": "Return to Adam and watch",
+     "pos": [
+      2,
+      -6
+     ],
+     "label": "Watch",
+     "setFlags": [
+      "eve"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "God caused Adam to fall into a deep sleep. He took one of Adam’s ribs and made a woman, and brought her to Adam."
+      },
+      {
+       "who": "Scripture",
+       "text": "And Adam said, This is now bone of my bones, and flesh of my flesh: she shall be called Woman, because she was taken out of Man. (Genesis 2:23)"
+      }
+     ]
+    },
+    {
+     "type": "talk",
+     "npc": "eve",
+     "text": "Give Eve the flowers",
+     "lines": [
+      {
+       "who": "Eve",
+       "text": "What beautiful flowers — thank you! God has given Adam and me to each other, and this whole garden to share."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "A question to ponder",
+     "prompt": "Why did God make Eve?",
+     "options": [
+      {
+       "text": "Because God said it was not good for Adam to be alone",
+       "correct": true,
+       "reply": "Yes! God made people for loving friendship — with Him and with each other (Genesis 2:18)."
+      },
+      {
+       "text": "Because the animals needed someone to feed them",
+       "reply": "Adam already cared for the animals. Read Genesis 2:18 — what did God say was “not good”?"
+      },
+      {
+       "text": "By accident",
+       "reply": "Nothing God made was an accident! Think about what God said about Adam being alone."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did God form Adam from?",
+   "options": [
+    "Clay bricks",
+    "The dust of the ground",
+    "A tree",
+    "Water"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "God formed man of the dust of the ground (Genesis 2:7)."
+  },
+  {
+   "q": "What did God breathe into Adam?",
+   "options": [
+    "Wind",
+    "The breath of life",
+    "Fire",
+    "Music"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "God breathed into his nostrils the breath of life (Genesis 2:7)."
+  },
+  {
+   "q": "What did God say was “not good”?",
+   "options": [
+    "The weather",
+    "The man being alone",
+    "The animals",
+    "The river"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "“It is not good that the man should be alone” (Genesis 2:18)."
+  },
+  {
+   "q": "What did God take from Adam to make Eve?",
+   "options": [
+    "A hair",
+    "A rib",
+    "A tooth",
+    "A footprint"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "God took one of his ribs (Genesis 2:21-22)."
+  },
+  {
+   "q": "What did Adam first call the woman?",
+   "options": [
+    "Friend",
+    "Woman",
+    "Helper",
+    "Sarah"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "“She shall be called Woman” (Genesis 2:23)."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "The Breath of Life"
+ }
+}

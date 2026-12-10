@@ -1,0 +1,404 @@
+{
+ "id": 3,
+ "environment": "garden",
+ "spawn": [
+  0,
+  14
+ ],
+ "worldRadius": 48,
+ "characters": [
+  "Adam"
+ ],
+ "summary": "Help Adam tend the garden, follow the river that waters Eden, and learn about the two special trees.",
+ "narration": [
+  "God planted a garden eastward in Eden. Every tree there was beautiful and good for food.",
+  "A river flowed out of Eden to water the garden, and God gave Adam a job: to tend it and keep it.",
+  "In the middle of the garden stood two special trees — and God gave Adam one important instruction."
+ ],
+ "keyVerse": {
+  "text": "And the LORD God took the man, and put him into the garden of Eden to dress it and to keep it.",
+  "ref": "Genesis 2:15"
+ },
+ "lesson": "God gives us good gifts and good work to do — and His instructions are for our good.",
+ "props": [
+  {
+   "type": "treeOfLife",
+   "pos": [
+    -11,
+    -24
+   ]
+  },
+  {
+   "type": "treeKnowledge",
+   "pos": [
+    11,
+    -24
+   ]
+  },
+  {
+   "type": "stream",
+   "pos": [
+    24,
+    0
+   ]
+  },
+  {
+   "type": "sprout",
+   "pos": [
+    -6,
+    -6
+   ],
+   "showWhen": "!s1"
+  },
+  {
+   "type": "sprout",
+   "kind": "grown",
+   "pos": [
+    -6,
+    -6
+   ],
+   "showWhen": "s1"
+  },
+  {
+   "type": "sprout",
+   "pos": [
+    6,
+    -8
+   ],
+   "showWhen": "!s2"
+  },
+  {
+   "type": "sprout",
+   "kind": "grown",
+   "pos": [
+    6,
+    -8
+   ],
+   "showWhen": "s2"
+  },
+  {
+   "type": "sprout",
+   "pos": [
+    0,
+    -12
+   ],
+   "showWhen": "!s3"
+  },
+  {
+   "type": "sprout",
+   "kind": "grown",
+   "pos": [
+    0,
+    -12
+   ],
+   "showWhen": "s3"
+  },
+  {
+   "type": "animal",
+   "kind": "deer",
+   "pos": [
+    -20,
+    6
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -16,
+    10
+   ]
+  },
+  {
+   "type": "flock",
+   "pos": [
+    0,
+    -10
+   ],
+   "y": 10,
+   "kind": "bird"
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    -4,
+    4
+   ]
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    5,
+    2
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "adam",
+   "name": "Adam",
+   "pos": [
+    0,
+    4
+   ],
+   "look": {
+    "robe": "#d8c9a0",
+    "sash": "#7a9a4a",
+    "hair": "#4a3020",
+    "skin": "#c68a5f",
+    "beard": true
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Tend and Keep",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "adam",
+     "text": "Talk to Adam",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD God took the man, and put him into the garden of Eden to dress it and to keep it. (Genesis 2:15)"
+      },
+      {
+       "who": "Adam",
+       "text": "God gave me good work to do! Will you help me water the young plants? The river is just over there."
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Fill water jars at the river",
+     "item": "water",
+     "count": 3,
+     "spawns": [
+      [
+       21,
+       -2
+      ],
+      [
+       21,
+       4
+      ],
+      [
+       21,
+       -8
+      ]
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Water the first sprout",
+     "pos": [
+      -6,
+      -6
+     ],
+     "label": "Water it",
+     "setFlags": [
+      "s1"
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Water the second sprout",
+     "pos": [
+      6,
+      -8
+     ],
+     "label": "Water it",
+     "setFlags": [
+      "s2"
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Water the third sprout",
+     "pos": [
+      0,
+      -12
+     ],
+     "label": "Water it",
+     "setFlags": [
+      "s3"
+     ],
+     "lines": [
+      {
+       "who": "Adam",
+       "text": "Look how they grow! Thank you, friend."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "The River of Eden",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Follow the river upstream",
+     "pos": [
+      22,
+      -18
+     ],
+     "radius": 4,
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And a river went out of Eden to water the garden; and from thence it was parted, and became into four heads. (Genesis 2:10)"
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "text": "The four rivers",
+     "prompt": "Genesis 2:11-14 names four rivers. Match each one to its clue.",
+     "pairs": [
+      [
+       "Pison",
+       "Flows around the land of gold"
+      ],
+      [
+       "Gihon",
+       "Flows around the land of Ethiopia"
+      ],
+      [
+       "Hiddekel",
+       "Goes toward the east of Assyria"
+      ],
+      [
+       "Euphrates",
+       "The fourth river"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "title": "Two Special Trees",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Visit the tree of life",
+     "pos": [
+      -11,
+      -19
+     ],
+     "radius": 3.5,
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And out of the ground made the LORD God to grow every tree that is pleasant to the sight, and good for food; the tree of life also in the midst of the garden, and the tree of knowledge of good and evil. (Genesis 2:9)"
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Visit the tree of knowledge of good and evil",
+     "pos": [
+      11,
+      -19
+     ],
+     "radius": 3.5,
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD God commanded the man, saying, Of every tree of the garden thou mayest freely eat: But of the tree of the knowledge of good and evil, thou shalt not eat of it: for in the day that thou eatest thereof thou shalt surely die. (Genesis 2:16-17)"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Remember God’s instruction",
+     "prompt": "Which tree did God tell Adam not to eat from?",
+     "options": [
+      {
+       "text": "The tree of the knowledge of good and evil",
+       "correct": true,
+       "reply": "Right. God gave Adam every other tree freely — just one “no.” God’s instructions show His love and protect us."
+      },
+      {
+       "text": "The tree of life",
+       "reply": "Not that one! Listen again to Genesis 2:16-17."
+      },
+      {
+       "text": "Every fruit tree",
+       "reply": "God said Adam could “freely eat” of every tree — except one. Which one?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What job did God give Adam in the garden?",
+   "options": [
+    "To build a city",
+    "To tend it and keep it",
+    "To hunt animals",
+    "To count the stars"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "God put him in the garden “to dress it and to keep it” (Genesis 2:15)."
+  },
+  {
+   "q": "What watered the Garden of Eden?",
+   "options": [
+    "A river",
+    "Rain every day",
+    "A well",
+    "Snow"
+   ],
+   "answer": 0,
+   "d": 1,
+   "explain": "A river went out of Eden to water the garden (Genesis 2:10)."
+  },
+  {
+   "q": "Which two trees were in the middle of the garden?",
+   "options": [
+    "An oak and a palm",
+    "The tree of life and the tree of knowledge of good and evil",
+    "Two fig trees",
+    "Two olive trees"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "See Genesis 2:9."
+  },
+  {
+   "q": "How many rivers did Eden’s river split into?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Seven"
+   ],
+   "answer": 2,
+   "d": 2,
+   "explain": "It parted into four heads (Genesis 2:10)."
+  },
+  {
+   "q": "Which river flowed around the land where there was gold?",
+   "options": [
+    "Euphrates",
+    "Pison",
+    "Jordan",
+    "Nile"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "Pison compassed the land of Havilah, where there is gold (Genesis 2:11)."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "Keeper of the Garden"
+ }
+}

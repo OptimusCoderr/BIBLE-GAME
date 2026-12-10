@@ -1,0 +1,48 @@
+// Validates every story JSON against the catalog and the engine's rules, so new
+// stories can be added as data with confidence. Run: npm run validate
+import fs from 'node:fs';
+
+const root = new URL('../src/content/', import.meta.url);
+const catalog = JSON.parse(fs.readFileSync(new URL('catalog.json', root)));
+const byId = new Map(catalog.map((s) => [s.id, s]));
+const STEP_TYPES = new Set(['talk', 'reach', 'collect', 'deliver', 'activate', 'choice', 'timing', 'memory', 'match', 'tapCount']);
+const ENVS = new Set(['creation', 'garden', 'plains', 'mountain', 'desert', 'wildernessCamp', 'village', 'battlefield', 'sea']);
+const contentTs = fs.readFileSync(new URL('../game/content.ts', root), 'utf8');
+const errors = [];
+const err = (id, m) => errors.push(`story ${id}: ${m}`);
+
+const dir = new URL('stories/', root);
+const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'));
+for (const f of files) {
+  const s = JSON.parse(fs.readFileSync(new URL(f, dir)));
+  const id = Number(f.replace('.json', ''));
+  if (s.id !== id) err(id, `file name ${f} does not match id ${s.id}`);
+  if (!byId.has(id)) err(id, 'not in catalog');
+  if (!ENVS.has(s.environment)) err(id, `unknown environment kit "${s.environment}"`);
+  for (const k of ['summary', 'narration', 'keyVerse', 'lesson', 'quests', 'quiz', 'reward', 'spawn', 'characters']) if (!s[k]) err(id, `missing ${k}`);
+  const npcIds = new Set((s.npcs ?? []).map((n) => n.id));
+  for (const q of s.quests ?? []) {
+    if (!q.steps?.length) err(id, `quest ${q.id} has no steps`);
+    for (const [i, st] of (q.steps ?? []).entries()) {
+      const at = `quest ${q.id} step ${i}`;
+      if (!STEP_TYPES.has(st.type)) err(id, `${at}: unknown type ${st.type}`);
+      if (!st.text) err(id, `${at}: missing objective text`);
+      if (st.type === 'talk' && !npcIds.has(st.npc)) err(id, `${at}: npc "${st.npc}" not defined`);
+      if (['reach', 'deliver', 'activate'].includes(st.type) && !st.pos) err(id, `${at}: needs pos`);
+      if (st.type === 'collect' && !st.spawns && !st.scatter) err(id, `${at}: needs spawns or scatter`);
+      if (st.type === 'collect' && st.spawns && st.spawns.length < (st.count ?? 1)) err(id, `${at}: fewer spawns than count`);
+      if (st.type === 'choice' && !(st.options ?? []).some((o) => o.correct)) err(id, `${at}: choice has no correct option`);
+      if (st.type === 'match' && !(st.pairs?.length >= 2)) err(id, `${at}: match needs pairs`);
+      if (st.type === 'memory' && !st.verse?.text) err(id, `${at}: memory needs verse`);
+    }
+  }
+  if ((s.quiz ?? []).length < 4) err(id, 'quiz needs at least 4 questions');
+  for (const [i, q] of (s.quiz ?? []).entries()) {
+    if (!(q.answer >= 0 && q.answer < q.options.length)) err(id, `quiz ${i}: answer index out of range`);
+    if (![1, 2, 3].includes(q.d)) err(id, `quiz ${i}: difficulty must be 1-3`);
+  }
+  for (const sec of s.secrets ?? []) if (byId.get(sec.discovers)?.tier !== 'hidden') err(id, `secret discovers ${sec.discovers}, which is not a hidden story`);
+  if (s.unlockAfter && !new RegExp(`${id}:\\s*\\[${s.unlockAfter.join(',\\s*')}\\]`).test(contentTs)) err(id, `unlockAfter ${JSON.stringify(s.unlockAfter)} must be mirrored in unlockOverrides in src/game/content.ts`);
+}
+if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
+console.log(`content ok: ${files.length} playable stories, ${catalog.length} in catalog`);

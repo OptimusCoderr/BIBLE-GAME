@@ -1,0 +1,328 @@
+{
+ "id": 4,
+ "environment": "garden",
+ "spawn": [
+  0,
+  14
+ ],
+ "worldRadius": 48,
+ "characters": [
+  "Adam"
+ ],
+ "summary": "God brings the animals to Adam to see what he will call them. Visit each creature and help name them all.",
+ "narration": [
+  "God made every beast of the field and every bird of the air.",
+  "Then He brought them to Adam to see what he would call them.",
+  "Whatever Adam called each living creature — that became its name! Join Adam on the very first naming day."
+ ],
+ "keyVerse": {
+  "text": "And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof.",
+  "ref": "Genesis 2:19"
+ },
+ "lesson": "God invited Adam to share in His work. God gives people creativity and trusts us to care for His creatures.",
+ "props": [
+  {
+   "type": "animal",
+   "kind": "lion",
+   "pos": [
+    -14,
+    -8
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "elephant",
+   "pos": [
+    14,
+    -12
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "giraffe",
+   "pos": [
+    -12,
+    -24
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    12,
+    -26
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    -20,
+    4
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "rabbit",
+   "pos": [
+    6,
+    -2
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "zebra",
+   "pos": [
+    22,
+    0
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "bear",
+   "pos": [
+    -24,
+    -14
+   ]
+  },
+  {
+   "type": "flock",
+   "pos": [
+    0,
+    -14
+   ],
+   "y": 9,
+   "kind": "bird"
+  },
+  {
+   "type": "flowers",
+   "pos": [
+    0,
+    -4
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "adam",
+   "name": "Adam",
+   "pos": [
+    0,
+    2
+   ],
+   "look": {
+    "robe": "#d8c9a0",
+    "sash": "#7a9a4a",
+    "hair": "#4a3020",
+    "skin": "#c68a5f",
+    "beard": true
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Naming Day",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "adam",
+     "text": "Talk to Adam",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam to see what he would call them. (Genesis 2:19)"
+      },
+      {
+       "who": "Adam",
+       "text": "So many creatures! Come with me — let’s meet them one by one."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Visit the great maned cat",
+     "pos": [
+      -12,
+      -6
+     ],
+     "label": "Meet it",
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "A mighty roar and a golden mane! Adam gave it a name — and that was its name."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Visit the enormous grey creature",
+     "pos": [
+      12,
+      -9
+     ],
+     "label": "Meet it",
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Big ears, a long trunk and gentle eyes. Adam named this one too."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Visit the tall spotted creature",
+     "pos": [
+      -10,
+      -21
+     ],
+     "label": "Meet it",
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "It could nibble leaves from the treetops! Adam smiled and gave it a name."
+      }
+     ]
+    },
+    {
+     "type": "activate",
+     "text": "Visit the creature with a hump",
+     "pos": [
+      10,
+      -22
+     ],
+     "label": "Meet it",
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "A patient creature built for long journeys. Whatever Adam called it, that was its name."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "Every Living Creature",
+   "steps": [
+    {
+     "type": "match",
+     "text": "Help with the names",
+     "prompt": "Match each creature to the name we use for it today.",
+     "pairs": [
+      [
+       "🦁",
+       "Lion"
+      ],
+      [
+       "🐘",
+       "Elephant"
+      ],
+      [
+       "🦒",
+       "Giraffe"
+      ],
+      [
+       "🐪",
+       "Camel"
+      ],
+      [
+       "🐑",
+       "Sheep"
+      ],
+      [
+       "🐇",
+       "Rabbit"
+      ]
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "Think it through",
+     "prompt": "Who brought the animals to Adam?",
+     "options": [
+      {
+       "text": "The LORD God",
+       "correct": true,
+       "reply": "Yes! God “brought them unto Adam to see what he would call them” (Genesis 2:19). God shared His creative work with people."
+      },
+      {
+       "text": "They wandered over by chance",
+       "reply": "Look again at Genesis 2:19 — someone brought them."
+      },
+      {
+       "text": "Eve",
+       "reply": "Eve hadn’t been made yet in this part of the story! Who brought them?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who named the animals?",
+   "options": [
+    "Noah",
+    "Adam",
+    "Moses",
+    "Eve"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "God brought the animals to Adam (Genesis 2:19)."
+  },
+  {
+   "q": "What happened to the names Adam gave?",
+   "options": [
+    "God changed them",
+    "They became the animals’ names",
+    "They were forgotten",
+    "The animals chose others"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "“Whatsoever Adam called every living creature, that was the name thereof.”"
+  },
+  {
+   "q": "What did God form the animals from?",
+   "options": [
+    "The ground",
+    "The sea",
+    "The stars",
+    "Wood"
+   ],
+   "answer": 0,
+   "d": 2,
+   "explain": "“Out of the ground the LORD God formed every beast” (Genesis 2:19)."
+  },
+  {
+   "q": "Besides beasts of the field, what else did Adam name?",
+   "options": [
+    "Rivers",
+    "Fowl of the air (birds)",
+    "Mountains",
+    "Stars"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "He named cattle, fowl of the air and beasts of the field (Genesis 2:20)."
+  },
+  {
+   "q": "What did Adam NOT find among the animals?",
+   "options": [
+    "A friend to play with",
+    "A help meet — a partner like himself",
+    "Food",
+    "Shelter"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "“But for Adam there was not found an help meet for him” (Genesis 2:20)."
+  }
+ ],
+ "reward": {
+  "xp": 100,
+  "card": "The First Naming Day"
+ }
+}

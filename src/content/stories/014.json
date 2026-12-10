@@ -1,0 +1,469 @@
+{
+ "id": 14,
+ "environment": "desert",
+ "spawn": [
+  0,
+  36
+ ],
+ "worldRadius": 54,
+ "characters": [
+  "Abram",
+  "Sarai",
+  "Lot"
+ ],
+ "summary": "God calls Abram to leave his home in Haran for a land He will show him. Pack the caravan and journey to Canaan.",
+ "narration": [
+  "Abram lived in Haran with his wife Sarai and his nephew Lot.",
+  "One day God spoke to Abram with a surprising command — and an amazing promise.",
+  "Abram didn’t know where he was going. He only knew Who was leading him."
+ ],
+ "keyVerse": {
+  "text": "Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee:",
+  "ref": "Genesis 12:1"
+ },
+ "lesson": "Faith means following God step by step, even when we can’t see the whole road ahead.",
+ "props": [
+  {
+   "type": "house",
+   "pos": [
+    10,
+    40
+   ]
+  },
+  {
+   "type": "house",
+   "pos": [
+    -12,
+    44
+   ],
+   "rot": 0.3
+  },
+  {
+   "type": "well",
+   "pos": [
+    0,
+    44
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    -8,
+    26
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "camel",
+   "pos": [
+    -11,
+    24
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "sheep",
+   "pos": [
+    14,
+    28
+   ]
+  },
+  {
+   "type": "animal",
+   "kind": "goat",
+   "pos": [
+    16,
+    30
+   ]
+  },
+  {
+   "type": "path",
+   "pos": [
+    -6,
+    16
+   ]
+  },
+  {
+   "type": "path",
+   "pos": [
+    -12,
+    9
+   ]
+  },
+  {
+   "type": "path",
+   "pos": [
+    -8,
+    -4
+   ]
+  },
+  {
+   "type": "path",
+   "pos": [
+    2,
+    -10
+   ]
+  },
+  {
+   "type": "path",
+   "pos": [
+    10,
+    -16
+   ]
+  },
+  {
+   "type": "path",
+   "pos": [
+    6,
+    -24
+   ]
+  },
+  {
+   "type": "oak",
+   "pos": [
+    0,
+    -40
+   ],
+   "scale": 1.6
+  },
+  {
+   "type": "stoneAltar",
+   "kind": "lit",
+   "pos": [
+    5,
+    -34
+   ],
+   "showWhen": "altar"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    -10,
+    -32
+   ],
+   "showWhen": "arrived"
+  },
+  {
+   "type": "tent",
+   "pos": [
+    14,
+    -30
+   ],
+   "color": "#c9a87a",
+   "showWhen": "arrived"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "abram",
+   "name": "Abram",
+   "pos": [
+    4,
+    32
+   ],
+   "look": {
+    "robe": "#5d7fb0",
+    "sash": "#e8c46b",
+    "hair": "#cfc6b8",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#efe3c8",
+    "staff": true
+   }
+  },
+  {
+   "id": "sarai",
+   "name": "Sarai",
+   "pos": [
+    7,
+    34
+   ],
+   "look": {
+    "robe": "#b0566a",
+    "sash": "#e8c46b",
+    "hair": "#a09080",
+    "head": "veil",
+    "headColor": "#e9d9c0"
+   }
+  },
+  {
+   "id": "lot",
+   "name": "Lot",
+   "pos": [
+    -4,
+    30
+   ],
+   "look": {
+    "robe": "#8a9a5a",
+    "sash": "#5a3c22",
+    "hair": "#3b2a1e",
+    "beard": true,
+    "head": "wrap",
+    "headColor": "#c9b28a"
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "q1",
+   "title": "Leave and Go",
+   "steps": [
+    {
+     "type": "talk",
+     "npc": "abram",
+     "text": "Talk to Abram",
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee: (Genesis 12:1)"
+      },
+      {
+       "who": "Scripture",
+       "text": "And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing: (Genesis 12:2)"
+      },
+      {
+       "who": "Abram",
+       "text": "God has promised that through my family, all the families of the earth will be blessed (Genesis 12:3)! But He hasn’t told me where we are going…"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "text": "What will Abram do?",
+     "prompt": "God said “Go,” but Abram doesn’t know the destination. What does he do?",
+     "options": [
+      {
+       "text": "He goes, as the LORD told him",
+       "correct": true,
+       "reply": "“So Abram departed, as the LORD had spoken unto him” (Genesis 12:4). Hebrews 11:8 says he “went out, not knowing whither he went.” That’s faith!"
+      },
+      {
+       "text": "He waits until God gives him a map",
+       "reply": "Abram didn’t need a map — he trusted the One leading him. Try again!"
+      },
+      {
+       "text": "He stays where it’s comfortable",
+       "reply": "That would have been easier… but Abram chose to trust God. What did he do?"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Help pack the family’s belongings",
+     "item": "pack",
+     "count": 5,
+     "scatter": {
+      "center": [
+       6,
+       40
+      ],
+      "radius": 7,
+      "seed": 141
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Load the camels",
+     "pos": [
+      -8,
+      23
+     ],
+     "radius": 3.5,
+     "lines": [
+      {
+       "who": "Lot",
+       "text": "The camels are loaded. Uncle Abram, I’m coming with you!"
+      },
+      {
+       "who": "Narrator",
+       "text": "Abram was seventy-five years old when he left Haran (Genesis 12:4)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "title": "The Long Road",
+   "steps": [
+    {
+     "type": "reach",
+     "text": "Lead the caravan south along the road",
+     "pos": [
+      -10,
+      4
+     ],
+     "radius": 4,
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Day after day the caravan traveled — across rivers, through hills, under wide desert skies."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Keep going toward Canaan",
+     "pos": [
+      8,
+      -16
+     ],
+     "radius": 4,
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "At last they came into the land of Canaan."
+      }
+     ]
+    },
+    {
+     "type": "reach",
+     "text": "Rest at the great tree of Moreh near Shechem",
+     "pos": [
+      0,
+      -34
+     ],
+     "radius": 4,
+     "setFlags": [
+      "arrived"
+     ],
+     "lines": [
+      {
+       "who": "Scripture",
+       "text": "And the LORD appeared unto Abram, and said, Unto thy seed will I give this land: and there builded he an altar unto the LORD, who appeared unto him. (Genesis 12:7)"
+      }
+     ]
+    },
+    {
+     "type": "collect",
+     "text": "Gather stones for an altar",
+     "item": "stone",
+     "count": 5,
+     "scatter": {
+      "center": [
+       -6,
+       -30
+      ],
+      "radius": 7,
+      "seed": 142
+     }
+    },
+    {
+     "type": "deliver",
+     "text": "Build an altar to worship God",
+     "pos": [
+      5,
+      -34
+     ],
+     "radius": 3,
+     "setFlags": [
+      "altar"
+     ],
+     "lines": [
+      {
+       "who": "Narrator",
+       "text": "Wherever Abram went, he built altars and called on the name of the LORD (Genesis 12:8)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who called Abram to leave his home?",
+   "options": [
+    "Lot",
+    "The LORD",
+    "Pharaoh",
+    "Sarai"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 12:1."
+  },
+  {
+   "q": "Who went with Abram on the journey?",
+   "options": [
+    "Noah",
+    "Sarai and Lot",
+    "Moses",
+    "Isaac"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 12:4-5."
+  },
+  {
+   "q": "What did Abram build when he reached Canaan?",
+   "options": [
+    "A tower",
+    "An altar to the LORD",
+    "A city",
+    "A ship"
+   ],
+   "answer": 1,
+   "d": 1,
+   "explain": "Genesis 12:7."
+  },
+  {
+   "q": "What did God promise Abram?",
+   "options": [
+    "Gold and silver",
+    "To make him a great nation and a blessing",
+    "A palace",
+    "A long sleep"
+   ],
+   "answer": 1,
+   "d": 2,
+   "explain": "Genesis 12:2-3."
+  },
+  {
+   "q": "How old was Abram when he left Haran?",
+   "options": [
+    "30",
+    "75",
+    "100",
+    "900"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "“Abram was seventy and five years old” (Genesis 12:4)."
+  },
+  {
+   "q": "Through Abram, who would be blessed?",
+   "options": [
+    "Only his family",
+    "All families of the earth",
+    "Only kings",
+    "Only Canaan"
+   ],
+   "answer": 1,
+   "d": 3,
+   "explain": "“In thee shall all families of the earth be blessed” (Genesis 12:3)."
+  }
+ ],
+ "secrets": [
+  {
+   "pos": [
+    34,
+    -26
+   ],
+   "discovers": 16,
+   "hint": "Out past the eastern hills: the night Abram rescued Lot."
+  },
+  {
+   "pos": [
+    -34,
+    -20
+   ],
+   "discovers": 17,
+   "hint": "Beyond the western rocks: a mysterious king-priest."
+  }
+ ],
+ "reward": {
+  "xp": 120,
+  "card": "The Journey of Faith"
+ }
+}
