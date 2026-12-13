@@ -66,5 +66,28 @@ for (const fg of figures) {
     if (c.as && !c.keepsake) errors.push(`${at}: "as" chapter needs a keepsake`);
   }
 }
+// comics: every issue must match a catalog story, have its images on disk, and unique line ids
+const comicDir = new URL('comics/', root);
+const comics = fs.existsSync(comicDir) ? fs.readdirSync(comicDir).filter((f) => f.endsWith('.json')) : [];
+const KINDS = new Set(['scripture', 'caption', 'voice', 'speech', 'thought']);
+const POS = new Set(['tl', 'tr', 'bl', 'br']);
+for (const f of comics) {
+  const c = JSON.parse(fs.readFileSync(new URL(f, comicDir)));
+  const at = `comic ${f}`;
+  if (Number(f.slice(0, 3)) !== c.id || !byId.has(c.id)) errors.push(`${at}: id must match a catalog story and the file name`);
+  const dir = new URL(`../../public/comics/${f.slice(0, 3)}/`, root);
+  const imgs = [c.cover, ...(c.panels ?? [])];
+  for (const im of imgs) if (!im?.img || !fs.existsSync(new URL(im.img, dir))) errors.push(`${at}: missing image ${im?.img}`);
+  const ids = new Set();
+  for (const p of c.panels ?? []) for (const t of p.text ?? []) {
+    if (ids.has(t.id)) errors.push(`${at}: duplicate line id ${t.id}`);
+    ids.add(t.id);
+    if (!KINDS.has(t.kind)) errors.push(`${at}: line ${t.id} has unknown kind ${t.kind}`);
+    if (!POS.has(t.pos)) errors.push(`${at}: line ${t.id} has unknown pos ${t.pos}`);
+    if ((t.kind === 'speech' || t.kind === 'thought') && !t.who) errors.push(`${at}: line ${t.id} needs a speaker (who)`);
+    if (c.audio && !fs.existsSync(new URL(`audio/${t.id}.mp3`, dir))) errors.push(`${at}: audio is on but audio/${t.id}.mp3 is missing`);
+  }
+  if (!c.keyVerse?.text || !c.lesson) errors.push(`${at}: needs keyVerse and lesson`);
+}
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-console.log(`content ok: ${files.length} playable stories, ${catalog.length} in catalog, ${figures.length} key figures`);
+console.log(`content ok: ${files.length} playable stories, ${catalog.length} in catalog, ${figures.length} key figures, ${comics.length} comic issue(s)`);

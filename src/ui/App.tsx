@@ -5,6 +5,8 @@ import { Title } from './Title';
 import { MapScreen } from './MapScreen';
 import { Library } from './Library';
 import { Lives } from './Lives';
+import { Comics } from './Comics';
+import { Reader } from './Reader';
 import { Wardrobe } from './Wardrobe';
 import { SettingsScreen } from './Settings';
 import { byId, loadStory } from '../game/content';
@@ -13,11 +15,12 @@ import { startMusic, stopMusic, stopNarration } from '../game/audio';
 
 const Play = lazy(() => import('./Play'));
 
-export type Screen = 'title' | 'map' | 'library' | 'lives' | 'wardrobe' | 'settings' | 'play';
+export type Screen = 'title' | 'comics' | 'reader' | 'map' | 'library' | 'lives' | 'wardrobe' | 'settings' | 'play';
 
 export function App() {
   const [screen, setScreen] = useState<Screen>('title');
   const [loading, setLoading] = useState<string | null>(null);
+  const [issueId, setIssueId] = useState(1);
   const created = useGame((s) => s.profile.created);
   const music = useGame((s) => s.settings.music);
   const settings = useGame((s) => s.settings);
@@ -27,7 +30,7 @@ export function App() {
   const sessionSec = useRef(0);
 
   useEffect(() => { useGame.getState().checkIn(); }, []);
-  useEffect(() => { if (screen !== 'play' && screen !== 'title') startMusic('peace'); }, [screen, music]);
+  useEffect(() => { if (screen !== 'play' && screen !== 'title' && screen !== 'reader') startMusic('peace'); }, [screen, music]);
 
   // play-time tracking: gentle break reminders and parental daily limit
   useEffect(() => {
@@ -63,7 +66,9 @@ export function App() {
 
   return (
     <div className="app">
-      {screen === 'title' && <Title onStart={() => go(created ? 'map' : 'wardrobe')} go={go} />}
+      {screen === 'title' && <Title onStart={() => go('comics')} go={go} />}
+      {screen === 'comics' && <Comics go={go} open={(id) => { setIssueId(id); go('reader'); }} />}
+      {screen === 'reader' && <Reader id={issueId} onExit={() => go('comics')} onOpen={setIssueId} onPlay={(sid) => (created ? startStory(sid) : go('wardrobe'))} />}
       {screen === 'map' && <MapScreen go={go} play={startStory} />}
       {screen === 'library' && <Library go={go} play={startStory} />}
       {screen === 'lives' && <Lives go={go} play={startStory} />}

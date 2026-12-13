@@ -15,6 +15,18 @@ npm run preview    # serves dist/
 
 Controls: **WASD / arrows** to move, **Shift** to run, **Space** to jump, **drag** to look, **E / Enter** to interact, **1 / 2 / 3** to wave, pray or cheer. Click or tap trees, flowers, rocks, birds, animals and people: they react. On touch screens, use the virtual joystick, the jump button and the on-screen action button.
 
+## Comics (the main experience)
+
+Scrolls of Light is now first of all a **painted Bible comic book**, read story by story in Bible order. The 3D game is still here for anyone who wants to walk a story after reading it.
+
+- **Reader:** vertical scroll made for phones (webtoon style). Panels fade in as you scroll. Text boxes sit across panel edges so the art stays clear.
+- **Lettering:** KJV scripture boxes, glowing boxes for the words God speaks, narrator captions, and speech bubbles.
+- **🔊 Read to me:** reads every box aloud in order, scrolls along and highlights the line being read. It uses recorded audio when an issue has it (ElevenLabs is planned) and the device's voice until then.
+- **Shelf:** all 45 Genesis stories are listed as issues; painted issues open, the rest show "Being painted…".
+- **Issue 1, *In the Beginning*** (Genesis 1:1–2:3): a cover and 12 painted panels.
+
+To add an issue: paint the panels, put them in `public/comics/<id>/`, write `src/content/comics/<id>.json`, and run `npm run validate`. See [docs/comic-style.md](docs/comic-style.md) for the art style, character sheet, lettering rules and the audio workflow.
+
 ## Phase 1 status (done)
 
 | Area | What's in |

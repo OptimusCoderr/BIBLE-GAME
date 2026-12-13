@@ -13,7 +13,8 @@ export function TopBar({ go, active }: { go: (s: Screen) => void; active: Screen
   return (
     <div className="topbar">
       <button className="tab home" onClick={() => go('title')}>📜</button>
-      {tab('map', '🗺️ Map')}
+      {tab('comics', '📖 Comics')}
+      {tab('map', '🎮 Game')}
       {tab('library', '📚 Library')}
       {tab('lives', '💛 Lives')}
       {tab('wardrobe', '👘 Me')}

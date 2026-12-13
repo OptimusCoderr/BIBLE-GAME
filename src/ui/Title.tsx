@@ -16,8 +16,8 @@ export function Title({ onStart, go }: { onStart: () => void; go: (s: Screen) =>
       <div className="title-inner">
         <div className="logo">📜</div>
         <h1>{GAME_NAME}</h1>
-        <p className="tagline">Walk through 500 stories of the Bible — from Creation to the New Jerusalem.</p>
-        <button className="btn primary big" onClick={begin}>{profile.created ? `Continue, ${profile.name || 'Pilgrim'}` : 'Begin the Journey'}</button>
+        <p className="tagline">The Bible as a painted comic book, story by story, with a 3D adventure to walk each story too.</p>
+        <button className="btn primary big" onClick={begin}>📖 Read the Comics</button>
         {profile.created && <div className="muted small">Level {levelFromXp(xp)} · {Object.keys(completed).length} stories completed{streak.count > 1 ? ` · 🔥 ${streak.count}-day streak` : ''}</div>}
         <div className="title-panels">
           <div className="panel">
@@ -32,6 +32,7 @@ export function Title({ onStart, go }: { onStart: () => void; go: (s: Screen) =>
           </div>
         </div>
         <div className="row center">
+          <button className="btn ghost" onClick={() => { unlockAudio(); go(profile.created ? 'map' : 'wardrobe'); }}>🎮 {profile.created ? `Continue the game, ${profile.name || 'Pilgrim'}` : 'Play the 3D game'}</button>
           <button className="btn ghost" onClick={() => { unlockAudio(); go('settings'); }}>⚙️ Settings & Parents</button>
         </div>
       </div>

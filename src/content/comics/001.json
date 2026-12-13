@@ -1,0 +1,76 @@
+{
+  "id": 1,
+  "story": 1,
+  "issue": 1,
+  "book": "Genesis",
+  "title": "In the Beginning",
+  "subtitle": "The Creation of the World",
+  "ref": "Genesis 1:1 – 2:3",
+  "cover": { "img": "cover.webp", "w": 1024, "h": 1536, "alt": "The new earth glowing in golden light, surrounded by the sun, moon, stars, sea creatures, birds and animals" },
+  "panels": [
+    { "img": "p01.webp", "w": 1536, "h": 1024, "alt": "A soft golden glow hovering over a vast dark ocean",
+      "text": [
+        { "id": "01a", "kind": "scripture", "pos": "tl", "text": "In the beginning God created the heaven and the earth.", "ref": "Genesis 1:1" },
+        { "id": "01b", "kind": "scripture", "pos": "br", "text": "And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters.", "ref": "Genesis 1:2" }
+      ] },
+    { "img": "p02.webp", "w": 1536, "h": 1024, "alt": "Brilliant light pouring over the sea, darkness rolling back to one side",
+      "text": [
+        { "id": "02a", "kind": "voice", "pos": "tl", "who": "God", "text": "Let there be light!", "ref": "Genesis 1:3" },
+        { "id": "02b", "kind": "caption", "pos": "br", "text": "And there was light. God saw that the light was good. He called the light Day, and the darkness Night. That was the first day." }
+      ] },
+    { "img": "p03.webp", "w": 1536, "h": 1024, "alt": "A new open sky lifted above the ocean with great clouds",
+      "text": [
+        { "id": "03a", "kind": "voice", "pos": "tr", "who": "God", "text": "Let there be a firmament in the midst of the waters.", "ref": "Genesis 1:6" },
+        { "id": "03b", "kind": "caption", "pos": "bl", "text": "God stretched out the sky, with waters below and clouds above. He called it Heaven. That was the second day." }
+      ] },
+    { "img": "p04.webp", "w": 1024, "h": 1536, "alt": "Mountains rising out of the sea with waterfalls pouring down",
+      "text": [
+        { "id": "04a", "kind": "voice", "pos": "tl", "who": "God", "text": "Let the waters under the heaven be gathered together unto one place, and let the dry land appear.", "ref": "Genesis 1:9" },
+        { "id": "04b", "kind": "caption", "pos": "br", "text": "God called the dry land Earth, and the gathered waters He called Seas. And God saw that it was good." }
+      ] },
+    { "img": "p05.webp", "w": 1024, "h": 1536, "alt": "A green valley bursting with flowers and fruit trees",
+      "text": [
+        { "id": "05a", "kind": "voice", "pos": "tr", "who": "God", "text": "Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit…", "ref": "Genesis 1:11" },
+        { "id": "05b", "kind": "caption", "pos": "bl", "text": "Grass, flowers and trees full of fruit burst up everywhere! That was the third day." }
+      ] },
+    { "img": "p06.webp", "w": 1536, "h": 1024, "alt": "The sun shining on one side of the sky and the moon and stars on the other",
+      "text": [
+        { "id": "06a", "kind": "scripture", "pos": "tl", "text": "And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also.", "ref": "Genesis 1:16" },
+        { "id": "06b", "kind": "caption", "pos": "br", "text": "He set them in the sky to mark days, seasons and years. That was the fourth day." }
+      ] },
+    { "img": "p07.webp", "w": 1024, "h": 1536, "alt": "A whale, dolphins, turtles and fish swimming in a sunlit sea",
+      "text": [
+        { "id": "07a", "kind": "voice", "pos": "tl", "who": "God", "text": "Let the waters bring forth abundantly the moving creature that hath life…", "ref": "Genesis 1:20" },
+        { "id": "07b", "kind": "caption", "pos": "br", "text": "Whales and dolphins, turtles and shining fish filled the seas…" }
+      ] },
+    { "img": "p08.webp", "w": 1536, "h": 1024, "alt": "An eagle and a great flock of colourful birds flying over the coast",
+      "text": [
+        { "id": "08a", "kind": "caption", "pos": "tl", "text": "…and birds flew across the open sky! God blessed them all." },
+        { "id": "08b", "kind": "voice", "pos": "br", "who": "God", "text": "Be fruitful, and multiply.", "ref": "Genesis 1:22" },
+        { "id": "08c", "kind": "caption", "pos": "bl", "text": "That was the fifth day." }
+      ] },
+    { "img": "p09.webp", "w": 1536, "h": 1024, "alt": "A lion, elephants, giraffes, zebras, a bear, a fox and rabbits on a golden plain",
+      "text": [
+        { "id": "09a", "kind": "voice", "pos": "tr", "who": "God", "text": "Let the earth bring forth the living creature after his kind, cattle, and creeping thing, and beast of the earth.", "ref": "Genesis 1:24" },
+        { "id": "09b", "kind": "caption", "pos": "bl", "text": "On the sixth day the land came alive with animals of every kind." }
+      ] },
+    { "img": "p10.webp", "w": 1024, "h": 1536, "alt": "The first man and woman standing in a garden, looking up into golden light",
+      "text": [
+        { "id": "10a", "kind": "scripture", "pos": "tl", "text": "So God created man in his own image, in the image of God created he him; male and female created he them.", "ref": "Genesis 1:27" },
+        { "id": "10b", "kind": "speech", "pos": "bl", "who": "Adam", "text": "Look at everything God has made: every creature, every tree, every star!" },
+        { "id": "10c", "kind": "speech", "pos": "br", "who": "Eve", "text": "And He made us to know Him, and to take care of it all." }
+      ] },
+    { "img": "p11.webp", "w": 1536, "h": 1024, "alt": "Adam and Eve on a hilltop at sunset looking over the world, a lion and lamb resting beside them",
+      "text": [
+        { "id": "11a", "kind": "scripture", "pos": "tr", "text": "And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.", "ref": "Genesis 1:31" }
+      ] },
+    { "img": "p12.webp", "w": 1024, "h": 1536, "alt": "A still garden pool at morning, a deer drinking and light falling through a blossoming tree",
+      "text": [
+        { "id": "12a", "kind": "scripture", "pos": "tl", "text": "And God blessed the seventh day, and sanctified it: because that in it he had rested from all his work which God created and made.", "ref": "Genesis 2:3" },
+        { "id": "12b", "kind": "caption", "pos": "br", "text": "God wasn’t tired. He rested to enjoy His finished work, and to give us a day of rest too." }
+      ] }
+  ],
+  "keyVerse": { "text": "In the beginning God created the heaven and the earth.", "ref": "Genesis 1:1" },
+  "lesson": "God made everything there is, and everything He made was very good, including you!",
+  "next": "The Garden of Eden"
+}
